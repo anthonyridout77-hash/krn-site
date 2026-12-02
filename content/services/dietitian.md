@@ -3,7 +3,7 @@ title: "Nutrition and Dietetics"
 seoTitle: "Dietitian Brisbane (Milton) and Online"
 description: "Accredited Practising Dietitian in Milton, Brisbane and by telehealth anywhere in Australia. Book a free 15-minute call with Kat Ridout APD."
 date: "2025-08-01"
-updated: "2026-10-12"
+updated: "2026-12-02"
 wpId: "339"
 wpUrl: "https://www.katridout.com.au/our-services/dietitian/"
 ---

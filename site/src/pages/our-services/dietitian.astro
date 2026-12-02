@@ -35,13 +35,15 @@ const groups = [
 
 const faq: [string, string][] = [
   ['Do I need a referral to see a dietitian?', 'No. You can book with Kat directly. A GP referral is only needed if you want to claim a Medicare rebate.'],
-  ['Can I claim Medicare or private health?', 'If your GP assesses you as eligible for a GP Chronic Condition Management Plan (GPCCMP), Medicare may rebate part of your consultations. Many private health extras policies also cover dietitian visits, depending on your fund and level of cover.'],
+  ['When should I see a dietitian?', 'A dietitian gives you personalised nutrition and diet advice. People see a dietitian to help manage a long-term health condition, such as diabetes or kidney disease, and for shorter-term concerns about how they eat. Nutrition advice supports the care you get from your GP or specialist and never replaces it.'],
+  ['Can I claim Medicare or private health?', 'If your GP assesses you as eligible for a GP Chronic Condition Management Plan (GPCCMP), Medicare may rebate part of your consultations. Many private health extras policies also cover dietitian visits, depending on your fund and level of cover. It is a good idea to check with your health fund before your appointment.'],
+  ['What happens at the first consultation?', 'Kat takes your history, looks at any recent blood tests and how you eat now, then builds a plan that fits your life. Your written plan follows within 2 business days. The first consultation can be in person in Milton or by telehealth.'],
   ['How soon can I be seen?', 'Appointments are usually available within the week, in person in Milton or by telehealth.'],
   ['Is there parking in Milton?', 'Yes. Milton Village Medical has plenty of undercover parking.'],
   ['Is there a dietitian near me?', 'If you are in Brisbane, Kat sees clients in person at Milton Village Medical. Anywhere else in Australia, she sees you by telehealth, so the appointment comes to you.'],
   ['Does Kat see children and older adults?', 'Yes. Kat works with people of all ages, from fussy toddlers to adults managing long-term health conditions.'],
   ['What happens on the free 15-minute call?', 'Kat calls you at the time you book. Bring your concerns: she listens, asks a few questions, explains her approach and the appointment options that suit you, and talks you through fees before you commit to anything. Your full assessment happens at the initial consultation.'],
-  ['What is the difference between a dietitian and a nutritionist?', 'An Accredited Practising Dietitian (APD) holds the national credential for dietitians in Australia, which requires university training in clinical nutrition and ongoing professional development. It is the credential Medicare and private health funds recognise.'],
+  ['What is the difference between a dietitian and a nutritionist?', 'All dietitians are nutritionists, but a nutritionist cannot use the title dietitian without a dietetics qualification. An Accredited Practising Dietitian (APD) holds the national credential for dietitians in Australia, which requires university training in clinical nutrition, ongoing professional development and following a code of conduct. It is the credential Medicare and private health funds recognise.'],
 ];
 const faqLd = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":faq.map(([q,a])=>({"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}}))};
 ---
@@ -49,7 +51,7 @@ const faqLd = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":fa
   title="A dietitian near you, in Brisbane or by telehealth"
   metaTitle="Dietitian Brisbane (Milton) and Telehealth"
   description={`Katrina Ridout, Accredited Practising Dietitian with ${EXPERIENCE} experience. All ages, all common conditions. Milton, Brisbane or telehealth Australia-wide. Free 15-min call.`}
-  lede={`Accredited Practising Dietitian Katrina Ridout, ${EXPERIENCE} experience. In person in Milton, Brisbane, or by telehealth anywhere in Australia. Start with a free 15-minute call: Kat phones you, listens and explains your options.`}
+  lede={`Katrina Ridout is an Accredited Practising Dietitian (APD) with ${EXPERIENCE} experience. She sees clients in person in Milton, Brisbane, and by telehealth Australia-wide. Start with a free 15-minute call: Kat phones you, listens and explains your options.`}
   crumbs={[{ label: 'Home', href: '/' }, { label: 'Services', href: '/our-services/' }, { label: 'Dietitian' }]}
   ctaHeading="Talk to Kat before you decide"
   ctaText="A free 15-minute call. Bring your concerns and Kat will explain how she could help. Telehealth Australia-wide or in person in Milton, Brisbane."
@@ -128,6 +130,8 @@ const faqLd = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":fa
 
   <h2>Common questions</h2>
   <div class="faq-list">{faq.map(([q, a]) => (<details class="faq"><summary>{q}</summary><div class="faq-a"><p>{a}</p></div></details>))}</div>
+
+  <p>More on costs and credentials: <a href="/blogs/how-much-does-a-dietitian-cost-australia/">help with the cost of seeing a dietitian</a>, <a href="/blogs/private-health-insurance-dietitian-appointments/">private health cover for dietitian appointments</a> and <a href="/blogs/dietitian-vs-nutritionist-pregnancy/">dietitian or nutritionist: what is the difference</a>.</p>
 
   <p>Planning a pregnancy, in IVF or expecting? Kat has a special interest in this area. See <a href="/our-services/nutrition-for-fertility/">fertility nutrition</a>, <a href="/our-services/pregnancy-nutrition-and-dietetics/">pregnancy nutrition</a> and <a href="/our-services/postnatal-nutrition/">postpartum support</a>.</p>
 </Article>
