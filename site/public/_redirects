@@ -150,3 +150,7 @@
 /recipes/lunch-dinner/tuna-nicoise-salad /recipes-for-pregnancy/tuna-nicoise-salad/ 301
 /our-services/nutrition-for-women-over-60/ /our-services/nutrition-after-60/ 301
 /our-services/nutrition-for-women-over-60 /our-services/nutrition-after-60/ 301
+
+# Freshness merge 2 Dec 2026: foods-to-avoid-in-pregnancy articles folded into one (Search Console export 2 Dec)
+/blogs/foods-to-avoid-during-pregnancy-australia/ /blogs/what-not-to-eat-when-pregnant-australia/ 301
+/blogs/what-foods-should-be-avoided-during-pregnancy/ /blogs/what-not-to-eat-when-pregnant-australia/ 301
