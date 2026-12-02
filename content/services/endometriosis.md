@@ -3,7 +3,7 @@ title: "Endometriosis Dietitian"
 seoTitle: "Endometriosis Dietitian Brisbane and Online"
 description: "Endometriosis dietitian Kat Ridout, Accredited Practising Dietitian, working alongside your GP and specialist. In person in Milton, Brisbane, or by telehealth anywhere in Australia. A Medicare rebate may apply with a GP Chronic Condition Management Plan."
 date: "2025-08-01"
-updated: "2026-11-10"
+updated: "2026-12-02"
 wpId: "413"
 wpUrl: "https://www.katridout.com.au/our-services/prenatal-nutrition-and-dietetics/endometriosis/"
 parent: "366"
@@ -20,6 +20,13 @@ Dietary strategies for endometriosis symptoms are done as a supervised, time-lim
 
 ### What working with Kat involves
 Your first consultation covers a symptom diary, bowel pattern, pain and cycle mapping, bloods, medications and any current restrictions. Where bowel symptoms are present, a structured, supervised elimination phase built from your usual foods may follow, then reintroduction so that only the food groups that matter are limited. Kat also looks at iron where bleeding is heavy, and at fatigue.
+
+### Endometriosis, bloating and IBS-type symptoms
+Bloating, pain with bowel movements, constipation or diarrhoea are common with endometriosis, and they often overlap with irritable bowel syndrome (IBS). Some women are told they have IBS for years before endometriosis is diagnosed, and some have both.
+
+The low FODMAP diet, developed at Monash University for IBS, is now being studied in endometriosis, and early research suggests it may ease gut symptoms for some women. It is a short-term process in three steps (reduce, reintroduce, then personalise), not a long-term diet, and it works best with a dietitian so you still eat enough variety, fibre and iron.
+
+Kat uses this approach where it suits you, alongside your GP, gynaecologist or gastroenterologist. If you are trying to conceive or are pregnant, she adapts it so your nutrition for pregnancy is not compromised.
 
 ### What is Endometriosis?
 Endometriosis is a condition where tissue similar to the lining of the uterus grows outside of it. This tissue can cause chronic inflammation, and in more advanced stages may lead to scar tissue in the ovaries and the development of endometriotic cysts.
