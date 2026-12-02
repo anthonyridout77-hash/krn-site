@@ -138,7 +138,7 @@ Healthy weight gain in pregnancy is different for every woman and depends on you
 
 ### What foods should I avoid while pregnant?
 
-Some foods carry a higher risk of foodborne illness or can affect your baby’s development. These include raw or undercooked meats and eggs, certain seafood, soft cheeses, unpasteurised dairy, and pre-prepared foods that may not be stored safely. I’ll guide you on safe food choices and show you simple swaps so you never feel restricted. There is a fuller list in [Foods to avoid during pregnancy in Australia](/blogs/foods-to-avoid-during-pregnancy-australia/).
+Some foods carry a higher risk of foodborne illness or can affect your baby’s development. These include raw or undercooked meats and eggs, certain seafood, soft cheeses, unpasteurised dairy, and pre-prepared foods that may not be stored safely. I’ll guide you on safe food choices and show you simple swaps so you never feel restricted. There is a fuller list in [Foods to avoid during pregnancy in Australia](/blogs/what-not-to-eat-when-pregnant-australia/).
 
 ### Can nutrition help with pregnancy symptoms like nausea and fatigue?
 
