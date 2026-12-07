@@ -1,0 +1,27 @@
+---
+// Links to the free Blood Test Food Check at check.katridout.com.au.
+interface Props { source?: string }
+const { source = 'site' } = Astro.props;
+const href = `https://check.katridout.com.au/?utm_source=katridout&utm_medium=${source}&utm_campaign=food-check`;
+---
+<section class="foodcheck">
+  <div class="wrap">
+    <div class="fc-box">
+      <div>
+        <p class="fc-eyebrow">Free tool</p>
+        <h2>Got your blood test results back?</h2>
+        <p>Type in a few numbers or upload your results and see which everyday foods to include for where you are right now. Prepared by Kat Ridout, Accredited Practising Dietitian.</p>
+      </div>
+      <a class="btn btn-line" href={href}>Try the free blood test food check</a>
+    </div>
+  </div>
+</section>
+<style>
+.foodcheck{padding-block:0 clamp(28px,4vw,44px)}
+.fc-box{border:1px solid var(--mint-2,#DCE9DF);border-radius:26px;padding:clamp(1.4rem,3.5vw,2.2rem);display:grid;gap:1rem;align-items:center;background:var(--bg,#fff)}
+@media (min-width:760px){.fc-box{grid-template-columns:1fr auto;gap:2rem}}
+.fc-eyebrow{color:var(--coral-deep,#D97D69);font-weight:600;font-size:.85rem;margin:0 0 .3rem}
+.fc-box h2{font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.fc-box p{color:var(--fg-soft);margin-top:.4rem;max-width:40rem}
+.fc-box .btn{white-space:nowrap;justify-self:start}
+</style>
