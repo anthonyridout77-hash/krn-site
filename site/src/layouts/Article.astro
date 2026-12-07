@@ -4,6 +4,7 @@ import Base from './Base.astro';
 import BookBar from '../components/BookBar.astro';
 import BookInline from '../components/BookInline.astro';
 import CtaBand from '../components/CtaBand.astro';
+import FoodCheckBox from '../components/FoodCheckBox.astro';
 import PageScript from '../components/PageScript.astro';
 import '../styles/article.css';
 import { formatDate, isoDate } from '../lib/content';
@@ -94,6 +95,8 @@ const crumbLd = breadcrumbList(crumbs, pageUrl);
   </article>
 
   {inlineBook && !bookTop && <BookInline flush />}
+
+  <FoodCheckBox source="article" />
 
   <CtaBand heading={ctaHeading} text={ctaText} cta={cta} href={ctaHref} />
 
