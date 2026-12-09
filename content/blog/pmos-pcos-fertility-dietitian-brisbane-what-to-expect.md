@@ -40,7 +40,7 @@ Every woman with PMOS is different. Some have regular cycles, some have none. So
 
 **Preconception nutrients.** The NHMRC recommends a folic acid supplement of at least 400 micrograms a day for at least one month before conception and through the first three months of pregnancy, plus 150 micrograms of iodine a day. Some women need a higher folate dose, and that is a conversation for your GP. If you have a thyroid condition, check with your doctor before taking iodine.
 
-**Supplements.** I look at what you already take and what your bloods show. Then I give you an individualised supplement plan, so you are not guessing or doubling up. My article on [inositol and PMOS](/blogs/inositol-pmos-pcos-dietitian-brisbane/) explains what the guideline says about that one.
+**Supplements.** I look at what you already take and what your bloods show. Then I give you an individualised supplement plan, so you are not guessing or doubling up. My article on [inositol and PMOS](/blogs/inositol-pcos-what-the-2026-evidence-says/) explains what the guideline says about that one.
 
 **Weight, without shame.** Some women with PMOS want to talk about weight, and some do not. Both are fine. We focus on habits you can keep, not a number on the scales.
 
