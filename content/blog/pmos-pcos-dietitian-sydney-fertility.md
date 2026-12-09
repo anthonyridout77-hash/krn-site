@@ -55,7 +55,7 @@ The [Australian Dietary Guidelines](https://www.eatforhealth.gov.au/) are a good
 
 Weight is a sensitive topic with PMOS. The guideline also recognises weight stigma and encourages care that is respectful and focused on health behaviours. That's how I work. If weight is something you want to talk about, we talk about it. If it isn't, we focus on everything else.
 
-You can read more about the link between PMOS and getting pregnant in [Can a dietitian help with PCOS (PMOS) and getting pregnant?](/blogs/dietitian-pcos-pmos-getting-pregnant/), and about the supplement everyone asks about in [Inositol and PMOS](/blogs/inositol-pmos-pcos-dietitian-brisbane/).
+You can read more about the link between PMOS and getting pregnant in [Can a dietitian help with PCOS (PMOS) and getting pregnant?](/blogs/dietitian-pcos-pmos-getting-pregnant/), and about the supplement everyone asks about in [Inositol and PMOS](/blogs/inositol-pcos-what-the-2026-evidence-says/).
 
 ## Does telehealth work for PMOS and fertility nutrition?
 

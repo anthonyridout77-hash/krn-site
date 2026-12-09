@@ -49,7 +49,7 @@ From there we choose a few priorities. Common ones include:
 - Working out which supplements make sense for you, and which ones you can stop paying for
 - Gentle, realistic changes if weight is part of the conversation, without shame and without crash dieting
 
-Inositol comes up in almost every PMOS consult. The evidence is still developing, and the international guideline treats it as something to discuss individually. I go through it in detail in [inositol and PMOS: what a dietitian looks at](/blogs/inositol-pmos-pcos-dietitian-brisbane/).
+Inositol comes up in almost every PMOS consult. The evidence is still developing, and the international guideline treats it as something to discuss individually. I go through it in detail in [inositol and PMOS: what a dietitian looks at](/blogs/inositol-pcos-what-the-2026-evidence-says/).
 
 Food cannot promise a pregnancy, and I will never tell you it can. What good nutrition care can do is help you feel well, reduce the guesswork and make sure your body is well nourished while you and your doctors work on the medical side.
 
