@@ -48,6 +48,26 @@
 /feedback/ / 301
 /forward-to-a-patient/ /refer-your-patients/ 301
 
+# Old service paths, mirrored from the Cloudflare edge rules added 15 Dec 2026.
+# Keep these above the first wildcard rule: Cloudflare counts every rule after the first wildcard as dynamic (limit 100).
+/nutrition-and-dietetics/dietitian/ /our-services/dietitian/ 301
+/nutrition-and-dietetics/menopause-nutrition/ /our-services/menopause-nutrition/ 301
+/nutrition-and-dietetics/nutrition-after-60/ /our-services/nutrition-after-60/ 301
+/nutrition-and-dietetics/nutrition-for-fertility/ /our-services/nutrition-for-fertility/ 301
+/nutrition-and-dietetics/paediatric-nutrition-and-dietetics/ /our-services/paediatric-nutrition-and-dietetics/ 301
+/nutrition-and-dietetics/postnatal-nutrition/ /our-services/postnatal-nutrition/ 301
+/nutrition-and-dietetics/pregnancy-nutrition-and-dietetics/ /our-services/pregnancy-nutrition-and-dietetics/ 301
+/nutrition-and-dietetics/pregnancy-nutrition-and-dietetics/gestational-diabetes/ /our-services/pregnancy-nutrition-and-dietetics/gestational-diabetes/ 301
+/nutrition-and-dietetics/pregnancy-nutrition-and-dietetics/hormones-pregnancy/ /our-services/pregnancy-nutrition-and-dietetics/hormones-pregnancy/ 301
+/nutrition-and-dietetics/pregnancy-nutrition-and-dietetics/pregnancy-weight/ /our-services/pregnancy-nutrition-and-dietetics/pregnancy-weight/ 301
+/nutrition-and-dietetics/pregnancy-nutrition-and-dietetics/specialty-diets-during-pregnancy/ /our-services/pregnancy-nutrition-and-dietetics/specialty-diets-during-pregnancy/ 301
+/nutrition-and-dietetics/pregnancy-nutrition-and-dietetics/weight-pregnancy/ /our-services/pregnancy-nutrition-and-dietetics/weight-pregnancy/ 301
+/nutrition-and-dietetics/prenatal-nutrition-and-dietetics/ /our-services/prenatal-nutrition-and-dietetics/ 301
+/nutrition-and-dietetics/prenatal-nutrition-and-dietetics/endometriosis/ /our-services/prenatal-nutrition-and-dietetics/endometriosis/ 301
+/nutrition-and-dietetics/prenatal-nutrition-and-dietetics/ivf-nutrition/ /our-services/prenatal-nutrition-and-dietetics/ivf-nutrition/ 301
+/nutrition-and-dietetics/prenatal-nutrition-and-dietetics/polycystic-ovary-syndrome/ /our-services/prenatal-nutrition-and-dietetics/polycystic-ovary-syndrome/ 301
+/nutrition-and-dietetics/prenatal-nutrition-and-dietetics/gestational-diabetes/ /our-services/pregnancy-nutrition-and-dietetics/gestational-diabetes/ 301
+
 # Old WordPress media URLs -> migrated images (api.katridout.com.au retires)
 /wp-content/uploads/2023/01/Katrina_Ridout_The_Ultimate_Pregnancy_Diet_Plan-1_compressed.pdf /pregnancy-meal-plan/ 301
 /images/wp/2023/01/Katrina_Ridout_The_Ultimate_Pregnancy_Diet_Plan-1_compressed.pdf /pregnancy-meal-plan/ 301
@@ -63,7 +83,6 @@
 # Legacy URLs still showing in Google results (GSC, 6 Nov 2026)
 /about-katrina-ridout/ /about-kat/ 301
 /about-katrina-ridout /about-kat/ 301
-/nutrition-and-dietetics/dietitian/ /our-services/dietitian/ 301
 /nutrition-and-dietetics/* /our-services/ 301
 /blogs/the-best-breakfast-ideas-for-pregnant-women-brisbane/ /blogs/the-best-breakfast-ideas-for-pregnant-women-in-brisbane/ 301
 /blogs/how-your-nutritional-needs-change-each-trimester/ /blogs/how-your-nutritional-needs-change-in-each-trimester/ 301

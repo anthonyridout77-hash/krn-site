@@ -1,9 +1,9 @@
 ---
-title: "How to choose a PMOS dietitian in Brisbane for fertility, and how Kat works with you by telehealth"
-seoTitle: "How to Choose a PMOS Fertility Dietitian in Brisbane"
-description: "What to look for in a PMOS (previously called PCOS) dietitian when you’re trying to conceive, and how Kat works with you in Milton or by telehealth Australia-wide."
+title: "PMOS (PCOS) dietitian by telehealth across Australia: what to look for and how Kat works with you"
+seoTitle: "PMOS (PCOS) Dietitian by Telehealth Across Australia"
+description: "Yes, you can see a PMOS (PCOS) dietitian by telehealth anywhere in Australia. What to look for, and how Kat Ridout, Accredited Practising Dietitian, works with you."
 date: "2026-10-23"
-updated: "2026-11-10"
+updated: "2026-12-16"
 categories:
   - "Fertility & IVF"
 image: "/images/wp/2026/07/krn-preparing-body-for-pregnancy-body1.jpg"
@@ -12,7 +12,7 @@ wpId: "5186"
 wpUrl: "https://www.katridout.com.au/blogs/how-to-choose-a-pmos-dietitian-brisbane-fertility/"
 ---
 
-<p>If you have PMOS (previously called PCOS) and you are trying to fall pregnant, you have probably typed &#8220;PMOS dietitian Brisbane&#8221; into Google and ended up with more questions than answers. I guess the key thing is this: you are not looking for a famous name, you are looking for someone who understands PMOS, understands fertility, and builds a plan around your life rather than handing you a printout. Here is what I would look for if I were in your shoes, and how I work with women like you, in Milton or by telehealth.</p>
+<p>Yes, you can see a PMOS (PCOS) dietitian by telehealth from anywhere in Australia. I am Katrina Ridout, an Accredited Practising Dietitian (APD), and I see women with PMOS by telehealth Australia-wide and in person in Milton, Brisbane, alongside your GP, specialist or fertility clinic. The first consultation is 75 minutes and your written plan follows within 2 business days. You can read how it works on my <a href="/our-services/prenatal-nutrition-and-dietetics/polycystic-ovary-syndrome/">PMOS (PCOS) dietitian page</a>. Here is what I would look for in a PMOS dietitian if I were in your shoes, and how I work with you.</p>
 <p><em>By Katrina Ridout, Accredited Practising Dietitian (APD), Brisbane. Reviewed October 2026.</em></p>
 <h2>Table of Contents</h2>
 <ul>
