@@ -1,9 +1,9 @@
 ---
 title: "PMOS (PCOS) Dietitian"
-seoTitle: "PMOS (PCOS) Dietitian Brisbane and Online"
-description: "PMOS (PCOS) dietitian Kat Ridout, Accredited Practising Dietitian, working alongside your GP. In person in Milton, Brisbane, or by telehealth anywhere in Australia. A Medicare rebate may apply with a GP Chronic Condition Management Plan."
+seoTitle: "PMOS (PCOS) Dietitian | Telehealth Australia-wide and Brisbane"
+description: "PMOS (PCOS) dietitian Kat Ridout, Accredited Practising Dietitian, sees clients by telehealth anywhere in Australia and in person in Milton, Brisbane, working alongside your GP."
 date: "2025-08-01"
-updated: "2026-11-10"
+updated: "2026-12-16"
 wpId: "400"
 wpUrl: "https://www.katridout.com.au/our-services/prenatal-nutrition-and-dietetics/polycystic-ovary-syndrome/"
 parent: "366"
@@ -12,14 +12,16 @@ parent: "366"
 
 ## Polycystic Ovary Syndrome
 
-## With the right guidance, PCOS doesn’t have to stand in the way of your dream of motherhood
+Katrina Ridout is an Accredited Practising Dietitian (APD) who works with women with PMOS (PCOS), alongside their GP, specialist or fertility clinic. She sees clients by telehealth anywhere in Australia and in person in Milton, Brisbane.
+
+## PMOS (PCOS) and planning a pregnancy
 
 Polycystic Ovarian Syndrome (PCOS) is one of the most common hormonal conditions affecting women of reproductive age, and it can feel overwhelming when you are trying to conceive. Many women worry that PCOS means they won’t be able to fall pregnant, but the truth is there is plenty of hope. With the right care, lifestyle changes and nutrition support, pregnancy is still very possible.
 
-### Pregnancy is possible with PCOS
+### PMOS (PCOS) and pregnancy
 Many women with PCOS are able to conceive and go on to have healthy pregnancies. While PCOS can affect hormone balance and make ovulation less predictable, it does not mean that pregnancy is out of reach.
 The encouraging news is that PCOS can be managed, and with the right support, many women successfully fall pregnant. Nutrition can help with insulin resistance, hunger and cravings, and regular eating, alongside any medical treatment from your GP or specialist. A weight-neutral approach is always available.
-With her expertise in fertility nutrition, Kat Ridout helps women with PCOS feel confident, cared for and empowered on their journey to conception.
+Kat Ridout, Accredited Practising Dietitian, supports women with PMOS (PCOS) who are planning a pregnancy, alongside their medical care.
 
 ### How does PCOS affect pregnancy?
 PCOS can increase certain risks during pregnancy, including:
@@ -80,8 +82,18 @@ Book a free 15-minute call with Kat and bring your concerns. She will listen, as
 - [PCOS diet plan: what to eat](/blogs/pcos-diet-plan/)
 - [Inositol and PMOS (formerly PCOS): What the 2026 Evidence Actually Says](/blogs/inositol-pcos-what-the-2026-evidence-says/)
 - [Can a dietitian help with PCOS (PMOS) and getting pregnant?](/blogs/dietitian-pcos-pmos-getting-pregnant/)
+- [PMOS (PCOS) dietitian by telehealth across Australia](/blogs/how-to-choose-a-pmos-dietitian-brisbane-fertility/)
+- [PMOS (PCOS) fertility dietitian in Brisbane: what to expect](/blogs/pmos-pcos-fertility-dietitian-brisbane-what-to-expect/)
 
 ## Frequently Asked Questions
+
+### Can I see a PMOS (PCOS) dietitian by telehealth?
+
+Yes. Kat sees clients by telehealth anywhere in Australia. The first consultation is 75 minutes and your written plan follows within 2 business days.
+
+### Do I need a referral to see a PMOS (PCOS) dietitian?
+
+No. You can book directly without a referral. A Medicare rebate may apply with a GP Chronic Condition Management Plan referral, so ask your GP whether that applies to you.
 
 ### How can changes to your diet and lifestyle help PCOS?
 
