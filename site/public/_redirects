@@ -48,22 +48,8 @@
 /feedback/ / 301
 /forward-to-a-patient/ /refer-your-patients/ 301
 
-# Old WordPress media URLs -> migrated images (api.katridout.com.au retires)
-/wp-content/uploads/2023/01/Katrina_Ridout_The_Ultimate_Pregnancy_Diet_Plan-1_compressed.pdf /pregnancy-meal-plan/ 301
-/images/wp/2023/01/Katrina_Ridout_The_Ultimate_Pregnancy_Diet_Plan-1_compressed.pdf /pregnancy-meal-plan/ 301
-/wp-content/uploads/* /images/wp/:splat 301
-
-# Added 6 Nov 2026: remaining old URLs found in content
-/our-packages/ /consultations/ 301
-/our-pricing/ /consultations/ 301
-/nutrition-and-dietetics/ /our-services/dietitian/ 301
-/our-services/ivf-nutrition/ /our-services/prenatal-nutrition-and-dietetics/ivf-nutrition/ 301
-/contact/ /contact-us/ 301
-/contact /contact-us/ 301
-# Legacy URLs still showing in Google results (GSC, 6 Nov 2026)
-/about-katrina-ridout/ /about-kat/ 301
-/about-katrina-ridout /about-kat/ 301
-# Old service paths, mirrored from the Cloudflare edge rules added 15 Dec 2026. Keep above the wildcard.
+# Old service paths, mirrored from the Cloudflare edge rules added 15 Dec 2026.
+# Keep these above the first wildcard rule: Cloudflare counts every rule after the first wildcard as dynamic (limit 100).
 /nutrition-and-dietetics/dietitian/ /our-services/dietitian/ 301
 /nutrition-and-dietetics/menopause-nutrition/ /our-services/menopause-nutrition/ 301
 /nutrition-and-dietetics/nutrition-after-60/ /our-services/nutrition-after-60/ 301
@@ -81,6 +67,22 @@
 /nutrition-and-dietetics/prenatal-nutrition-and-dietetics/ivf-nutrition/ /our-services/prenatal-nutrition-and-dietetics/ivf-nutrition/ 301
 /nutrition-and-dietetics/prenatal-nutrition-and-dietetics/polycystic-ovary-syndrome/ /our-services/prenatal-nutrition-and-dietetics/polycystic-ovary-syndrome/ 301
 /nutrition-and-dietetics/prenatal-nutrition-and-dietetics/gestational-diabetes/ /our-services/pregnancy-nutrition-and-dietetics/gestational-diabetes/ 301
+
+# Old WordPress media URLs -> migrated images (api.katridout.com.au retires)
+/wp-content/uploads/2023/01/Katrina_Ridout_The_Ultimate_Pregnancy_Diet_Plan-1_compressed.pdf /pregnancy-meal-plan/ 301
+/images/wp/2023/01/Katrina_Ridout_The_Ultimate_Pregnancy_Diet_Plan-1_compressed.pdf /pregnancy-meal-plan/ 301
+/wp-content/uploads/* /images/wp/:splat 301
+
+# Added 6 Nov 2026: remaining old URLs found in content
+/our-packages/ /consultations/ 301
+/our-pricing/ /consultations/ 301
+/nutrition-and-dietetics/ /our-services/dietitian/ 301
+/our-services/ivf-nutrition/ /our-services/prenatal-nutrition-and-dietetics/ivf-nutrition/ 301
+/contact/ /contact-us/ 301
+/contact /contact-us/ 301
+# Legacy URLs still showing in Google results (GSC, 6 Nov 2026)
+/about-katrina-ridout/ /about-kat/ 301
+/about-katrina-ridout /about-kat/ 301
 /nutrition-and-dietetics/* /our-services/ 301
 /blogs/the-best-breakfast-ideas-for-pregnant-women-brisbane/ /blogs/the-best-breakfast-ideas-for-pregnant-women-in-brisbane/ 301
 /blogs/how-your-nutritional-needs-change-each-trimester/ /blogs/how-your-nutritional-needs-change-in-each-trimester/ 301
