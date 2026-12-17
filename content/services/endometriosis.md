@@ -108,7 +108,7 @@ Yes. Kat works with women on the nutrition side of endometriosis at any stage, i
 
 ### Is the low FODMAP diet used for endometriosis?
 
-It can be, for gut symptoms. In a 2025 Monash University study of 35 women with endometriosis and ongoing gut symptoms, 60% responded to a low FODMAP diet over 28 days, compared with 26% on the comparison diet. The study was small and short and all food was supplied, so larger and longer studies are needed. The diet is aimed at gut symptoms such as bloating and abdominal pain, it does not treat endometriosis itself, and it is best done with a dietitian. Everybody responds differently, so your plan is reviewed and adjusted as you go.
+It can be, for gut symptoms. In a 2025 Monash University study of 35 women with endometriosis and ongoing gut symptoms, 60% responded to a low FODMAP diet over 28 days, compared with 26% on the comparison diet. The study was small and short and all food was supplied, so larger and longer studies are needed. The diet is aimed at gut symptoms such as bloating and abdominal pain, it is not a treatment for endometriosis itself, and it should be done with a dietitian. Everybody responds differently, so your plan is reviewed and adjusted as you go.
 
 ### What is endometriosis?
 
