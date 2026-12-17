@@ -1,6 +1,6 @@
 ---
 title: "PMOS (PCOS) Dietitian"
-seoTitle: "PMOS (PCOS) Dietitian | Telehealth Australia-wide and Brisbane"
+seoTitle: "PMOS (PCOS) Dietitian Brisbane and Telehealth"
 description: "PMOS (PCOS) dietitian Kat Ridout, Accredited Practising Dietitian, sees clients by telehealth anywhere in Australia and in person in Milton, Brisbane, working alongside your GP."
 date: "2025-08-01"
 updated: "2026-12-16"
