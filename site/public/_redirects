@@ -72,6 +72,15 @@
 /wp-content/uploads/2023/01/Katrina_Ridout_The_Ultimate_Pregnancy_Diet_Plan-1_compressed.pdf /pregnancy-meal-plan/ 301
 /images/wp/2023/01/Katrina_Ridout_The_Ultimate_Pregnancy_Diet_Plan-1_compressed.pdf /pregnancy-meal-plan/ 301
 
+# Old paths, mirrored from the Cloudflare edge rules (17 Dec 2026)
+/home/ / 301
+/pregnancy-diet-plan/ /pregnancy-meal-plan/ 301
+/7-day-meal-plan-gestational-diabetes/ /blogs/gestational-diabetes-meal-plan-guide/ 301
+/blogs/pregnancy/navigating-pregnancy-with-pcos-a-nutritional-guide-by-katrina-ridout/ /blogs/navigating-pregnancy-with-pcos-a-nutritional-guide-by-katrina-ridout/ 301
+/blogs/pregnancy/the-importance-of-vitamin-e-during-pregnancy/ /blogs/the-importance-of-vitamin-e-during-pregnancy/ 301
+/blogs/pregnancy/how-to-boost-your-energy-levels-during-pregnancy-nutrition-tips-and-tricks/ /blogs/how-to-boost-your-energy-levels-during-pregnancy-nutrition-tips-and-tricks/ 301
+/blogs/pregnancy/the-importance-of-vitamin-k-during-pregnancy/ /blogs/the-importance-of-vitamin-k-during-pregnancy/ 301
+
 # Merged articles (17 Dec 2026)
 /blogs/the-connection-between-gut-health-and-fertility/ /blogs/gut-health-fertility-nutrition/ 301
 /wp-content/uploads/* /images/wp/:splat 301
