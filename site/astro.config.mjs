@@ -10,6 +10,7 @@ export default defineConfig({
   output: 'static',
   trailingSlash: 'always',
   integrations: [sitemap({
+    lastmod: new Date(),
     // noindex pages: keep out of the sitemap
     filter: (page) => !/\/(thank-you|book-a-free-call(\/[a-z-]+)?|guide|telehealth-terms|one-question-consult|one-question-intake|oneq-approve)\/$/.test(page),
   })],
