@@ -1,6 +1,6 @@
 ---
 title: "Endometriosis Dietitian"
-seoTitle: "Endometriosis Dietitian Brisbane | Telehealth Australia-wide"
+seoTitle: "Endometriosis Dietitian Brisbane and Telehealth"
 description: "Endometriosis dietitian Kat Ridout, Accredited Practising Dietitian, working alongside your GP and specialist. In person in Milton, Brisbane, or by telehealth anywhere in Australia. A Medicare rebate may apply with a GP Chronic Condition Management Plan."
 date: "2025-08-01"
 updated: "2026-12-17"

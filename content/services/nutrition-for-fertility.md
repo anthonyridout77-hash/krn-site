@@ -1,6 +1,6 @@
 ---
 title: "Fertility and Preconception Dietitian"
-seoTitle: "Fertility Dietitian Brisbane and Online: Preconception Nutrition"
+seoTitle: "Fertility Dietitian Brisbane and Telehealth"
 description: "Fertility and preconception nutrition with Katrina Ridout, Accredited Practising Dietitian (APD). Milton, Brisbane, and telehealth Australia-wide. A Medicare rebate may apply with a GP Chronic Condition Management Plan referral."
 date: "2025-08-04"
 updated: "2026-11-18"
