@@ -71,6 +71,9 @@
 # Old WordPress media URLs -> migrated images (api.katridout.com.au retires)
 /wp-content/uploads/2023/01/Katrina_Ridout_The_Ultimate_Pregnancy_Diet_Plan-1_compressed.pdf /pregnancy-meal-plan/ 301
 /images/wp/2023/01/Katrina_Ridout_The_Ultimate_Pregnancy_Diet_Plan-1_compressed.pdf /pregnancy-meal-plan/ 301
+
+# Merged articles (17 Dec 2026)
+/blogs/the-connection-between-gut-health-and-fertility/ /blogs/gut-health-fertility-nutrition/ 301
 /wp-content/uploads/* /images/wp/:splat 301
 
 # Added 6 Nov 2026: remaining old URLs found in content
