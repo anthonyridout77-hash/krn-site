@@ -1,9 +1,9 @@
 ---
 title: "Endometriosis Dietitian"
-seoTitle: "Endometriosis Dietitian Brisbane and Online"
+seoTitle: "Endometriosis Dietitian Brisbane | Telehealth Australia-wide"
 description: "Endometriosis dietitian Kat Ridout, Accredited Practising Dietitian, working alongside your GP and specialist. In person in Milton, Brisbane, or by telehealth anywhere in Australia. A Medicare rebate may apply with a GP Chronic Condition Management Plan."
 date: "2025-08-01"
-updated: "2026-12-02"
+updated: "2026-12-17"
 wpId: "413"
 wpUrl: "https://www.katridout.com.au/our-services/prenatal-nutrition-and-dietetics/endometriosis/"
 parent: "366"
@@ -11,6 +11,8 @@ parent: "366"
 
 
 ## Endometriosis
+
+Katrina Ridout is an Accredited Practising Dietitian (APD) who works with women with endometriosis, alongside their GP, gynaecologist or fertility clinic. She sees clients in person in Milton, Brisbane, and by telehealth anywhere in Australia.
 
 ## How Kat helps with endometriosis
 
@@ -56,17 +58,21 @@ Endometriosis symptoms can vary from woman to woman. Some may have mild symptoms
 - Fatigue and low energy
 - A heavy or aching feeling in the legs
 - Abdominal, back, shoulder or chest pain that follows a cyclical pattern
-- In some cases, difficulty conceivingIt’s important to remember that symptom severity does not always reflect the stage of the condition. Some women with advanced endometriosis may experience little pain, while others with mild forms can have significant symptoms.
+- In some cases, difficulty conceiving
+
+It’s important to remember that symptom severity does not always reflect the stage of the condition. Some women with advanced endometriosis may experience little pain, while others with mild forms can have significant symptoms.
 
 ### Endometriosis and fertility
-Many women with endometriosis go on to have healthy pregnancies, with or without fertility treatment. If you are trying to conceive, Kat layers fertility nutrition and supplements onto your plan and works alongside your GP and fertility specialist.
+Many women with endometriosis go on to have healthy pregnancies, with or without fertility treatment. If you are trying to conceive, Kat layers [fertility nutrition](/our-services/nutrition-for-fertility/) and supplements onto your plan and works alongside your GP and fertility specialist. If treatment is part of your plan, see [IVF nutrition](/our-services/prenatal-nutrition-and-dietetics/ivf-nutrition/).
 
 For some women, endometriosis can make it harder to conceive. This is often due to:
 
 - Reduced egg quality
 - Scarring of the fallopian tubes or ovaries
 - Damage to the uterine lining
-- Changes within the pelvic organs caused by blocked fallopian tubes or scar tissueWhile these factors can affect fertility, many women with endometriosis are still able to conceive naturally or with the right support and treatment.
+- Changes within the pelvic organs caused by blocked fallopian tubes or scar tissue
+
+While these factors can affect fertility, many women with endometriosis are still able to conceive naturally or with the right support and treatment.
 
 ### Can I still get pregnant with Endometriosis?
 Yes! Many women with endometriosis are still able to conceive, and most do so without assistance. Endometriosis-related infertility affects around one in four women with the condition, which means that the majority will go on to fall pregnant naturally.
@@ -79,6 +85,7 @@ To talk about nutrition support for endometriosis, [book a free 15-minute call](
 ### Further reading
 - [Can a telehealth endometriosis dietitian help manage symptoms?](/blogs/telehealth-endometriosis-dietitian-manage-symptoms/)
 - [Endometriosis diet and fertility](/blogs/endometriosis-diet-fertility/)
+- [Endometriosis and fertility nutrition: what a dietitian looks at](/blogs/endometriosis-dietitian-brisbane-fertility-nutrition/)
 - [Endometriosis awareness: what you need to know](/blogs/endometriosis-awareness-what-you-need-to-know/)
 
 ### Not sure where to start?
@@ -86,6 +93,22 @@ Book a free 15-minute call with Kat and bring your concerns. She will listen, as
 [Book a free 15-minute call](https://calendly.com/katridout/15-minute-investigative-callback)
 
 ## Frequently Asked Questions
+
+### Can I see an endometriosis dietitian in Brisbane or by telehealth?
+
+Yes. Kat sees clients in person at Milton, Brisbane, and by telehealth anywhere in Australia. The first consultation is 75 minutes and your written plan follows within 2 business days.
+
+### Do I need a referral to see an endometriosis dietitian?
+
+No. You can book directly without a referral. A Medicare rebate may apply with a GP Chronic Condition Management Plan referral, so ask your GP whether that applies to you.
+
+### Can a dietitian help with endometriosis if I am not trying to conceive?
+
+Yes. Kat works with women on the nutrition side of endometriosis at any stage, including gut symptoms such as bloating, energy and iron, and eating enough variety when some foods are hard to tolerate. Nutrition supports the care you receive from your GP or gynaecologist and does not replace it.
+
+### Is the low FODMAP diet used for endometriosis?
+
+It can be, for gut symptoms. In a 2025 Monash University study of 35 women with endometriosis and ongoing gut symptoms, 60% responded to a low FODMAP diet over 28 days, compared with 26% on the comparison diet. The study was small and short and all food was supplied, so larger and longer studies are needed. The diet is aimed at gut symptoms such as bloating and abdominal pain, it is not a treatment for endometriosis itself, and it should be done with a dietitian. Everybody responds differently, so your plan is reviewed and adjusted as you go.
 
 ### What is endometriosis?
 
@@ -109,7 +132,7 @@ Diet can potentially influence endometriosis symptoms and overall well-being, al
 
 - Managing oestrogen levels: Oestrogen plays a role in endometriosis, and some foods can affect oestrogen levels in the body. Cruciferous vegetables (such as broccoli, cauliflower, and Brussels sprouts) contain compounds that support oestrogen metabolism and may help maintain hormonal balance.
 
-It's important to note that dietary changes alone may not be sufficient to manage endometriosis, and it's advisable to consult with a healthcare professional or a Accredited Practising Dietitian who specialises in endometriosis to create a personalised diet plan based on individual needs and symptoms.
+It's important to note that dietary changes alone may not be sufficient to manage endometriosis, and it's advisable to consult with a healthcare professional or an Accredited Practising Dietitian to create a personalised diet plan based on individual needs and symptoms.
 
 ### What foods are good for the treatment of Endometriosis?
 
