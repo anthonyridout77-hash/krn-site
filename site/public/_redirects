@@ -20,6 +20,11 @@
 /consultation-request/ https://calendly.com/katridout/15-minute-investigative-callback 301
 /discovery-questionnaire/ https://calendly.com/katridout/15-minute-investigative-callback 301
 
+# Short link used in Kat's email replies -> her Zanda online booking page (consults).
+# 302 so it can be pointed elsewhere later without browsers caching it.
+/book-online https://clientportal.zandahealth.com/clientportal/katridout/AppointmentBooking/ClientAppointment 302
+/book-online/ https://clientportal.zandahealth.com/clientportal/katridout/AppointmentBooking/ClientAppointment 302
+
 # Shop, cart, guide and 7-day meal plan pages -> free meal plan page
 /shop/ /pregnancy-meal-plan/ 301
 /cart/ /pregnancy-meal-plan/ 301
