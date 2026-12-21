@@ -47,7 +47,7 @@ The most evidence-supported dietary strategy for endometriosis is an anti-inflam
 
 If you are trying to conceive and want advice that fits your own situation, book a free 15-minute call with Kat Ridout, Accredited Practising Dietitian. Brisbane based, telehealth Australia-wide.
 
-Read more about [endometriosis nutrition support with Kat](/our-services/prenatal-nutrition-and-dietetics/endometriosis/), in Milton or by telehealth.
+Read more about [endometriosis nutrition support with Kat](/our-services/prenatal-nutrition-and-dietetics/endometriosis/), in Milton or by telehealth. If you are trying to conceive, you can read more about [working with a fertility dietitian](/our-services/nutrition-for-fertility/).
 
 [Book a free 15-minute call](https://calendly.com/katridout/15-minute-investigative-callback)
 

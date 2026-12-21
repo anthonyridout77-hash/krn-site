@@ -58,6 +58,8 @@ When we work together, the first consult is all about you: your history, any dia
 
 From there we tweak and tweak at your reviews, and you can just email me in between. If you are trying to conceive, you can read more about [working with a fertility dietitian](/our-services/nutrition-for-fertility/).
 
+Read more about [PMOS (PCOS) nutrition support with Kat](/our-services/prenatal-nutrition-and-dietetics/polycystic-ovary-syndrome/), in Milton or by telehealth.
+
 I see women in person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064, and by telehealth anywhere in Australia. A Medicare rebate may be available for eligible patients on a GP Chronic Condition Management Plan, so it is worth asking your GP. If you would like to chat about whether it is right for you, call 1300 640 104 or visit [katridout.com.au](/) to book a free 15-minute call. This article is general information, not individual advice, and nutrition sits alongside your medical care, never in place of it.
 
 ## Key Takeaways

@@ -76,6 +76,8 @@ A pregnancy nutritionist or pregnancy dietitian can provide personalised advice 
 
 Supporting your hormones during pregnancy requires a multi-faceted approach that incorporates balanced nutrition, hydration, stress management, sleep, gentle exercise, and gut health. By adopting these natural strategies, you can help ensure that your hormones remain balanced and optimise your health and the health of your baby. As Katrina Ridout notes, making informed, holistic choices and consulting with a healthcare professional can help guide you through the hormonal changes of pregnancy with ease.
 
+Read more about [hormones and pregnancy support with Kat](/our-services/pregnancy-nutrition-and-dietetics/hormones-pregnancy/), in Milton or by telehealth.
+
 Recipes and lists only go so far. If you would like a plan built around your pregnancy, your appetite and your week, book a free 15-minute call with Kat Ridout, Accredited Practising Dietitian.
 
 [Book a free 15-minute call](https://calendly.com/katridout/15-minute-investigative-callback)
