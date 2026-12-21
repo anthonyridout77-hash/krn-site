@@ -1,0 +1,58 @@
+---
+/* Hub for the free nutrition tools. */
+import Base from '../../layouts/Base.astro';
+import BookBar from '../../components/BookBar.astro';
+import BookInline from '../../components/BookInline.astro';
+import PageScript from '../../components/PageScript.astro';
+import '../../styles/article.css';
+import '../../styles/tools.css';
+import { TOOLS, toolUrl } from '../../data/tools';
+import { breadcrumbList } from '../../lib/schema';
+const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
+const crumbs = [{ label: 'Home', href: '/' }, { label: 'Nutrition tools' }];
+const crumbLd = breadcrumbList(crumbs, pageUrl);
+const listLd = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Free nutrition tools', itemListElement: TOOLS.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.title, url: new URL(toolUrl(t.slug), Astro.site).toString() })) };
+---
+<Base title="Free Nutrition Calculators for Fertility and Pregnancy | Katrina Ridout Nutrition" description="Free Australian nutrition calculators from Accredited Practising Dietitian Katrina Ridout: pregnancy nutrient needs, caffeine, fish and mercury, protein and daily food serves.">
+  <Fragment slot="head">
+    {crumbLd && <script type="application/ld+json" set:html={JSON.stringify(crumbLd)} />}
+    <script type="application/ld+json" set:html={JSON.stringify(listLd)} />
+  </Fragment>
+  <section class="phero">
+    <div class="wrap tool-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Nutrition tools</span></nav>
+      <h1>Free nutrition tools</h1>
+      <p class="lede">Quick calculators for fertility, pregnancy and breastfeeding, built on Australian guidelines. No sign-up, and your answers are not saved.</p>
+      <p class="tool-by">From Katrina Ridout, Accredited Practising Dietitian.</p>
+    </div>
+  </section>
+  <article class="article">
+    <div class="wrap tool-wrap">
+      <div class="tool-grid">
+        {TOOLS.map((t) => (
+          <a class="tool-tile" href={toolUrl(t.slug)}>
+            <span class="who">{t.forWho}</span>
+            <h2>{t.title}</h2>
+            <p>{t.blurb}</p>
+            <span class="go">Open the tool</span>
+          </a>
+        ))}
+        <a class="tool-tile" href="https://check.katridout.com.au/?utm_source=katridout&utm_medium=tools&utm_campaign=food-check">
+          <span class="who">Anyone with recent bloods</span>
+          <h2>Blood test food check</h2>
+          <p>Type in a few numbers from your blood test and see which everyday foods to include for where you are right now.</p>
+          <span class="go">Open the tool</span>
+        </a>
+      </div>
+      <div class="prose tool-body">
+        <h2>Why these tools use Australian numbers</h2>
+        <p>Many online calculators use figures from the United States or the United Kingdom, which can differ from the advice your GP, midwife or dietitian follows here. Each tool on this page uses Australian sources: the Nutrient Reference Values and Australian Dietary Guidelines from the National Health and Medical Research Council, and food safety advice from Food Standards Australia New Zealand. Every tool lists its sources.</p>
+        <h2>What a calculator cannot do</h2>
+        <p>These tools give general figures for healthy adults. They cannot take into account your bloods, your medical history, nausea, food preferences or a condition such as PMOS (PCOS), gestational diabetes or endometriosis. Everybody's needs are different. If you would like a plan built around you, that is what Kat does in a <a href="/consultations/">consultation</a>, and a free 15-minute call is the place to start.</p>
+      </div>
+    </div>
+  </article>
+  <BookInline flush heading="Want a plan made for you? Book a free 15-minute call" campaign="tools" medium="tools-hub" />
+  <BookBar slot="after" />
+  <PageScript slot="after" />
+</Base>

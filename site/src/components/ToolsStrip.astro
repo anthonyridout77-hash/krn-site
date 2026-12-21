@@ -1,0 +1,28 @@
+---
+/* Promotes the free nutrition tools from the homepage and articles. */
+import { TOOLS, toolUrl } from '../data/tools';
+---
+<section class="toolstrip">
+  <div class="wrap">
+    <div class="ts-box">
+      <div>
+        <p class="ts-eyebrow">Free tools</p>
+        <h2>Quick answers, built on Australian guidelines</h2>
+        <p>How much caffeine is OK? Which fish are safe? What do you need more of right now? Try the free calculators from Kat Ridout, Accredited Practising Dietitian.</p>
+        <ul>{TOOLS.slice(0, 3).map((t) => (<li><a href={toolUrl(t.slug)}>{t.short}</a></li>))}</ul>
+      </div>
+      <a class="btn btn-line" href="/nutrition-tools/">See all nutrition tools</a>
+    </div>
+  </div>
+</section>
+<style>
+.toolstrip{padding-block:0 clamp(28px,4vw,44px)}
+.ts-box{border:1px solid var(--mint-2,#DCE9DF);border-radius:26px;padding:clamp(1.4rem,3.5vw,2.2rem);display:grid;gap:1rem;align-items:center;background:var(--mint)}
+@media (min-width:760px){.ts-box{grid-template-columns:1fr auto;gap:2rem}}
+.ts-eyebrow{color:var(--heading);font-weight:600;font-size:.85rem;margin:0 0 .3rem}
+.ts-box h2{font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.ts-box p{color:var(--fg-soft);margin-top:.4rem;max-width:40rem}
+.ts-box ul{list-style:none;padding:0;margin:.8rem 0 0;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
+.ts-box li a{color:var(--heading);font-weight:600;text-underline-offset:4px;text-decoration-color:var(--sage)}
+.ts-box .btn{white-space:nowrap;justify-self:start}
+</style>

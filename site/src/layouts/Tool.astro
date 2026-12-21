@@ -1,0 +1,130 @@
+---
+/* Layout for the free nutrition tools (/nutrition-tools/<slug>/). Everything is worked out in the
+   visitor's browser: nothing they enter is stored or sent. Tracking sends the tool name only. */
+import Base from './Base.astro';
+import BookBar from '../components/BookBar.astro';
+import BookInline from '../components/BookInline.astro';
+import PageScript from '../components/PageScript.astro';
+import '../styles/article.css';
+import '../styles/tools.css';
+import { TOOLS, SOURCES, toolUrl } from '../data/tools';
+import { ORG_ID, PERSON_ID, breadcrumbList } from '../lib/schema';
+
+interface Faq { q: string; a: string }
+interface Props {
+  slug: string;
+  h1?: string;
+  metaTitle: string;
+  description: string;
+  lede: string;
+  faq?: Faq[];
+  sources?: (keyof typeof SOURCES)[];
+  bookHeading?: string;
+}
+const { slug, h1, metaTitle, description, lede, faq = [], sources = [], bookHeading = 'Want a plan made for you? Book a free 15-minute call' } = Astro.props;
+const tool = TOOLS.find((t) => t.slug === slug)!;
+const title = h1 ?? tool.title;
+const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
+const crumbs = [{ label: 'Home', href: '/' }, { label: 'Nutrition tools', href: '/nutrition-tools/' }, { label: tool.short }];
+const crumbLd = breadcrumbList(crumbs, pageUrl);
+const appLd = {
+  '@context': 'https://schema.org', '@type': 'WebApplication', name: title, url: pageUrl, description,
+  applicationCategory: 'HealthApplication', operatingSystem: 'Any', inLanguage: 'en-AU', isAccessibleForFree: true,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'AUD' },
+  author: { '@type': 'Person', '@id': PERSON_ID, name: 'Katrina Ridout', jobTitle: 'Accredited Practising Dietitian' },
+  publisher: { '@id': ORG_ID },
+};
+const faqLd = faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } : null;
+const others = TOOLS.filter((t) => t.slug !== slug);
+---
+<Base title={`${metaTitle} | Katrina Ridout Nutrition`} description={description}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(appLd)} />
+    {crumbLd && <script type="application/ld+json" set:html={JSON.stringify(crumbLd)} />}
+    {faqLd && <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />}
+  </Fragment>
+
+  <section class="phero">
+    <div class="wrap tool-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        {crumbs.map((c, i) => (<>{i > 0 && <span aria-hidden="true">/</span>}{c.href ? <a href={c.href}>{c.label}</a> : <span>{c.label}</span>}</>))}
+      </nav>
+      <h1>{title}</h1>
+      <p class="lede">{lede}</p>
+      <p class="tool-by">Free tool from Katrina Ridout, Accredited Practising Dietitian. Built on Australian guidelines.</p>
+    </div>
+  </section>
+
+  <article class="article" data-tool={slug} data-clarity-mask="true">
+    <div class="wrap tool-wrap">
+      <slot />
+      <p class="tool-private">Your answers are worked out on this page. They are not saved and are not sent to us.</p>
+
+      <div class="prose tool-body">
+        <slot name="guide" />
+
+        {faq.length > 0 && (
+          <>
+            <h2>Common questions</h2>
+            <div class="faq-list">
+              {faq.map((f) => (<details class="faq"><summary>{f.q}</summary><div class="faq-a"><p>{f.a}</p></div></details>))}
+            </div>
+          </>
+        )}
+
+        <p class="tool-note">This tool gives general information for healthy adults. It is a guide, not a diagnosis or personal advice, and everybody's needs are different. Talk with your GP, midwife, obstetrician or an Accredited Practising Dietitian about what is right for you.</p>
+
+        {sources.length > 0 && (
+          <>
+            <h2>Where the numbers come from</h2>
+            <ul class="tool-sources">
+              {sources.map((k) => (<li><a href={SOURCES[k].href} rel="noopener">{SOURCES[k].label}</a></li>))}
+            </ul>
+          </>
+        )}
+      </div>
+
+      <nav class="tool-more" aria-label="More nutrition tools">
+        <h2 style="font-size:1.3rem">More free tools</h2>
+        <ul>
+          {others.map((t) => (<li><a href={toolUrl(t.slug)}>{t.short}</a></li>))}
+          <li><a href="https://check.katridout.com.au/?utm_source=katridout&utm_medium=tools&utm_campaign=food-check">Blood test food check</a></li>
+        </ul>
+      </nav>
+    </div>
+  </article>
+
+  <BookInline flush heading={bookHeading} campaign="tools" medium={slug} />
+
+  <BookBar slot="after" />
+  <PageScript slot="after" />
+  <script is:inline slot="after">
+  /* Shared helpers for the tools: steppers, result reveal and name-only tracking. */
+  (function(){
+    var root = document.querySelector('[data-tool]'); if (!root) return;
+    var name = root.getAttribute('data-tool'), sent = false;
+    window.krnTool = {
+      val: function(id){ var s = root.querySelector('.stepper[data-id="' + id + '"]'); return s ? parseFloat(s.getAttribute('data-val') || '0') : 0; },
+      radio: function(n){ var r = root.querySelector('input[name="' + n + '"]:checked'); return r ? r.value : ''; },
+      show: function(el){ if (el.hidden) el.hidden = false; if (!sent) { sent = true; (window.dataLayer = window.dataLayer || []).push({ event: 'krn_tool_result', tool: name }); } },
+      fmt: function(n){ return (Math.round(n * 10) / 10).toString().replace(/\.0$/, ''); }
+    };
+    root.addEventListener('click', function(e){
+      var b = e.target.closest ? e.target.closest('.stepper button') : null;
+      if (b) {
+        var s = b.parentElement, step = parseFloat(s.getAttribute('data-step') || '1'), max = parseFloat(s.getAttribute('data-max') || '12');
+        var v = parseFloat(s.getAttribute('data-val') || '0') + (b.hasAttribute('data-up') ? step : -step);
+        v = Math.max(0, Math.min(max, Math.round(v * 2) / 2));
+        s.setAttribute('data-val', v); s.querySelector('output').textContent = window.krnTool.fmt(v);
+        root.dispatchEvent(new CustomEvent('tool:change'));
+        return;
+      }
+      var a = e.target.closest ? e.target.closest('a[data-tool-cta]') : null;
+      if (a) (window.dataLayer = window.dataLayer || []).push({ event: 'krn_tool_cta', tool: name });
+    });
+    root.addEventListener('change', function(){ root.dispatchEvent(new CustomEvent('tool:change')); });
+    root.addEventListener('input', function(e){ if (e.target.matches && e.target.matches('input[type=number]')) root.dispatchEvent(new CustomEvent('tool:change')); });
+  })();
+  </script>
+  <slot name="script" slot="after" />
+</Base>
