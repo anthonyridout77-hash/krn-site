@@ -15,6 +15,7 @@ export const SAME_AS = [
   'https://member.dietitiansaustralia.org.au/FAAPD_Profile?ID=38519',
   'https://www.healthdirect.gov.au/australian-health-services/healthcare-service/milton-4064-qld/katrina-ridout-nutrition/dietetics/ceeb330b-3c2e-40f5-8370-81d1dac35fc4',
   'https://www.miltonvillagemedical.com.au/katrinaridout',
+  'https://www.halaxy.com/profile/mrs-katrina-ridout/dietitian/596151',
 ];
 
 export const ADDRESS = {
