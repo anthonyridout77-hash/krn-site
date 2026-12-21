@@ -1,6 +1,7 @@
 ---
 title: "How much caffeine and alcohol is okay when trying to conceive?"
-description: "Trying to conceive and wondering about coffee and wine? Here is what the Australian guidance says about caffeine and alcohol, and a few simple little switches that help."
+seoTitle: "Caffeine and Alcohol When Trying to Conceive"
+description: "The current Australian guidance is to keep caffeine to around 200 mg a day, which is roughly two coffees, while you are trying to conceive."
 date: "2026-10-21"
 updated: "2026-10-21"
 categories:
