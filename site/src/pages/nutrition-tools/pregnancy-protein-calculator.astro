@@ -7,38 +7,35 @@ const faq = [
   { q: 'How much protein do I need when pregnant?', a: 'The Australian Recommended Dietary Intake is 60 grams a day in the second and third trimesters, or 1.0 gram per kilogram of body weight. In the first trimester it is the same as before pregnancy: 46 grams a day, or 0.75 grams per kilogram.' },
   { q: 'How much protein do I need when breastfeeding?', a: 'The Australian Recommended Dietary Intake is 67 grams a day, or 1.1 grams per kilogram of body weight.' },
   { q: 'Do I need protein powder?', a: 'Most women can reach these targets with food. Protein at each meal and snack, such as eggs, yoghurt, milk, meat, fish, tofu, legumes and nuts, usually covers it. If nausea, food aversions or a vegetarian or vegan diet make that hard, talk with a dietitian before buying supplements, as some are not suitable in pregnancy.' },
-  { q: 'Do I have to enter my weight?', a: 'No. Weight is optional. Without it the calculator uses the standard Australian daily figure for your stage.' },
   { q: 'Is more protein better?', a: 'Not necessarily. The target is a level that meets the needs of nearly all healthy women at that stage. Spreading protein across the day is more useful than a large amount at one meal.' },
 ];
 const data = { stages: PROTEIN_STAGES, foods: PROTEIN_FOODS };
 ---
 <Tool slug="pregnancy-protein-calculator" metaTitle="Pregnancy Protein Calculator (Australian RDI)"
   description="Free calculator: find your daily protein target for preconception, each trimester and breastfeeding using Australian RDIs, then build a day of food to match."
-  lede="Pick your stage to see your daily protein target, then tap foods to see how a day adds up."
-  faq={faq} sources={['nrv', 'afcd']} bookHeading="Struggling to eat enough? Book a free 15-minute call">
+  lede="The Australian target is 60 g of protein a day in the second and third trimesters and 67 g when breastfeeding. Pick your stage, then tap foods to see how a day adds up."
+  faq={faq} sources={['nrv', 'afcd']}>
   <div class="tool-card">
     <fieldset>
       <legend>Where are you right now?</legend>
       <div class="chips">
-        {PROTEIN_STAGES.map((s) => (<label><input type="radio" name="stage" value={s.id} />{s.label}</label>))}
+        {PROTEIN_STAGES.map((s) => (<label><input type="radio" name="stage" value={s.id} /><span>{s.label}</span></label>))}
       </div>
     </fieldset>
-    <label class="tool-label" for="kg">Your weight in kilograms (optional)</label>
-    <p class="tool-hint">Skip this if you would rather not. The calculator will use the standard daily figure.</p>
-    <input class="tool-input" id="kg" type="number" inputmode="decimal" min="35" max="200" step="0.5" autocomplete="off">
-    <div class="tool-result" id="res" hidden aria-live="polite">
+    <div class="tool-result" id="res" hidden>
       <p class="tool-big" id="resBig"></p>
       <p id="resP"></p>
-      <h3 style="margin-top:1.2rem">Build your day</h3>
+      <ToolNext heading="Hard to get there most days?" text="Nausea, food aversions, a busy week or a vegetarian diet can all make protein harder. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
+      <h3 style="margin-top:1.6rem">Build your day</h3>
       <p class="tool-hint" style="margin-top:.3rem">Tap the foods you would eat in a day. Amounts are approximate.</p>
-      <div class="steps">
+      <div class="tool-steps" role="group" aria-label="Foods in your day">
         {PROTEIN_FOODS.map((f) => (<Stepper id={f.id} label={f.label} hint={`about ${f.g} g protein`} max={6} />))}
       </div>
       <p class="tool-big" id="sumBig" style="font-size:1.5rem;margin-top:1rem"></p>
       <div class="meter" aria-hidden="true"><i id="sumBar"></i></div>
       <p id="sumP"></p>
-      <ToolNext heading="Hard to get there most days?" text="Nausea, food aversions, a busy week or a vegetarian diet can all make protein harder. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
     </div>
+    <noscript><p>This calculator needs JavaScript. The figures it uses are in the guide below.</p></noscript>
   </div>
 
   <Fragment slot="guide">
@@ -49,9 +46,10 @@ const data = { stages: PROTEIN_STAGES, foods: PROTEIN_FOODS };
         {PROTEIN_STAGES.map((s) => (<tr><th scope="row">{s.label}</th><td>{s.g} g</td><td>{s.perKg} g</td></tr>))}
       </tbody>
     </table>
-    <p>The grams-a-day figures are the Australian Recommended Dietary Intakes, based on a reference body weight. If you enter your weight, the calculator uses the per-kilogram figure instead.</p>
+    <p>The grams-a-day figures are the Australian Recommended Dietary Intakes for women aged 19 and over, based on a reference body weight. Targets differ for teenagers. A dietitian can work out a figure for you.</p>
     <h2>Getting protein across the day</h2>
     <p>Aim for a protein food at each meal and most snacks: eggs or yoghurt at breakfast, tuna, chicken, tofu or legumes at lunch, and meat, fish or a plant protein at dinner. Milk, cheese, nuts and nut butter fill the gaps in between.</p>
+    <p>Related: <a href="/our-services/pregnancy-nutrition-and-dietetics/">pregnancy nutrition</a>, <a href="/our-services/pregnancy-nutrition-and-dietetics/specialty-diets-during-pregnancy/">vegetarian and other specialty diets in pregnancy</a> and <a href="/our-services/postnatal-nutrition/">postnatal nutrition</a> with Kat.</p>
   </Fragment>
 
   <script is:inline slot="script" define:vars={{ data }}>
@@ -60,19 +58,16 @@ const data = { stages: PROTEIN_STAGES, foods: PROTEIN_FOODS };
     function render(){
       var id = K.radio('stage'); if (!id) return;
       var st = data.stages.filter(function(x){ return x.id === id; })[0];
-      var kg = parseFloat(document.getElementById('kg').value), useKg = kg >= 35 && kg <= 200;
-      var target = useKg ? Math.round(kg * st.perKg) : st.g;
+      var target = st.g;
       document.getElementById('resBig').textContent = 'About ' + target + ' g of protein a day';
-      document.getElementById('resP').textContent = useKg
-        ? 'That is ' + st.perKg + ' g for each kilogram of body weight, the Australian recommended intake for your stage.'
-        : 'That is the Australian recommended daily intake for your stage (' + st.perKg + ' g for each kilogram of body weight).';
+      document.getElementById('resP').textContent = 'That is the Australian recommended daily intake for your stage. It is set at ' + st.perKg + ' g for each kilogram of body weight for a reference adult, so your own needs may be a little lower or higher.';
       var sum = 0; data.foods.forEach(function(f){ sum += K.val(f.id) * f.g; });
       document.getElementById('sumBig').textContent = sum ? 'Your day so far: about ' + sum + ' g' : '';
       document.getElementById('sumBar').style.width = Math.min(100, Math.round(sum / target * 100)) + '%';
       document.getElementById('sumP').textContent = !sum ? '' : sum >= target
         ? 'That day meets your target. Grain foods and vegetables add a little more on top.'
         : 'About ' + (target - sum) + ' g to go. ' + (target - sum <= 15 ? 'One more protein food at a meal or snack would cover it.' : 'Adding a protein food to each meal and snack is the simplest way to close the gap.');
-      K.show(res);
+      K.show(res, 'About ' + target + ' g a day', true);
     }
     root.addEventListener('tool:change', render);
   })();

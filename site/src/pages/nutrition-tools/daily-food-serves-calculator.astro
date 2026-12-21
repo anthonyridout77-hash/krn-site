@@ -14,20 +14,22 @@ const data = { groups: SERVE_GROUPS, targets: SERVE_TARGETS };
 <Tool slug="daily-food-serves-calculator" metaTitle="Daily Food Serves Calculator (Australian Guidelines)"
   description="Free calculator: tally your day against the Australian Dietary Guidelines for your age and stage, including pregnancy and breastfeeding, and see what to add."
   lede="Choose who you are, then tap in what you ate today. The tally shows which of the five food groups have room to add."
-  faq={faq} sources={['adgServes', 'adgPregnancy']} bookHeading="Want help filling the gaps? Book a free 15-minute call">
+  faq={faq} sources={['adgServes', 'adgPregnancy']}>
   <div class="tool-card">
     <fieldset>
       <legend>Who is this for?</legend>
       <div class="chips">
-        {SERVE_TARGETS.map((t, i) => (<label><input type="radio" name="who" value={t.id} checked={i === 0} />{t.label}</label>))}
+        {SERVE_TARGETS.map((t, i) => (<label><input type="radio" name="who" value={t.id} checked={i === 0} /><span>{t.label}</span></label>))}
       </div>
     </fieldset>
-    <span class="tool-label">Serves you had today</span>
+    <fieldset>
+      <legend>Serves you had today</legend>
     <p class="tool-hint">Half serves are fine. A rough tally is all you need.</p>
-    <div class="steps">
+    <div class="tool-steps">
       {SERVE_GROUPS.map((g) => (<Stepper id={g.id} label={g.name} hint={`One serve: ${g.serve}`} step={0.5} max={14} />))}
     </div>
-    <div class="tool-result" id="res" aria-live="polite">
+    </fieldset>
+    <div class="tool-result" id="res" hidden>
       <h2 id="resH">Your daily guide</h2>
       <p id="resP"></p>
       <table class="tool-table">
@@ -36,6 +38,7 @@ const data = { groups: SERVE_GROUPS, targets: SERVE_TARGETS };
       </table>
       <ToolNext heading="Knowing the gaps is a good start" text="Closing them in a way that suits your tastes, budget and week is what a dietitian does. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." alt="foodcheck" />
     </div>
+    <noscript><p>This calculator needs JavaScript. The figures it uses are in the guide below.</p></noscript>
   </div>
 
   <Fragment slot="guide">
@@ -43,21 +46,23 @@ const data = { groups: SERVE_GROUPS, targets: SERVE_TARGETS };
     <table>
       <thead><tr><th scope="col">Who</th><th scope="col">Vegetables</th><th scope="col">Fruit</th><th scope="col">Grains</th><th scope="col">Protein foods</th><th scope="col">Dairy</th></tr></thead>
       <tbody>
-        {SERVE_TARGETS.map((t) => (<tr><th scope="row">{t.label}</th>{t.serves.map((s) => (<td>{String(s).replace('.5', '½').replace(/^0½/, '½')}</td>))}</tr>))}
+        {SERVE_TARGETS.map((t) => (<tr><th scope="row">{t.label}</th>{t.serves.map((s) => (<td>{String(s).replace('.5', '½')}</td>))}</tr>))}
       </tbody>
     </table>
-    <p>These are average daily serves for adults of average height with low to moderate activity. Taller or more active people need more. They are a guide to aim for across the week, not a test to pass each day.</p>
+    <p>These are average daily serves for adults aged 19 and over of average height with low to moderate activity. Taller or more active people need more. They are a guide to aim for across the week, not a test to pass each day.</p>
     <h2>What one serve looks like</h2>
     <ul>
       {SERVE_GROUPS.map((g) => (<li><strong>{g.name}.</strong> {g.serve}.</li>))}
     </ul>
+    <p>Related: <a href="/our-services/dietitian/">general nutrition</a>, <a href="/our-services/pregnancy-nutrition-and-dietetics/">pregnancy nutrition</a> and <a href="/our-services/postnatal-nutrition/">postnatal nutrition</a> with Kat.</p>
   </Fragment>
 
   <script is:inline slot="script" define:vars={{ data }}>
   (function(){
-    var root = document.querySelector('[data-tool]'), res = document.getElementById('res'), K = window.krnTool, used = false;
+    var root = document.querySelector('[data-tool]'), res = document.getElementById('res'), K = window.krnTool;
     function render(){
       var who = K.radio('who') || 'w19', t = data.targets.filter(function(x){ return x.id === who; })[0];
+      res.hidden = false;
       var tb = document.getElementById('resB'); tb.textContent = '';
       var short = [], any = 0;
       data.groups.forEach(function(g, i){
@@ -78,7 +83,11 @@ const data = { groups: SERVE_GROUPS, targets: SERVE_TARGETS };
         h.textContent = 'Room to add: ' + short.slice(0, 2).map(function(s){ return s.n; }).join(' and ');
         p.textContent = 'The biggest gap today is ' + short[0].n + ', by about ' + K.fmt(short[0].d) + ' serve' + (short[0].d === 1 ? '' : 's') + '. One day is only a snapshot. If this is a usual day, adding one serve to that group is a good first step.';
       }
-      if (!used) { used = true; K.show(res); }
+      K.next(short.length ? 'Want help adding more ' + short[0].n + '?' : 'A good day. Want it to be your usual day?',
+        short.length ? 'There is usually a reason a food group is hard: nausea, time, budget, taste. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'
+          : 'Keeping this up through nausea, cravings and a busy week is the harder part. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.',
+        who === 'preg' || who === 'bf' ? 'mealplan' : 'foodcheck');
+      K.show(res, short.length ? 'Room to add ' + short[0].n : 'All five groups covered');
     }
     root.addEventListener('tool:change', render);
     render();

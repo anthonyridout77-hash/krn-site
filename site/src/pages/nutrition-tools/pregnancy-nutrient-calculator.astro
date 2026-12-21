@@ -4,7 +4,7 @@ import ToolNext from '../../components/ToolNext.astro';
 import { STAGES, NUTRIENTS } from '../../data/tools';
 const faq = [
   { q: 'Do I need to hit every target every day?', a: 'No. These are average daily targets for healthy women, so think across a week rather than one day. Some days will be higher and some lower, especially if nausea or tiredness gets in the way.' },
-  { q: 'Can I get all of this from food?', a: 'Food covers most of it. The exceptions in Australian guidance are folic acid and iodine: a daily supplement with at least 400 micrograms of folic acid is recommended when planning a pregnancy and for the first three months, and a daily supplement with 150 micrograms of iodine is recommended when planning, pregnant or breastfeeding. Check with your GP first if you have a thyroid condition. Iron is individual, so ask your GP or midwife about checking your levels.' },
+  { q: 'Can I get all of this from food?', a: 'Food covers most of it. The exceptions in Australian guidance are folic acid and iodine: a daily supplement with at least 400 micrograms of folic acid is recommended when planning a pregnancy and for the first three months, and a daily supplement with 150 micrograms of iodine is recommended when planning, pregnant or breastfeeding. Check with your GP first if you have a thyroid condition. Some women are advised a higher dose of folic acid by their doctor, so ask your GP which dose suits you. Iron is individual, so ask your GP or midwife about checking your levels.' },
   { q: 'Why does the iron target drop when breastfeeding?', a: 'The breastfeeding figure assumes your periods have not returned yet, so you are losing less iron. If your iron was low in pregnancy or after birth, your own needs may be higher. Your GP can check.' },
   { q: 'Are these figures for Australia?', a: 'Yes. They are the Nutrient Reference Values for Australia and New Zealand, set by the National Health and Medical Research Council, for women aged 19 to 50.' },
 ];
@@ -13,30 +13,30 @@ const data = { stages: STAGES, nutrients: NUTRIENTS };
 <Tool slug="pregnancy-nutrient-calculator" metaTitle="Pregnancy Nutrient Calculator (Australian Targets)" h1="Pregnancy nutrient needs calculator"
   description="Free Australian calculator: see your daily folate, iodine, iron, choline, calcium and protein targets for preconception, each trimester and breastfeeding."
   lede="Pick your stage to see your daily targets for the nutrients that matter most, how they have changed, and the everyday foods that supply them."
-  faq={faq} sources={['nrv', 'adgPregnancy']} bookHeading="Want these targets turned into meals? Book a free 15-minute call">
+  faq={faq} sources={['nrv', 'adgPregnancy']}>
   <div class="tool-card">
     <fieldset>
       <legend>Where are you right now?</legend>
       <div class="chips">
-        {STAGES.map((s) => (<label><input type="radio" name="stage" value={s.id} />{s.label}</label>))}
+        {STAGES.map((s) => (<label><input type="radio" name="stage" value={s.id} /><span>{s.label}</span></label>))}
       </div>
     </fieldset>
-    <div class="tool-result" id="res" hidden aria-live="polite">
-      <h2 id="resH"></h2>
+    <div class="tool-result" id="res" hidden>
+      <p class="tool-result-h" id="resH"></p>
       <p id="resP"></p>
       <table class="tool-table">
         <thead><tr><th scope="col">Nutrient</th><th scope="col">Daily target</th></tr></thead>
         <tbody id="resB"></tbody>
       </table>
       <p id="resS" style="font-size:.93rem"></p>
-      <ToolNext heading="Knowing the targets is the easy part" text="Fitting them into real meals around nausea, work and family is where a dietitian helps. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
+      <ToolNext heading="Knowing the targets is the easy part" text="Fitting them into real meals around nausea, work and family is the harder part. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
     </div>
     <noscript><p>This calculator needs JavaScript. The full table of targets is in the guide below.</p></noscript>
   </div>
 
   <Fragment slot="guide">
     <h2>Daily targets at every stage</h2>
-    <p>For women aged 19 to 50. RDI is the Recommended Dietary Intake and AI is the Adequate Intake.</p>
+    <p>For women aged 19 to 50. Targets differ for teenagers, so if you are under 19 ask your GP, midwife or dietitian. RDI is the Recommended Dietary Intake and AI is the Adequate Intake.</p>
     <table>
       <thead><tr><th scope="col">Nutrient</th><th scope="col">Before pregnancy</th><th scope="col">Pregnant</th><th scope="col">Breastfeeding</th></tr></thead>
       <tbody>
@@ -46,6 +46,7 @@ const data = { stages: STAGES, nutrients: NUTRIENTS };
     <h2>How to use your results</h2>
     <p>Start with one or two nutrients where the jump is biggest for your stage, then look at which of the listed foods you already eat and could have a little more often. Small, regular additions matter more than a perfect day.</p>
     <p>If you follow a vegetarian or vegan diet, have a food allergy, are expecting twins, or have a condition such as PMOS (PCOS), gestational diabetes, thyroid disease or coeliac disease, your needs can differ from these general figures. That is the kind of plan Kat builds in a <a href="/consultations/">consultation</a>.</p>
+    <p>Related: <a href="/our-services/nutrition-for-fertility/">nutrition for fertility</a>, <a href="/our-services/pregnancy-nutrition-and-dietetics/">pregnancy nutrition</a> and <a href="/our-services/postnatal-nutrition/">postnatal nutrition</a> with Kat.</p>
   </Fragment>
 
   <script is:inline slot="script" define:vars={{ data }}>
@@ -53,7 +54,7 @@ const data = { stages: STAGES, nutrients: NUTRIENTS };
     var root = document.querySelector('[data-tool]'), res = document.getElementById('res');
     var intro = {
       planning: ['Planning a pregnancy', 'Your food targets are the same as for any woman your age. What changes now is getting folate and iodine in place before you conceive.'],
-      t1: ['First trimester', 'Folate, iodine and iron targets have already risen. Protein has not yet. If nausea is making food hard, do what you can and go gently.'],
+      t1: ['First trimester', 'Folate, iodine and iron targets have already risen. Protein has not yet. If nausea is making food hard, do what you can and go gently. See your GP or midwife if you cannot keep food or fluids down.'],
       t2: ['Second trimester', 'All of the pregnancy targets now apply, including the higher protein target.'],
       t3: ['Third trimester', 'The same targets as the second trimester. Iron needs are at their highest now as your blood volume peaks.'],
       bf: ['Breastfeeding', 'Iodine, choline, protein and fluids rise again to support your milk. Iron drops while your periods are away.']
@@ -67,22 +68,23 @@ const data = { stages: STAGES, nutrients: NUTRIENTS };
         var preg = st === 't1' || st === 't2' || st === 't3';
         var v = st === 'bf' ? n.bf : preg ? (n.pregFrom === 't2' && st === 't1' ? n.base : n.preg) : n.base;
         var tr = document.createElement('tr'), th = document.createElement('th'), td = document.createElement('td');
-        th.scope = 'row';
+        th.scope = 'row'; th.textContent = n.name;
+        var tr2 = document.createElement('tr'), td2 = document.createElement('td'); td2.colSpan = 2; td2.className = 'more';
         var d = document.createElement('details'), sm = document.createElement('summary'), p1 = document.createElement('p'), p2 = document.createElement('p');
-        sm.textContent = n.name; p1.textContent = n.why; p2.textContent = 'Foods: ' + n.foods;
-        d.appendChild(sm); d.appendChild(p1); d.appendChild(p2); th.appendChild(d);
+        sm.textContent = 'Why it matters and where to find ' + n.name.toLowerCase(); p1.textContent = n.why; p2.textContent = 'Foods: ' + n.foods;
+        d.appendChild(sm); d.appendChild(p1); d.appendChild(p2); td2.appendChild(d); tr2.appendChild(td2);
         td.className = 'num'; td.textContent = v + ' ' + n.unit;
         var c = document.createElement('span'); c.className = 'chg';
         if (st !== 'planning') { var pc = Math.round((v - n.base) / n.base * 100); c.textContent = pc === 0 ? 'same as before pregnancy' : (pc > 0 ? 'up ' + pc + '%' : 'down ' + Math.abs(pc) + '%') + ' on before pregnancy'; }
         else c.textContent = n.kind;
-        td.appendChild(c); tr.appendChild(th); tr.appendChild(td); tb.appendChild(tr);
+        td.appendChild(c); tr.appendChild(th); tr.appendChild(td); tb.appendChild(tr); tb.appendChild(tr2);
       });
       document.getElementById('resS').textContent = st === 'bf'
         ? 'Supplements: Australian guidance recommends a daily supplement with 150 micrograms of iodine while breastfeeding. Check with your GP first if you have a thyroid condition.'
         : (st === 'planning' || st === 't1')
-          ? 'Supplements: Australian guidance recommends a daily supplement with at least 400 micrograms of folic acid from at least one month before pregnancy through the first three months, and 150 micrograms of iodine. Check with your GP first if you have a thyroid condition.'
+          ? 'Supplements: Australian guidance recommends a daily supplement with at least 400 micrograms of folic acid from at least one month before pregnancy through the first three months, and 150 micrograms of iodine. Check with your GP first if you have a thyroid condition. Some women are advised a higher dose by their doctor, for example with diabetes, some medicines or a previous pregnancy affected by a neural tube defect. Ask your GP which dose suits you.'
           : 'Supplements: Australian guidance recommends a daily supplement with 150 micrograms of iodine through pregnancy. Check with your GP first if you have a thyroid condition. Ask your GP or midwife about your iron levels.';
-      window.krnTool.show(res);
+      window.krnTool.show(res, intro[st][0] + ' targets ready', true);
     }
     root.addEventListener('tool:change', render);
   })();

@@ -6,14 +6,14 @@
    Base.astro): generic source, medium and campaign only; no click IDs, search terms or page paths.
    The iframe carries data-krn="1" so the GTM tag does not rewrite it with raw values afterwards. */
 import { BOOK_URL } from '../lib/content';
-interface Props { campaign?: string; medium?: string; heading?: string; id?: string; flush?: boolean }
-const { campaign = '', medium = '', heading = 'Book a free 15-minute call', id = 'book', flush = false } = Astro.props;
+interface Props { campaign?: string; medium?: string; heading?: string; id?: string; flush?: boolean; sub?: string }
+const { campaign = '', medium = '', heading = 'Book a free 15-minute call', id = 'book', flush = false, sub = 'Kat calls you at the time you book.' } = Astro.props;
 const fallback = campaign ? `${BOOK_URL}?utm_source=website&utm_medium=${medium}&utm_campaign=${campaign}` : BOOK_URL;
 ---
 <section class:list={['book-inline', { flush }]} id={id} aria-labelledby={`${id}-h`} data-book-inline data-url={BOOK_URL} data-medium={medium} data-campaign={campaign}>
   <div class="book-inline-in">
     <h2 id={`${id}-h`} tabindex="-1">{heading}</h2>
-    <p class="book-inline-sub">Kat calls you at the time you book.</p>
+    <p class="book-inline-sub">{sub}</p>
     <div class="book-inline-cal" data-book-target>
       <p class="book-inline-load"><a class="btn btn-coral" href={fallback}>See available times</a></p>
     </div>

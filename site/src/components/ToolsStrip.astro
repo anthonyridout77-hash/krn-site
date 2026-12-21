@@ -9,7 +9,7 @@ import { TOOLS, toolUrl } from '../data/tools';
         <p class="ts-eyebrow">Free tools</p>
         <h2>Quick answers, built on Australian guidelines</h2>
         <p>How much caffeine is OK? Which fish are safe? What do you need more of right now? Try the free calculators from Kat Ridout, Accredited Practising Dietitian.</p>
-        <ul>{TOOLS.slice(0, 3).map((t) => (<li><a href={toolUrl(t.slug)}>{t.short}</a></li>))}</ul>
+        <ul>{TOOLS.map((t) => (<li><a href={toolUrl(t.slug)}>{t.short}</a></li>))}</ul>
       </div>
       <a class="btn btn-line" href="/nutrition-tools/">See all nutrition tools</a>
     </div>

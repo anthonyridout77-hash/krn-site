@@ -23,17 +23,24 @@ Figures live in `site/src/data/tools.ts`. Change a figure there and here togethe
 | Fluids AI women 2.1 L (about 8 cups) | | NRV (water) |
 | Folic acid supplement, at least 400 µg, planning and first 3 months | | Australian Dietary Guidelines |
 
-## From the NRVs but the page could not be opened on 22 Dec: Kat to confirm
+## Confirmed by the council's clinical judge on 22 Dec 2026 (NHMRC NRV summary and PDFs)
 - Iron RDI women 19 to 50: 18 mg
 - Folate RDI 400 / 600 / 500 µg DFE
-- Fluids AI pregnancy 2.3 L (9 cups), breastfeeding 2.6 L (10 cups)
+- Fluids AI 2.1 / 2.3 / 2.6 L
 - Protein RDI breastfeeding 67 g (1.1 g/kg)
+- NHMRC iodine statement: 150 µg daily when pregnant, breastfeeding or considering pregnancy, with the thyroid caveat
+- Folic acid at least 400 µg from one month before to the end of the first trimester (Pregnancy, Birth and Baby)
+
+## Not confirmed: Kat to check
+- Protein per food (list below)
+- Energy drink label line ("not recommended in pregnancy or breastfeeding", Food Standards Code 2.6.4)
+- Higher-dose folic acid caveat wording
+- Salmon and tinned tuna named as "other fish" choices
 
 ## Wording that is Kat's clinical call
 - Iodine supplement 150 µg a day when planning, pregnant or breastfeeding (NHMRC statement), with "check with your GP first if you have a thyroid condition".
 - Folic acid "from at least one month before pregnancy".
 - Caffeine FAQ on trying to conceive ("some women choose to follow the pregnancy limit").
-- Fish checker naming salmon, barramundi and tinned tuna as lower mercury choices.
 - Protein per food (approximate, rounded; Australian Food Composition Database): 2 eggs 13 g, Greek yoghurt 200 g 12 g, milk 250 mL 9 g, cheese 40 g 10 g, chicken 100 g 28 g, lean beef 100 g 30 g, fish 100 g 24 g, tuna 95 g tin 20 g, firm tofu 150 g 18 g, legumes 1 cup 14 g, nuts 30 g 6 g, peanut butter 1 tbsp 5 g, bread 2 slices 8 g, oats ½ cup 5 g.
 - Protein powder FAQ.
 - The "why" and "foods" line for each nutrient.
@@ -41,6 +48,6 @@ Figures live in `site/src/data/tools.ts`. Change a figure there and here togethe
 
 ## Deliberate choices
 - No BMI, kilojoule, weight gain or weight loss tools. The serves tool only ever shows room to add.
-- Weight is optional in the protein tool.
-- Nothing a visitor enters is saved or sent. Tracking sends the tool name only (`krn_tool_result`, `krn_tool_cta`). The tool area is masked from Clarity.
+- No tool asks for weight. The protein tool uses the standard daily figure.
+- Tool answers are never saved or sent. The only thing sent is a first name and email if the visitor chooses the meal plan form (same Make route as /pregnancy-meal-plan/). Tracking sends the tool name only (`krn_tool_result`, `krn_tool_cta`). The tool area is masked from Clarity.
 - Every result ends with one step: the free call calendar on the same page (`utm_campaign=tools`, `utm_medium=<tool>`).

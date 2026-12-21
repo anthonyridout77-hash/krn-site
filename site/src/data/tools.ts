@@ -12,6 +12,10 @@ export const TOOLS: ToolMeta[] = [
   { slug: 'pregnancy-protein-calculator', title: 'Pregnancy protein calculator', short: 'Protein by stage', blurb: 'Find your daily protein target for your stage, then build a day of food that gets you there.', forWho: 'Planning, pregnant, breastfeeding' },
 ];
 
+/* ISO date of Kat's last clinical review, e.g. '2026-12-23'. Leave empty until she has signed off
+   docs/nutrition-tools-kat-review.md: the reviewed line and schema only appear once this is set. */
+export const REVIEWED = '';
+
 export const toolUrl = (slug: string) => `/nutrition-tools/${slug}/`;
 
 export const SOURCES = {
@@ -60,7 +64,7 @@ export const NUTRIENTS = [
     foods: 'Wholegrain bread and cereals, oats, legumes, vegetables, fruit, nuts and seeds.' },
   { id: 'fluids', name: 'Fluids', unit: 'L', kind: 'AI', base: 2.1, preg: 2.3, bf: 2.6,
     why: 'Supports your higher blood volume in pregnancy and milk supply when breastfeeding.',
-    foods: 'Mostly water. Milk and other drinks count too. That is about 8 cups before pregnancy, 9 when pregnant and 10 when breastfeeding.' },
+    foods: 'Mostly water. Milk and other drinks count too. That is about 8 cups a day before pregnancy, and a little more when pregnant or breastfeeding.' },
 ] as const;
 
 /* Caffeine per serve, from the Pregnancy, Birth and Baby chart (healthdirect, reviewed July 2024).

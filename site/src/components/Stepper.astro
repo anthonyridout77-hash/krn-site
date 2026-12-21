@@ -6,7 +6,7 @@ const { id, label, hint, step = 1, max = 12 } = Astro.props;
   <div><b>{label}</b>{hint && <small>{hint}</small>}</div>
   <div class="stepper" data-id={id} data-step={step} data-max={max} data-val="0" role="group" aria-label={label}>
     <button type="button" aria-label={`Less: ${label}`}>−</button>
-    <output aria-live="polite">0</output>
+    <output>0</output>
     <button type="button" data-up aria-label={`More: ${label}`}>+</button>
   </div>
 </div>
