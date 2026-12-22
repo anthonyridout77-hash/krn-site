@@ -198,13 +198,15 @@ const others = TOOLS.filter((t) => t.slug !== slug);
     var bb = document.getElementById('bookbar'); if (bb && !sent) bb.classList.add('pre');
     if (bb && 'IntersectionObserver' in window) {
       var vis = [], io = new IntersectionObserver(function(es){ es.forEach(function(en){ var i = vis.indexOf(en.target); if (en.isIntersecting && i < 0) vis.push(en.target); if (!en.isIntersecting && i >= 0) vis.splice(i, 1); }); bb.classList.toggle('by-cta', vis.length > 0); });
-      [].forEach.call(root.querySelectorAll('a.btn-coral[data-tool-cta]'), function(a){ io.observe(a); });
+      [].forEach.call(root.querySelectorAll('a[data-tool-cta]'), function(a){ io.observe(a); });
+      /* The nutrient table adds a call link after the first render; watch that one too. */
+      root.addEventListener('tool:change', function(){ setTimeout(function(){ [].forEach.call(root.querySelectorAll('a[data-tool-cta]'), function(a){ io.observe(a); }); vis = vis.filter(function(a){ return document.contains(a); }); bb.classList.toggle('by-cta', vis.length > 0); }, 0); });
     }
     /* The phone booking bar sits outside the tool card; count its taps as tool CTAs too. */
     var bar = document.querySelector('#bookbar a[data-tool-cta]');
     if (bar) bar.addEventListener('click', function(){ (window.dataLayer = window.dataLayer || []).push({ event: 'krn_tool_cta', tool: name }); });
     /* Guide tables that scroll sideways on a phone can be reached and scrolled by keyboard. */
-    [].forEach.call(root.querySelectorAll('.tool-body table'), function(t){ if (t.scrollWidth > t.clientWidth) { t.setAttribute('tabindex', '0'); t.setAttribute('role', 'region'); t.setAttribute('aria-label', 'Table, scrolls sideways'); } });
+    [].forEach.call(root.querySelectorAll('.tool-body table'), function(t){ if (t.scrollWidth > t.clientWidth) { t.setAttribute('tabindex', '0'); t.setAttribute('aria-label', 'Table, scrolls sideways'); var hn = document.createElement('p'); hn.className = 'tool-hint tool-swipe'; hn.textContent = 'Swipe the table sideways to see every column.'; t.parentNode.insertBefore(hn, t); } });
     root.addEventListener('change', function(){ root.dispatchEvent(new CustomEvent('tool:change')); });
     /* A link from the result email carries the answers after #r= ; fill them in once the tool's own script is ready. */
     var m = /^#r=([a-zA-Z0-9:,._-]{1,400})$/.exec(location.hash); if (m) window.addEventListener('load', function(){ window.krnTool.restore(m[1]); });

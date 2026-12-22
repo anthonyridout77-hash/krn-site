@@ -26,14 +26,13 @@ const data = { stages: PROTEIN_STAGES, foods: PROTEIN_FOODS };
       <p class="tool-big" id="resBig"></p>
       <p id="resP"></p>
       <ToolNext emailLabel="Email me my protein target and day" heading="Hard to get there most days?" text="Nausea, food aversions, a busy week or a vegetarian diet can all make protein harder. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
-      <h3 style="margin-top:1.6rem">Build your day</h3>
+      <h2 class="tool-sub" style="margin-top:1.6rem">Build your day</h2>
       <p class="tool-hint" style="margin-top:.3rem">Tap the foods you would eat in a day. Amounts are approximate.</p>
       <div class="tool-sum">
         <p class="tool-big" id="sumBig" style="font-size:1.3rem;margin-top:0"></p>
         <div class="meter" aria-hidden="true"><i id="sumBar"></i></div>
       </div>
       <p id="sumP"></p>
-      <p class="tool-talk"><a class="btn btn-coral" href="#book" data-tool-cta>Pick a time for a free call</a></p>
       <div class="tool-steps" role="group" aria-label="Foods in your day">
         {PROTEIN_FOODS.map((f) => (<Stepper id={f.id} label={f.label} hint={`about ${f.g} g protein`} max={6} />))}
       </div>
@@ -71,7 +70,8 @@ const data = { stages: PROTEIN_STAGES, foods: PROTEIN_FOODS };
       document.getElementById('sumP').textContent = !sum ? '' : sum >= target
         ? 'That day meets your target. Grain foods and vegetables add a little more on top.'
         : 'About ' + (target - sum) + ' g to go. ' + (target - sum <= 15 ? 'One more protein food at a meal or snack would cover it.' : 'Adding a protein food to each meal and snack is the simplest way to close the gap.');
-      K.next(id === 'w70' ? 'Want a hand getting enough protein?' : 'Hard to get there most days?', id === 'w70' ? 'Appetite and cooking for one can both make protein harder. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.' : id === 'planning' ? 'A busy week, a small appetite or a vegetarian diet can all make protein harder. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.' : 'Nausea, food aversions, a busy week or a vegetarian diet can all make protein harder. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.', id === 'w70' ? 'foodcheck' : 'mealplan');
+      if (sum >= target) K.next('A good day on paper. Want it to be your usual day?', 'One day that adds up is a start. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.');
+      else K.next(id === 'w70' ? 'Want a hand getting enough protein?' : 'Hard to get there most days?', id === 'w70' ? 'Appetite and cooking for one can both make protein harder. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.' : id === 'planning' ? 'A busy week, a small appetite or a vegetarian diet can all make protein harder. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.' : 'Nausea, food aversions, a busy week or a vegetarian diet can all make protein harder. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.', id === 'w70' ? 'foodcheck' : 'mealplan');
       K.show(res, 'About ' + target + ' g a day', true);
     }
     root.addEventListener('tool:change', render);

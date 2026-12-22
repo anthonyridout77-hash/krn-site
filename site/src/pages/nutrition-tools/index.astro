@@ -24,7 +24,7 @@ const listLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
       <div>
         <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Nutrition tools</span></nav>
         <h1>Free pregnancy and fertility nutrition calculators</h1>
-        <p class="lede">Quick calculators for fertility, pregnancy and breastfeeding, built on Australian guidelines. No sign-up, and your answers are not saved.</p>
+        <p class="lede">Quick calculators for fertility, pregnancy and breastfeeding, built on Australian guidelines. No sign-up. Your answers stay on the page unless you ask us to email your result.</p>
         <p class="tool-by">From <a href="/about-kat/">Katrina Ridout</a>, Accredited Practising Dietitian (APD) and Accredited Nutritionist (AN).</p>
       </div>
       <figure class="tool-photo"><span class="panel" aria-hidden="true"></span><picture><source media="(max-width:859px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" /><img src="/images/tools/hub.webp" alt="Green vegetables and fruit laid out on a white cloth" width="960" height="720" fetchpriority="high" decoding="async" /></picture></figure>
@@ -63,5 +63,6 @@ const listLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
   </article>
   <BookInline flush heading="Book a free 15-minute call to see how Kat can help" campaign="tools" medium="tools-hub" sub="Free. 15 minutes. No obligation. Kat calls you at the time you book, listens, explains how she can help and suggests a next step. Telehealth Australia-wide or in person at Milton." />
   <BookBar slot="after" href="#book" />
+  <script is:inline slot="after">(function(){ var hb = document.querySelector('header a.btn-coral[href*="calendly.com"]'); if (hb && document.getElementById('book')) hb.setAttribute('href', '#book'); })();</script>
   <PageScript slot="after" />
 </Base>
