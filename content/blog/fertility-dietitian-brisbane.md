@@ -61,3 +61,5 @@ Eligible patients on a GP Chronic Condition Management Plan can claim a Medicare
 * Dietitians Australia, Find an Accredited Practising Dietitian
 * Gaskins AJ & Chavarro JE, Diet and fertility: a review. Am J Obstet Gynecol (2018)
 * International evidence-based guideline for the assessment and management of PCOS (2023)
+
+Read more: [Fertility and Preconception Dietitian](/our-services/nutrition-for-fertility/), in Milton or by telehealth.

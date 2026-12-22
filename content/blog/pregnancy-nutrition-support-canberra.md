@@ -73,3 +73,5 @@ I see women in person at Milton Village Medical, Level 1, 36 Baroona Road, Milto
 2. [Gestational diabetes](https://www.healthdirect.gov.au/gestational-diabetes), Healthdirect Australia
 3. [Food safety in pregnancy](https://www.foodstandards.gov.au/), Food Standards Australia New Zealand
 4. [Dietitians Australia](https://dietitiansaustralia.org.au/), the professional body for dietitians
+
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.

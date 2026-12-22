@@ -61,3 +61,5 @@ High-stress levels can contribute to fatigue, so it’s important to address str
 Finally, it’s crucial to listen to your body’s signals. If you’re feeling unusually tired or fatigued, ensure you’re not overlooking potential nutritional gaps or medical concerns. Consulting with an Accredited Practising Dietitian like Katrina Ridout can provide personalised advice and support to meet your specific needs during pregnancy.
 
 By focusing on balanced meals, staying hydrated, and incorporating these nutrition tips, you can help maintain your energy levels and enjoy a healthier, more vibrant pregnancy. Remember, your energy is not just for you but also for your growing baby, so nourishing yourself is a vital part of this beautiful journey.
+
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.

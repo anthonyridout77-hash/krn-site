@@ -101,3 +101,5 @@ This article is general information, not individual advice. Please talk with you
 1. Accredited Practising Dietitian program, Dietitians Australia
 2. Allied health services under Medicare for patients with a GP Chronic Condition Management Plan, Australian Government Department of Health and Aged Care
 3. [Fertility nutrition with Kat Ridout APD](/our-services/nutrition-for-fertility/), Katrina Ridout Nutrition
+
+Read more: [IVF Dietitian](/our-services/prenatal-nutrition-and-dietetics/ivf-nutrition/), in Milton or by telehealth.

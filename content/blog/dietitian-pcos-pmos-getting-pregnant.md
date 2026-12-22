@@ -63,3 +63,5 @@ Kat works one to one on PMOS (PCOS) in person in Milton, Brisbane, or by telehea
 
 * Teede HJ et al., 2023 International Evidence-based Guideline for the Assessment and Management of PCOS. Monash University
 * Jean Hailes for Women’s Health, PCOS and diet
+
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.
