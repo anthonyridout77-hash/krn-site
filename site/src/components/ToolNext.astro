@@ -1,7 +1,8 @@
 ---
 /* The "what next" block inside a tool result: one clear step to the free call, and one softer step
    on the same page. The email form posts to the same Make route as /pregnancy-meal-plan/
-   (form: 'mealplan'), only when the visitor chooses to send it. Tool answers are never included. */
+   (form: 'mealplan'), only when the visitor chooses to send it. Tool answers are never included.
+   A second form, "Email me this result", sends the answers as a short code only when the visitor asks. */
 interface Props { heading?: string; text?: string; alt?: 'mealplan' | 'foodcheck' }
 const { heading = 'Want to talk it through with a dietitian?', text = 'On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step. Telehealth Australia-wide or in person in Brisbane.', alt = 'mealplan' } = Astro.props;
 ---
@@ -21,6 +22,18 @@ const { heading = 'Want to talk it through with a dietitian?', text = 'On a free
       <p class="tool-err" role="alert" hidden>That did not send. Please email <a href="mailto:info@katridout.com.au">info@katridout.com.au</a> and we will send the plan by hand.</p>
     </form>
   </details>
+  <details class="tool-soft">
+    <summary>Email me this result</summary>
+    <form class="tool-mp tool-er" novalidate>
+      <label>First name<input name="fname" type="text" autocomplete="given-name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label class="tool-ck"><input name="consent" type="checkbox" value="yes"><span>Also send me Kat's short email series. Unsubscribe any time.</span></label>
+      <button class="btn btn-line" type="submit">Email me my result</button>
+      <small>We email you a link that opens this tool with your answers filled in. We keep your name, your email and which tool you used. <a href="/privacy-policy/">Privacy policy</a></small>
+      <p class="tool-ok" role="status" aria-live="polite" hidden>Sent. Check your inbox in a minute, and your spam folder just in case.</p>
+      <p class="tool-err" role="alert" hidden>That did not send. Please try again, or email <a href="mailto:info@katridout.com.au">info@katridout.com.au</a>.</p>
+    </form>
+  </details>
   <p class="alt" data-alt="foodcheck" hidden={alt !== 'foodcheck'}>Had bloods done lately? Try the free <a href="https://check.katridout.com.au/?utm_source=katridout&utm_medium=tools&utm_campaign=food-check" target="_blank" rel="noopener">blood test food check<span class="vh"> (opens in a new tab)</span></a>.</p>
 </div>
 <script is:inline>
@@ -36,6 +49,28 @@ const { heading = 'Want to talk it through with a dietitian?', text = 'On a free
     [].forEach.call(f.querySelectorAll('input'), function(el){ data[el.name] = el.value.trim(); });
     fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
       .then(function(r){ if (!r.ok) throw new Error(r.status); (window.dataLayer = window.dataLayer || []).push({ event: 'form_submit_success', form: 'mealplan' }); window.dataLayer.push({ event: 'form_submit_mealplan' }); okEl.hidden = false; f.reset(); btn.textContent = 'Sent'; })
+      .catch(function(){ errEl.hidden = false; btn.disabled = false; btn.textContent = label; });
+  });
+})();
+</script>
+<script is:inline>
+/* "Email me this result": sends the tool name and the answers as a short code, only when the visitor asks.
+   The email carries a link back to this page; the result itself is worked out here again. */
+(function(){
+  var f = document.querySelector('form.tool-er'); if (!f || f.krn) return; f.krn = true;
+  var ENDPOINT = 'https://hook.eu1.make.com/ft8o467xr0tcd3ivmtnwtesuej7bz0nz';
+  f.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var ok = window.krnValidate ? window.krnValidate(f) : f.checkValidity(); if (!ok) return;
+    var root = document.querySelector('[data-tool]'), state = window.krnTool && window.krnTool.state ? window.krnTool.state() : '';
+    var btn = f.querySelector('button'), okEl = f.querySelector('.tool-ok'), errEl = f.querySelector('.tool-err'), label = btn.textContent;
+    okEl.hidden = true; errEl.hidden = true;
+    if (!root || !state) { errEl.hidden = false; return; }
+    btn.disabled = true; btn.textContent = 'Sending';
+    var data = { form: 'toolresult', tool: root.getAttribute('data-tool'), state: state, page: location.origin + location.pathname,
+      fname: f.elements.fname.value.trim(), email: f.elements.email.value.trim(), consent: f.elements.consent.checked ? 'yes' : 'no' };
+    fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+      .then(function(r){ if (!r.ok) throw new Error(r.status); (window.dataLayer = window.dataLayer || []).push({ event: 'form_submit_success', form: 'toolresult' }); okEl.hidden = false; f.reset(); btn.textContent = 'Sent'; })
       .catch(function(){ errEl.hidden = false; btn.disabled = false; btn.textContent = label; });
   });
 })();
