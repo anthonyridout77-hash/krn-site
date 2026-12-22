@@ -14,7 +14,7 @@ export const TOOLS: ToolMeta[] = [
 
 /* ISO date of Kat's last clinical review, e.g. '2026-12-23'. Leave empty until she has signed off
    docs/nutrition-tools-kat-review.md: the reviewed line and schema only appear once this is set. */
-export const REVIEWED = '';
+export const REVIEWED = '2026-12-22';
 
 export const toolUrl = (slug: string) => `/nutrition-tools/${slug}/`;
 
