@@ -59,3 +59,5 @@ By focusing on the right nutrients, supporting your hormone levels while pregnan
 If your path to pregnancy involves IVF, you can read how I work alongside your fertility clinic as an [IVF dietitian](/our-services/prenatal-nutrition-and-dietetics/ivf-nutrition/).
 
 If you would like support putting this into practice before you conceive, that is the work I do as a [fertility dietitian](/our-services/nutrition-for-fertility/), based in Brisbane and available Australia-wide by telehealth.
+
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.

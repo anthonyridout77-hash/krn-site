@@ -54,3 +54,5 @@ Coaching is about making pregnancy nutrition feel simple in your own kitchen.
 If you’re looking for someone to coach you through the journey that is a pregnancy, I am able to help! You have come to the right place for information on how to care for you and your baby through evidence based, scientifically proven advice from someone who has completed over 12 years of university and post-graduate education. I have done all the hard work for you and present the most up to date, reliable and valid nutrition advice you could receive.
 
 If you have any further questions, feel free to [get in touch](/contact-us/) for more health information!
+
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.

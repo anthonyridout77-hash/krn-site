@@ -65,3 +65,5 @@ Kat works one to one on IVF nutrition in person in Milton, Brisbane, or by teleh
 * Dietitians Australia, Telehealth for dietitians
 * Gaskins AJ & Chavarro JE, Diet and fertility: a review. Am J Obstet Gynecol (2018)
 * Karayiannis D et al., Adherence to the Mediterranean diet and IVF success rate. Hum Reprod (2018)
+
+Read more: [Fertility and Preconception Dietitian](/our-services/nutrition-for-fertility/), in Milton or by telehealth.

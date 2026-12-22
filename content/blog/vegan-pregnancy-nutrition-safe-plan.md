@@ -102,3 +102,5 @@ This article is general information, not individual advice. Please talk with you
 5. Nutrient Reference Values for Australia and New Zealand, National Health and Medical Research Council (NHMRC)
 6. Iodine supplementation for pregnant and breastfeeding women, NHMRC public statement, 2010
 7. Zhang C, Liu S, Solomon CG, Hu FB. Dietary fiber intake, dietary glycemic load, and the risk for gestational diabetes mellitus. Diabetes Care, 2006
+
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.

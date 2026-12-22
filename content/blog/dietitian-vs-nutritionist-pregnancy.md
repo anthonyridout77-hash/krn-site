@@ -65,3 +65,5 @@ Eligible patients on a GP Chronic Condition Management Plan can claim a rebate f
 * Dietitians Australia, Dietitian or nutritionist: what’s the difference?
 * Nutrition Society of Australia, Registered Nutritionist
 * Services Australia, MBS item 10954
+
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.

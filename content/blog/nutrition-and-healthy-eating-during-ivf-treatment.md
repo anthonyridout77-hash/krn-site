@@ -60,3 +60,5 @@ Struggling with fertility and making the decision to undergo IVF is massively em
 To learn more about how Kat can assist you, please have a look [here](/our-services/dietitian/).
 
 To schedule a consultation, please call 1300 640 104 or drop us a line [here](/contact-us/).
+
+Read more: [IVF Dietitian](/our-services/prenatal-nutrition-and-dietetics/ivf-nutrition/), in Milton or by telehealth.

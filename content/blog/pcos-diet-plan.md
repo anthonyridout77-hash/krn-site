@@ -99,3 +99,5 @@ PCOS nutrition is not one-size-fits-all. Lean PCOS requires a different approach
 If PCOS is part of a fertility treatment plan for you, you can read more about working with an [IVF dietitian in Brisbane](/our-services/prenatal-nutrition-and-dietetics/ivf-nutrition/).
 
 PCOS and fertility usually need to be planned together. You can read more about that side of the work on my [fertility dietitian](/our-services/nutrition-for-fertility/) page.
+
+Read more: [PMOS (PCOS) Dietitian](/our-services/prenatal-nutrition-and-dietetics/polycystic-ovary-syndrome/), in Milton or by telehealth.

@@ -59,3 +59,5 @@ For one-to-one support alongside your medical care, Kat Ridout is a [fertility d
 If you are trying to conceive and want advice that fits your own situation, book a free 15-minute call with Kat Ridout, Accredited Practising Dietitian. Brisbane based, telehealth Australia-wide.
 
 [Book a free 15-minute call](https://calendly.com/katridout/15-minute-investigative-callback)
+
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.

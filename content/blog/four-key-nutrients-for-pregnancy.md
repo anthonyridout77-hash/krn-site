@@ -56,3 +56,5 @@ Katrina Ridout is an accredited dietician and nutritionist who offers her servic
 To find out about the range of services that Katrina provides, [please have a look here.](/our-services/dietitian/)
 
 To arrange a consultation, [please get in touch here](/contact-us/) or give us a call at 1300 640 104.
+
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.
