@@ -1,0 +1,55 @@
+---
+/* Free guide by email, shown under an article. Wording is the same as on the home page (checklist)
+   and /pregnancy-meal-plan/ (meal plan). Posts to the same Make route as those forms. */
+interface Props { kind: 'mealplan' | 'checklist' }
+const { kind } = Astro.props;
+const copy = kind === 'mealplan'
+  ? { h: 'The free 7-Day Pregnancy Meal Plan', p: 'A week of simple, nutritious meals and snacks, plus the foods to eat and the foods to avoid in pregnancy. Sent straight to your inbox.', b: 'Email me the meal plan', what: 'the plan' }
+  : { h: 'The free Preconception Checklist', p: 'One page: the tests to ask your GP about, the supplements that matter, and the first three food changes to make. Sent to your inbox.', b: 'Email me the checklist', what: 'the checklist' };
+---
+<aside class="leadbox" aria-labelledby="leadH">
+  <div>
+    <p class="lb-eyebrow">Free from Katrina Ridout, Accredited Practising Dietitian</p>
+    <h2 id="leadH">{copy.h}</h2>
+    <p>{copy.p}</p>
+  </div>
+  <form class="lb-form" data-form={kind} novalidate>
+    <label>First name<input name="fname" type="text" autocomplete="given-name" required></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required></label>
+    <button class="btn btn-coral" type="submit">{copy.b}</button>
+    <small>You'll also get a short series of emails from Kat. Unsubscribe any time. <a href="/privacy-policy/">Privacy policy</a></small>
+    <p class="lb-ok" role="status" aria-live="polite" hidden>Sent. Check your inbox in a minute, and your spam folder just in case.</p>
+    <p class="lb-err" role="alert" hidden>That didn't send. Please email <a href="mailto:info@katridout.com.au">info@katridout.com.au</a> and we'll send {copy.what} by hand.</p>
+  </form>
+</aside>
+<script is:inline>
+(function(){
+  var f = document.querySelector('form.lb-form'); if (!f || f.krn) return; f.krn = true;
+  var ENDPOINT = 'https://hook.eu1.make.com/7ws9ylhmcf8pwpnmeh4k6bq58bu6i6oe', name = f.getAttribute('data-form');
+  f.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var ok = window.krnValidate ? window.krnValidate(f) : f.checkValidity(); if (!ok) return;
+    var btn = f.querySelector('button'), okEl = f.querySelector('.lb-ok'), errEl = f.querySelector('.lb-err'), label = btn.textContent;
+    okEl.hidden = true; errEl.hidden = true; btn.disabled = true; btn.textContent = 'Sending';
+    var data = { form: name, page: location.origin + location.pathname, source: 'article' };
+    [].forEach.call(f.querySelectorAll('input'), function(el){ data[el.name] = el.value.trim(); });
+    fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+      .then(function(r){ if (!r.ok) throw new Error(r.status); (window.dataLayer = window.dataLayer || []).push({ event: 'form_submit_success', form: name }); if (name === 'mealplan') window.dataLayer.push({ event: 'form_submit_mealplan' }); okEl.hidden = false; f.reset(); btn.textContent = 'Sent'; })
+      .catch(function(){ errEl.hidden = false; btn.disabled = false; btn.textContent = label; });
+  });
+})();
+</script>
+<style>
+.leadbox{margin-top:clamp(28px,4vw,44px);border:1px solid var(--mint-2,#DCE9DF);border-radius:26px;padding:clamp(1.4rem,3.5vw,2.2rem);display:grid;gap:1.2rem;background:var(--bg,#fff)}
+@media (min-width:760px){.leadbox{grid-template-columns:1.1fr 1fr;gap:2rem;align-items:start}}
+.lb-eyebrow{color:var(--fg-soft);font-weight:600;font-size:.85rem;margin:0 0 .3rem}
+.leadbox h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin:0}
+.leadbox p{color:var(--fg-soft);margin-top:.4rem}
+.lb-form{display:grid;gap:.7rem}
+.lb-form label{display:grid;gap:.25rem;font-weight:600;font-size:.95rem;color:var(--heading)}
+.lb-form input{min-height:46px;padding:.5rem .8rem;border:1.5px solid var(--sage);border-radius:12px;font:inherit;color:var(--fg);background:var(--bg,#fff)}
+.lb-form input:focus-visible{outline:3px solid var(--sage-deep);outline-offset:2px}
+.lb-form .btn{justify-self:start}
+.lb-form small{color:var(--fg-soft);font-size:.85rem}
+.lb-ok,.lb-err{margin:0;font-weight:600}
+</style>
