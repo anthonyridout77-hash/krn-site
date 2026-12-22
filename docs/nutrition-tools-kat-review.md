@@ -114,3 +114,7 @@ Series emails, same day: email 1 and the footer no longer say the person asked f
 ## Kat sign-off, 22 Dec 2026 (relayed by Anthony, 5:06pm)
 
 Confirmed: the optional weight box stays; folate 400 µg DFE for girls 14 to 18 not pregnant; the new lines in series email 1, email 6 and the footer.
+
+## Sign-off
+
+22 Dec 2026: Kat confirmed the tool content and the open points above, relayed by Anthony in chat at 5:24pm. Kept as they are on her confirmation: the "best avoided" wording in the fish FAQ, the optional weight box (35 to 250 kg), the 14 to 18 option, the chocolate caffeine figure and the higher-dose folic acid line. The pages now show "Reviewed December 2026".
