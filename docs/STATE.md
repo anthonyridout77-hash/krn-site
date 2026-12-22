@@ -120,3 +120,11 @@ Read this first in any new session.
 - Reviewed by a four-judge council (conversion, clinical, search, phone usability) over four rounds on 22 Dec; all four passed at 9 or above. PR #112.
 - The meal plan form inside each result posts `form: 'mealplan', source: 'tools'` to the Website Forms Make scenario (same route as /pregnancy-meal-plan/).
 - Next five (one a fortnight after launch): iron check, calcium check, fibre, hydration, due date and trimester guide.
+
+### 22 Dec 2026, later: tool photos and council round 5
+
+- Photos now match each tool (coffee, grilled salmon, eggs, food trays, nutrient bowl). All from `public/images/wp/`; crops in `public/images/tools/` with 480px versions for hub tiles.
+- Council round 5 on the visuals, before fixes: design 7, conversion 8, phone UX 8, compliance 8. No blockers. Fixes applied in commits `00aea2b` and the one after; not re-judged.
+- Still open from the judges: caffeine and hub photos are upscaled crops (fresh stock photos would lift them); the coral button sits low in the nutrient and serves results on phones (the phone booking bar now goes to the on-page calendar instead); "See result" pill can cover a row label; "best avoided" in the fish FAQ is Kat's to reword.
+- Site-wide fix included: phone booking bar now readable in dark mode (`global.css`).
+- Marketing plan: project doc `claude/KRN_Nutrition_Tools_Marketing_Plan_2026-12-22.md`. Nothing promoted until Kat signs off and PR 112 merges.

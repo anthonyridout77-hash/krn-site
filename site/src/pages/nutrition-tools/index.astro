@@ -17,7 +17,6 @@ const listLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
   <Fragment slot="head">
     {crumbLd && <script type="application/ld+json" set:html={JSON.stringify(crumbLd)} />}
     <script type="application/ld+json" set:html={JSON.stringify(listLd)} />
-    <link rel="preload" as="image" href="/images/tools/hub.webp" fetchpriority="high" media="(min-width:860px)" />
   </Fragment>
   <section class="phero tool-hero hub-hero">
     <div class="wrap tool-hero-grid">
@@ -27,7 +26,7 @@ const listLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
         <p class="lede">Quick calculators for fertility, pregnancy and breastfeeding, built on Australian guidelines. No sign-up, and your answers are not saved.</p>
         <p class="tool-by">From <a href="/about-kat/">Katrina Ridout</a>, Accredited Practising Dietitian (APD) and Accredited Nutritionist (AN).</p>
       </div>
-      <figure class="tool-photo"><span class="panel" aria-hidden="true"></span><img src="/images/tools/hub.webp" alt="A bowl of yoghurt, granola and berries" width="960" height="720" fetchpriority="high" decoding="async" /></figure>
+      <figure class="tool-photo"><span class="panel" aria-hidden="true"></span><img src="/images/tools/hub.webp" alt="A bowl of yoghurt, granola and berries" width="960" height="720" loading="lazy" decoding="async" /></figure>
     </div>
   </section>
   <article class="article">
