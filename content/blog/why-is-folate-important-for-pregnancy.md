@@ -40,6 +40,8 @@ Major dietary sources of Folate include:
 
 For all women, regardless of age, the Recommended Daily Intake (RDI) for folate is 600ug/day during pregnancy, and 500ug/day during lactation.
 
+The free [pregnancy nutrient needs calculator](/nutrition-tools/pregnancy-nutrient-calculator/) shows the folate target next to the others for your stage.
+
 ### Folate deficiency
 
 Although folate deficiency is rare in many western countries such as Australia and America, it still does occur. Deficiency can lead to megaloblastic anaemia which causes symptoms such as weakness, fatigue, poor concentration, irritability, and headaches.

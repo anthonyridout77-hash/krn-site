@@ -15,6 +15,7 @@ wpUrl: "https://www.katridout.com.au/blogs/omega-3-pregnancy-dietitian-brisbane/
 <p>There is good Australian evidence here, some of it from a trial run out of Adelaide, and it points somewhere more interesting than a blanket recommendation. So here is what I actually look at.</p>
 <h2 id='the-fish-number'>Two to three serves a week</h2>
 <p>The Australian advice in pregnancy is two to three serves of fish or seafood a week. A serve is 150 g, which is roughly two of those frozen crumbed portions.</p>
+<p>To check your own week, use the free <a href="/nutrition-tools/pregnancy-fish-mercury-checker/">fish and mercury checker</a>.</p>
 <p>That number surprises people, because the thing most women have absorbed about fish in pregnancy is a warning. The advice is not to avoid fish. It is to keep eating it, two to three times a week, and to be choosy about two particular groups.</p>
 <h2 id='which-fish'>The two groups that need limiting</h2>
 <figure><img src='/images/wp/2026/10/krn-omega3-which-fish-body-scaled.jpg' alt='A display of whole fresh fish resting on crushed ice at a seafood market counter' /><figcaption>Only a short list of species needs managing in pregnancy.</figcaption></figure>

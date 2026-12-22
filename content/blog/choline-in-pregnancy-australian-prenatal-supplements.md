@@ -21,6 +21,8 @@ Choline is an essential nutrient. Your body makes a small amount and cannot make
 
 In Australia and New Zealand the Adequate Intake for choline is **440 mg a day in pregnancy** and **550 mg a day while breastfeeding**. So the requirement goes up at exactly the point when nausea, aversions and a shrinking appetite make eating harder.
 
+The free [pregnancy nutrient needs calculator](/nutrition-tools/pregnancy-nutrient-calculator/) shows the choline target next to the others for your stage.
+
 I want to be careful here. Choline is not a treatment and it is not a guarantee of anything. It is a nutrient with an intake target, like iron or iodine, and the useful question is a practical one: are you likely to be reaching it.
 
 ## The Australian numbers, and they are not reassuring

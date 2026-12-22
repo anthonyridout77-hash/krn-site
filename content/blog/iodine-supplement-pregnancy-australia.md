@@ -42,6 +42,8 @@ The [NHMRC](https://www.nhmrc.gov.au/about-us/publications/iodine-supplementatio
 
 Your total daily target from food and supplement together is 220 micrograms in pregnancy and 270 micrograms while breastfeeding, under the Australian Nutrient Reference Values set by the NHMRC. The supplement sits alongside your food, not instead of it.
 
+The free [pregnancy nutrient needs calculator](/nutrition-tools/pregnancy-nutrient-calculator/) shows the iodine target next to the others for your stage.
+
 More isn’t better here. [NSW Health](https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/maternity/Pages/iodine-supplements-factsheet.aspx) is clear that there’s no benefit in taking more than 150 micrograms from a supplement. As I often say, sometimes in supplementation there is too much of a good thing.
 
 ## Are Australian women actually getting enough iodine from food?
