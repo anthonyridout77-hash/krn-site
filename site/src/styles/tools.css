@@ -179,3 +179,14 @@ html:has(.hub-hero){scroll-padding-bottom:140px}
 .cmp-key,.pips-key,.rng-cap{color:var(--fg)}
 .tool-pill{box-sizing:border-box}
 @media (max-width:719px){.tool-pill{white-space:normal;line-height:1.3;padding-block:.65rem}}
+/* Round 8 design fixes */
+.rng-cap{text-align:left}
+@media (max-width:719px){.tool-photo img{aspect-ratio:5/2}}
+@media (max-width:719px){.article[data-tool],.article:has(.hub-wrap){padding-top:18px}.tool-hero{padding-bottom:22px}.article .hub-wrap{padding-top:0}.hub-wrap .tool-grid{margin-top:0;gap:.7rem}.tool-tile .tile-body{padding:.8rem 1rem}}
+/* Round 8 phone fixes */
+.tool-sum{position:sticky;top:76px;z-index:3;background:var(--mint);padding:.6rem 0 .5rem;margin-top:.6rem;border-bottom:1px solid var(--mint-2)}
+.tool-sum p{margin-top:.3rem}
+.tool-pill{margin-top:0;margin-bottom:-52px}
+.tool-card .tool-result{margin-top:1.2rem}
+.tool-body table:focus-visible{outline:3px solid var(--sage-deep);outline-offset:2px}
+.stepper button{border-color:var(--sage-deep)}

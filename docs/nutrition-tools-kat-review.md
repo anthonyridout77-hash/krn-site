@@ -62,3 +62,5 @@ Three stock photos from Pexels (free licence, no attribution needed): caffeine p
 ## One wording item for Kat
 
 The fish checker FAQ uses "best avoided". House rules ban "best". Kat to reword that sentence.
+
+Fish checker photo is also Pexels stock (676560), swapped in on council advice for a brighter, cooked fillet.

@@ -62,7 +62,7 @@ const others = TOOLS.filter((t) => t.slug !== slug);
       <p class="lede">{lede}</p>
       <p class="tool-by">Free tool from <a href="/about-kat/">Katrina Ridout</a>, Accredited Practising Dietitian (APD) and Accredited Nutritionist (AN).{REVIEWED && <> Reviewed <time datetime={REVIEWED}>{reviewedLabel}</time>.</>} Built on Australian guidelines.</p>
       </div>
-      <figure class="tool-photo"><span class="panel" aria-hidden="true"></span><img src={tool.image} srcset={`${tool.image.replace('.webp', '-480.webp')} 480w, ${tool.image} 960w`} sizes="(max-width:859px) 92vw, 460px" alt={tool.imageAlt} width="960" height="720" fetchpriority="high" decoding="async" /></figure>
+      <figure class="tool-photo"><span class="panel" aria-hidden="true"></span><img src={tool.image} srcset={`${tool.image.replace('.webp', '-480.webp')} 480w, ${tool.image} 960w`} sizes="(max-width:859px) 92vw, 460px" style={tool.imagePos ? `object-position:${tool.imagePos}` : undefined} alt={tool.imageAlt} width="960" height="720" fetchpriority="high" decoding="async" /></figure>
     </div>
   </section>
 
@@ -146,7 +146,8 @@ const others = TOOLS.filter((t) => t.slug !== slug);
         res.parentNode.insertBefore(pillEl, res);
         res.setAttribute('tabindex', '-1');
         pillEl.addEventListener('click', function(){ setTimeout(function(){ res.focus({ preventScroll: true }); }, 50); });
-        if ('IntersectionObserver' in window) { pillIo = new IntersectionObserver(function(es){ pillEl.hidden = es[0].isIntersecting; var b1 = document.getElementById('bookbar'); if (b1) b1.classList.toggle('by-pill', !es[0].isIntersecting && es[0].boundingClientRect.top > 0); }, { threshold: 0.15 }); pillIo.observe(res); }
+        if ('IntersectionObserver' in window) { pillIo = new IntersectionObserver(function(es){ pillEl.hidden = es[0].isIntersecting; }, { threshold: 0.02 });
+          new IntersectionObserver(function(es){ var b1 = document.getElementById('bookbar'); if (b1) b1.classList.toggle('by-pill', es[0].isIntersecting || es[0].boundingClientRect.top > 0); }, { threshold: 0 }).observe(res); pillIo.observe(res); }
       }
       pillEl.textContent = 'See result';
       if (summary) { var sp = document.createElement('span'); sp.className = 'pill-b'; sp.textContent = ': ' + summary; pillEl.appendChild(sp); }
@@ -177,7 +178,7 @@ const others = TOOLS.filter((t) => t.slug !== slug);
     var bar = document.querySelector('#bookbar a[data-tool-cta]');
     if (bar) bar.addEventListener('click', function(){ (window.dataLayer = window.dataLayer || []).push({ event: 'krn_tool_cta', tool: name }); });
     /* Guide tables that scroll sideways on a phone can be reached and scrolled by keyboard. */
-    [].forEach.call(root.querySelectorAll('.tool-body table'), function(t){ if (t.scrollWidth > t.clientWidth) { t.setAttribute('tabindex', '0'); } });
+    [].forEach.call(root.querySelectorAll('.tool-body table'), function(t){ if (t.scrollWidth > t.clientWidth) { t.setAttribute('tabindex', '0'); t.setAttribute('role', 'region'); t.setAttribute('aria-label', 'Table, scrolls sideways'); } });
     root.addEventListener('change', function(){ root.dispatchEvent(new CustomEvent('tool:change')); });
     root.addEventListener('input', function(e){ if (e.target.matches && e.target.matches('input[type=number]')) root.dispatchEvent(new CustomEvent('tool:change')); });
   })();

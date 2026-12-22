@@ -128,3 +128,11 @@ Read this first in any new session.
 - Still open from the judges: caffeine and hub photos are upscaled crops (fresh stock photos would lift them); the coral button sits low in the nutrient and serves results on phones (the phone booking bar now goes to the on-page calendar instead); "See result" pill can cover a row label; "best avoided" in the fish FAQ is Kat's to reword.
 - Site-wide fix included: phone booking bar now readable in dark mode (`global.css`).
 - Marketing plan: project doc `claude/KRN_Nutrition_Tools_Marketing_Plan_2026-12-22.md`. Nothing promoted until Kat signs off and PR 112 merges.
+
+### 22 Dec 2026, midday: council rounds 6 to 8 on the tools visuals
+
+- Fresh Pexels photos for caffeine (894696), food serves (8759163), fish (676560) and the hub (5202219), noted in the Kat review doc.
+- Scores by round (design, conversion, phone UX, compliance): R6 8.6, 8.8, 9.3, 9.3. R7 8.6, 8.7, 9.3, 9.3. R8 8.6, 8.8, 8.8 (compliance not re-run). No blockers in any round. Round 8 fixes are applied but not re-judged.
+- Phone flow now shows one bottom element at a time: "See result" bar, then nothing while the result is on screen, then the booking bar. Header call button on tool pages goes to the on-page calendar and is tracked.
+- Protein tool: running total sticks under the header while foods are tapped.
+- Open: protein photo (eggs) keeps being marked as plain; fish result has no visual; "best avoided" in the fish FAQ is Kat's to reword.

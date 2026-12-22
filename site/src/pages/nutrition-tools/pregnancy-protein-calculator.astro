@@ -28,12 +28,14 @@ const data = { stages: PROTEIN_STAGES, foods: PROTEIN_FOODS };
       <ToolNext heading="Hard to get there most days?" text="Nausea, food aversions, a busy week or a vegetarian diet can all make protein harder. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
       <h3 style="margin-top:1.6rem">Build your day</h3>
       <p class="tool-hint" style="margin-top:.3rem">Tap the foods you would eat in a day. Amounts are approximate.</p>
+      <div class="tool-sum">
+        <p class="tool-big" id="sumBig" style="font-size:1.3rem;margin-top:0"></p>
+        <div class="meter" aria-hidden="true"><i id="sumBar"></i></div>
+        <p id="sumP"></p>
+      </div>
       <div class="tool-steps" role="group" aria-label="Foods in your day">
         {PROTEIN_FOODS.map((f) => (<Stepper id={f.id} label={f.label} hint={`about ${f.g} g protein`} max={6} />))}
       </div>
-      <p class="tool-big" id="sumBig" style="font-size:1.5rem;margin-top:1rem"></p>
-      <div class="meter" aria-hidden="true"><i id="sumBar"></i></div>
-      <p id="sumP"></p>
     </div>
     <noscript><p>This calculator needs JavaScript. The figures it uses are in the guide below.</p></noscript>
   </div>
