@@ -116,5 +116,7 @@ Read this first in any new session.
 - /nutrition-tools/ hub and five calculators: pregnancy nutrient needs, caffeine, fish and mercury, daily food serves, protein. Data in `site/src/data/tools.ts`, layout `site/src/layouts/Tool.astro`, styles `site/src/styles/tools.css`.
 - Linked from the header ("Free tools"), footer, homepage and every article (ToolsStrip), and llms.txt.
 - Bookings: on-page calendar with `utm_campaign=tools` (added to the CAMPAIGNS allow-list in Base.astro), `utm_medium=<tool slug>`. dataLayer events `krn_tool_result` and `krn_tool_cta` carry the tool name only. GTM still needs GA4 event tags for these two.
-- Kat signs off every figure and line in `docs/nutrition-tools-kat-review.md` before merge.
+- Kat signs off every figure and line in `docs/nutrition-tools-kat-review.md` before merge. After sign-off set `REVIEWED` in `site/src/data/tools.ts` to the review date.
+- Reviewed by a four-judge council (conversion, clinical, search, phone usability) over four rounds on 22 Dec; all four passed at 9 or above. PR #112.
+- The meal plan form inside each result posts `form: 'mealplan', source: 'tools'` to the Website Forms Make scenario (same route as /pregnancy-meal-plan/).
 - Next five (one a fortnight after launch): iron check, calcium check, fibre, hydration, due date and trimester guide.

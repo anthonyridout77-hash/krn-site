@@ -93,3 +93,4 @@
 .tool-result-h.gap{margin-top:.9rem}
 .meter-cap{font-size:.84rem;color:var(--fg-soft);margin-top:.3rem}
 .tool-card fieldset:last-of-type{margin-bottom:0}
+@media (max-width:359px){.tool-pill{bottom:136px;max-width:none}}
