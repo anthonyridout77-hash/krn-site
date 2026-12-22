@@ -37,6 +37,7 @@ const data = { stages: PROTEIN_STAGES, foods: PROTEIN_FOODS };
       <div class="tool-steps" role="group" aria-label="Foods in your day">
         {PROTEIN_FOODS.map((f) => (<Stepper id={f.id} label={f.label} hint={`about ${f.g} g protein`} max={6} />))}
       </div>
+      <p class="tool-talk tool-mid">Rather talk it through with Kat? <a href="#book" data-tool-cta>Pick a time for a free call</a></p>
     </div>
     <noscript><p>This calculator needs JavaScript. The figures it uses are in the guide below.</p></noscript>
   </div>

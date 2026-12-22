@@ -121,3 +121,4 @@
 .table-wrap-md{overflow-x:auto;margin:1rem 0}
 .table-wrap-md:focus-visible{outline:3px solid var(--sage-deep);outline-offset:2px}
 .prose tbody th{text-align:left;font-weight:600}
+@media (max-width:700px){.crumbs a{min-height:44px}.crumbs{align-items:center}}

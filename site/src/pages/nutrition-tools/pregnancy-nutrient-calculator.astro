@@ -94,6 +94,7 @@ const data = { stages: STAGES, nutrients: NUTRIENTS };
         if (rate) c.textContent += ', worked out at ' + rate + ' g for each kg';
         if (st !== 'planning') { var mx = Math.max(v, base), cmp = document.createElement('span'); cmp.className = 'cmp'; cmp.setAttribute('aria-hidden', 'true'); var b0 = document.createElement('i'), b1 = document.createElement('i'); b0.style.width = (base / mx * 100) + '%'; b1.className = 'now'; b1.style.width = (v / mx * 100) + '%'; cmp.appendChild(b1); cmp.appendChild(b0); td.appendChild(cmp); }
         td.appendChild(c); tr.appendChild(th); tr.appendChild(td); tb.appendChild(tr); tb.appendChild(tr2);
+        if (tb.children.length === 6) { var trc = document.createElement('tr'), tdc = document.createElement('td'), pc2 = document.createElement('p'), ac = document.createElement('a'); tdc.colSpan = 2; pc2.className = 'tool-talk tool-mid'; ac.href = '#book'; ac.setAttribute('data-tool-cta', ''); ac.textContent = 'Pick a time for a free call'; pc2.appendChild(document.createTextNode('Rather talk these through with Kat? ')); pc2.appendChild(ac); tdc.appendChild(pc2); trc.appendChild(tdc); tb.appendChild(trc); }
       });
       document.getElementById('resK').hidden = st === 'planning';
       document.getElementById('resS').textContent = st === 'bf'
