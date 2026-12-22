@@ -31,9 +31,11 @@ const faq = [
     </fieldset>
     <div class="tool-result" id="res" hidden>
       <p class="tool-big" id="resBig"></p>
-      <div class="rng" aria-hidden="true"><i class="rng-band" id="rngBand"></i><span class="rng-limit" id="rngLim"><b id="rngLab"></b></span><span class="rng-zero">0</span></div>
+      <div class="rng" aria-hidden="true"><i class="rng-band" id="rngBand"></i><span class="rng-limit" id="rngLim"><b id="rngLab"></b></span><span class="rng-zero">0</span><span class="rng-max" id="rngMax"></span></div>
+      <p class="rng-cap">The band is your day, from the lowest to the highest estimate.</p>
       <p class="tool-result-h gap" id="resH"></p>
       <p id="resP"></p>
+      <p class="tool-talk"><a class="btn btn-coral" href="#book" data-tool-cta>Pick a time for a free call</a></p>
       <ul id="resL"></ul>
       <ToolNext heading="Caffeine sorted. Anything else on your mind?" text="Tiredness in pregnancy and with a new baby often has more than one cause, and food is part of it. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
     </div>
@@ -71,7 +73,7 @@ const faq = [
       var scale = Math.max(limit * 1.5, hi * 1.08), band = document.getElementById('rngBand');
       var bw = Math.max(5, (hi - lo) / scale * 100), bl = lo / scale * 100; if (hi <= limit) bl = Math.max(0, Math.min(bl, hi / scale * 100 - bw)); band.style.left = bl + '%'; band.style.width = bw + '%';
       band.className = 'rng-band' + (lo > limit ? ' over' : hi > limit ? ' maybe' : '');
-      document.getElementById('rngLim').style.left = (limit / scale * 100) + '%';
+      var lim = document.getElementById('rngLim'), lp = limit / scale * 100; lim.style.left = lp + '%'; lim.className = 'rng-limit' + (lp < 28 ? ' near0' : ''); document.getElementById('rngMax').textContent = Math.round(scale / 10) * 10 + ' mg';
       document.getElementById('rngLab').textContent = limit + ' mg limit';
       var h = document.getElementById('resH'), p = document.getElementById('resP'), l = document.getElementById('resL'); l.textContent = '';
       var tips = [];
