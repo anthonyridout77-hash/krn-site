@@ -94,3 +94,49 @@
 .meter-cap{font-size:.84rem;color:var(--fg-soft);margin-top:.3rem}
 .tool-card fieldset:last-of-type{margin-bottom:0}
 @media (max-width:359px){.tool-pill{bottom:136px;max-width:none}}
+
+/* Hero with photo: the homepage's photo-on-mint-panel device, at tool scale. */
+.tool-hero{padding-block:clamp(28px,4vw,56px) clamp(32px,5vw,64px)}
+.phero .tool-hero-grid{max-width:1060px;display:grid;gap:1.6rem;align-items:center}
+.tool-hero h1{font-size:clamp(2.1rem,5vw,3.4rem)}
+.tool-hero .lede{font-size:clamp(1.05rem,1.6vw,1.2rem);color:var(--fg-soft);max-width:34rem}
+.tool-photo{position:relative;margin:0;width:100%;max-width:460px;justify-self:center}
+.tool-photo .panel{position:absolute;inset:10% -5% -6% 9%;background:var(--mint-2);border-radius:26px}
+.tool-photo img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:26px;box-shadow:0 26px 40px -22px rgba(46,74,63,.45)}
+@media (max-width:859px){.tool-photo{max-width:none;padding-right:5%}.tool-photo img{aspect-ratio:2/1}.tool-photo .panel{inset:12% 0 -8% 8%}}
+@media (min-width:860px){.phero .tool-hero-grid{grid-template-columns:1.15fr .85fr;gap:3.5rem}}
+/* Hub tiles with photos; the first tool leads. */
+.article .hub-wrap{max-width:1060px}
+.tool-tile{padding:0;overflow:hidden;gap:0}
+.tool-tile img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--mint)}
+.tool-tile .tile-body{display:flex;flex-direction:column;gap:.5rem;padding:1.2rem 1.3rem 1.3rem;flex:1}
+.tool-tile.plain{background:var(--mint)}
+.tool-tile img{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.tool-tile:hover img{transform:scale(1.03)}
+@media (prefers-reduced-motion:reduce){.tool-tile img{transition:none}.tool-tile:hover img{transform:none}}
+@media (min-width:700px){.tool-grid{grid-template-columns:repeat(6,1fr)}.tool-tile{grid-column:span 3}.tool-tile.lead{grid-column:span 6;flex-direction:row}.tool-tile.lead img{width:52%;aspect-ratio:auto;height:100%;min-height:260px}.tool-tile.lead .tile-body{justify-content:center;padding:2rem}.tool-tile.lead h2{font-size:clamp(1.5rem,2.6vw,2rem)}.tool-tile.lead p{font-size:1.05rem}}
+@media (min-width:700px){.tool-tile.plain{grid-column:span 6}.tool-tile.plain .tile-body{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:2rem;padding:1.6rem 2rem}.tool-tile.plain .tile-body>*{grid-column:1}.tool-tile.plain .go{grid-column:2;grid-row:1/span 3;margin:0;display:inline-flex;align-items:center;min-height:48px;padding:.6rem 1.3rem;border:1.5px solid var(--sage);border-radius:999px;text-decoration:none;background:var(--bg)}}
+.hub-wrap .tool-body{max-width:68ch}
+/* Caffeine: your day as a range against the limit. */
+.rng{position:relative;height:16px;margin:2.2rem 0 2.2rem;border-radius:999px;background:var(--bg);border:1px solid var(--mint-2)}
+.rng-band{position:absolute;top:-1px;bottom:-1px;border-radius:999px;background:var(--sage);min-width:14px;transition:left .3s cubic-bezier(.2,.8,.2,1),width .3s cubic-bezier(.2,.8,.2,1)}
+.rng-band.maybe{background:var(--sage-deep)}
+.rng-band.over{background:var(--forest)}
+.rng-limit{position:absolute;top:-10px;bottom:-10px;width:2px;background:var(--heading);transition:left .3s cubic-bezier(.2,.8,.2,1)}
+.rng-limit b{position:absolute;bottom:calc(100% + 2px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:.8rem;font-weight:600;color:var(--heading)}
+.rng-zero{position:absolute;left:2px;top:calc(100% + 4px);font-size:.78rem;color:var(--fg-soft)}
+@media (prefers-reduced-motion:reduce){.rng-band,.rng-limit{transition:none}}
+/* Nutrients: now against before pregnancy. */
+.cmp{display:grid;gap:3px;margin:.35rem 0 .15rem;min-width:7.5rem}
+.cmp i{display:block;height:6px;border-radius:999px;background:var(--sage);opacity:.55}
+.cmp i.now{background:var(--forest);opacity:1;height:8px}
+.cmp-key{display:flex;gap:1.2rem;font-size:.82rem;color:var(--fg-soft);margin-top:.7rem}
+.cmp-key span{display:inline-flex;align-items:center;gap:.4rem}
+.cmp-key i{display:inline-block;width:22px;height:6px;border-radius:999px;background:var(--sage);opacity:.55}
+.cmp-key i.now{background:var(--forest);opacity:1;height:8px}
+.cmp-key[hidden]{display:none}
+/* Serves: one pip a serve. */
+.pips{display:flex;flex-wrap:wrap;gap:5px;margin-top:.5rem}
+.pips i{--f:0%;display:block;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--sage);background:linear-gradient(90deg,var(--forest) var(--f),transparent var(--f))}
+.pips i.half{width:11px;height:11px;align-self:center}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .rng-band.over,:root:not([data-theme="light"]) .cmp i.now,:root:not([data-theme="light"]) .cmp-key i.now{background:var(--heading)}:root:not([data-theme="light"]) .pips i{background:linear-gradient(90deg,var(--heading) var(--f),transparent var(--f))}}

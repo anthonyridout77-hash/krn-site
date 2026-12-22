@@ -2,14 +2,14 @@
    Every figure here is from an Australian public source (named in SOURCES) and is listed for
    Kat's sign-off in docs/nutrition-tools-kat-review.md. Change a figure here and in that file together. */
 
-export interface ToolMeta { slug: string; title: string; short: string; blurb: string; forWho: string }
+export interface ToolMeta { slug: string; title: string; short: string; blurb: string; forWho: string; image: string; imageAlt: string }
 
 export const TOOLS: ToolMeta[] = [
-  { slug: 'pregnancy-nutrient-calculator', title: 'Pregnancy nutrient needs calculator', short: 'Nutrient needs by stage', blurb: 'See how your daily targets for folate, iodine, iron, choline and more change from planning a pregnancy through to breastfeeding.', forWho: 'Planning, pregnant, breastfeeding' },
-  { slug: 'pregnancy-caffeine-calculator', title: 'Pregnancy caffeine calculator', short: 'Caffeine tally', blurb: 'Add up your coffee, tea, cola and chocolate and compare the total with the Australian limit for pregnancy and breastfeeding.', forWho: 'Pregnant, breastfeeding' },
-  { slug: 'pregnancy-fish-mercury-checker', title: 'Fish and mercury checker', short: 'Fish and mercury', blurb: 'Check your week of fish against the Australian mercury advice for pregnancy, breastfeeding and young children.', forWho: 'Planning, pregnant, breastfeeding, children' },
-  { slug: 'daily-food-serves-calculator', title: 'Daily food serves calculator', short: 'Daily food serves', blurb: 'Tally today against the Australian Dietary Guidelines for your life stage and see which food groups have room to add.', forWho: 'All adults' },
-  { slug: 'pregnancy-protein-calculator', title: 'Pregnancy protein calculator', short: 'Protein by stage', blurb: 'Find your daily protein target for your stage, then build a day of food that gets you there.', forWho: 'Planning, pregnant, breastfeeding' },
+  { slug: 'pregnancy-nutrient-calculator', title: 'Pregnancy nutrient needs calculator', short: 'Nutrient needs by stage', blurb: 'See how your daily targets for folate, iodine, iron, choline and more change from planning a pregnancy through to breastfeeding.', forWho: 'Planning, pregnant, breastfeeding', image: '/images/tools/nutrients.webp', imageAlt: 'A spinach and strawberry salad' },
+  { slug: 'pregnancy-caffeine-calculator', title: 'Pregnancy caffeine calculator', short: 'Caffeine tally', blurb: 'Add up your coffee, tea, cola and chocolate and compare the total with the Australian limit for pregnancy and breastfeeding.', forWho: 'Pregnant, breastfeeding', image: '/images/tools/caffeine.webp', imageAlt: 'A woman in a knitted cardigan sitting by a window with a warm drink' },
+  { slug: 'pregnancy-fish-mercury-checker', title: 'Fish and mercury checker', short: 'Fish and mercury', blurb: 'Check your week of fish against the Australian mercury advice for pregnancy, breastfeeding and young children.', forWho: 'Planning, pregnant, breastfeeding, children', image: '/images/tools/fish.webp', imageAlt: 'Salmon fillets with lemon and greens on a wooden board' },
+  { slug: 'daily-food-serves-calculator', title: 'Daily food serves calculator', short: 'Daily food serves', blurb: 'Tally today against the Australian Dietary Guidelines for your life stage and see which food groups have room to add.', forWho: 'All adults', image: '/images/tools/serves.webp', imageAlt: 'A pan of beef and vegetable stir-fry' },
+  { slug: 'pregnancy-protein-calculator', title: 'Pregnancy protein calculator', short: 'Protein by stage', blurb: 'Find your daily protein target for your stage, then build a day of food that gets you there.', forWho: 'Planning, pregnant, breastfeeding', image: '/images/tools/protein.webp', imageAlt: 'Breakfast table with eggs, avocado toast and coffee' },
 ];
 
 /* ISO date of Kat's last clinical review, e.g. '2026-12-23'. Leave empty until she has signed off

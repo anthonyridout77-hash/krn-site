@@ -70,7 +70,9 @@ const data = { groups: SERVE_GROUPS, targets: SERVE_TARGETS };
         var tr = document.createElement('tr'), th = document.createElement('th'), a = document.createElement('td'), b = document.createElement('td');
         th.scope = 'row'; th.textContent = g.name;
         a.className = 'num'; a.textContent = K.fmt(had);
-        var m = document.createElement('div'); m.className = 'meter'; var bar = document.createElement('i'); bar.style.width = Math.min(100, Math.round(had / need * 100)) + '%'; m.appendChild(bar); a.appendChild(m);
+        var pips = document.createElement('span'); pips.className = 'pips'; pips.setAttribute('aria-hidden', 'true');
+        for (var k = 0; k < Math.ceil(need); k++) { var pip = document.createElement('i'), slot = Math.min(1, need - k), fill = Math.max(0, Math.min(slot, had - k)); if (slot < 1) pip.className = 'half'; pip.style.setProperty('--f', (fill / slot * 100) + '%'); pips.appendChild(pip); }
+        th.appendChild(pips);
         b.className = 'num'; b.textContent = K.fmt(need);
         tr.appendChild(th); tr.appendChild(a); tr.appendChild(b); tb.appendChild(tr);
         if (had < need) short.push({ n: g.short, d: need - had });

@@ -29,6 +29,7 @@ const data = { stages: STAGES, nutrients: NUTRIENTS };
         <thead><tr><th scope="col">Nutrient</th><th scope="col">Daily target</th></tr></thead>
         <tbody id="resB"></tbody>
       </table>
+      <p class="cmp-key" id="resK" aria-hidden="true"><span><i class="now"></i>Now</span><span><i></i>Before pregnancy</span></p>
       <p id="resS" style="font-size:.93rem"></p>
       <ToolNext heading="Knowing the targets is the easy part" text="Fitting them into real meals around nausea, work and family is the harder part. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
     </div>
@@ -78,8 +79,10 @@ const data = { stages: STAGES, nutrients: NUTRIENTS };
         var c = document.createElement('span'); c.className = 'chg';
         if (st !== 'planning') { var pc = Math.round((v - n.base) / n.base * 100); c.textContent = pc === 0 ? 'same as before pregnancy' : (pc > 0 ? 'up ' + pc + '%' : 'down ' + Math.abs(pc) + '%') + ' on before pregnancy'; }
         else c.textContent = n.kind;
+        if (st !== 'planning') { var mx = Math.max(v, n.base), cmp = document.createElement('span'); cmp.className = 'cmp'; cmp.setAttribute('aria-hidden', 'true'); var b0 = document.createElement('i'), b1 = document.createElement('i'); b0.style.width = (n.base / mx * 100) + '%'; b1.className = 'now'; b1.style.width = (v / mx * 100) + '%'; cmp.appendChild(b1); cmp.appendChild(b0); td.appendChild(cmp); }
         td.appendChild(c); tr.appendChild(th); tr.appendChild(td); tb.appendChild(tr); tb.appendChild(tr2);
       });
+      document.getElementById('resK').hidden = st === 'planning';
       document.getElementById('resS').textContent = st === 'bf'
         ? 'Supplements: Australian guidance recommends a daily supplement with 150 micrograms of iodine while breastfeeding. Check with your GP first if you have a thyroid condition.'
         : (st === 'planning' || st === 't1')

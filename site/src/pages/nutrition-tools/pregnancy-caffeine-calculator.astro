@@ -31,8 +31,7 @@ const faq = [
     </fieldset>
     <div class="tool-result" id="res" hidden>
       <p class="tool-big" id="resBig"></p>
-      <div class="meter" aria-hidden="true"><i id="resBar"></i></div>
-      <p class="meter-cap" id="resLim"></p>
+      <div class="rng" aria-hidden="true"><i class="rng-band" id="rngBand"></i><span class="rng-limit" id="rngLim"><b id="rngLab"></b></span><span class="rng-zero">0</span></div>
       <p class="tool-result-h gap" id="resH"></p>
       <p id="resP"></p>
       <ul id="resL"></ul>
@@ -69,8 +68,11 @@ const faq = [
       if (!n) { res.hidden = true; return; }
       var preg = K.radio('who') !== 'adult', limit = preg ? C.limitPregBf : C.limitAdult, who = preg ? 'pregnancy and breastfeeding' : 'adults';
       document.getElementById('resBig').textContent = (lo === hi ? 'About ' + lo : 'About ' + lo + ' to ' + hi) + ' mg a day';
-      document.getElementById('resBar').style.width = Math.min(100, Math.round(hi / limit * 100)) + '%';
-      document.getElementById('resLim').textContent = 'Bar shows your day against the ' + limit + ' mg limit' + (hi > limit ? '. You are past the end of it.' : '.');
+      var scale = Math.max(limit * 1.5, hi * 1.08), band = document.getElementById('rngBand');
+      band.style.left = (lo / scale * 100) + '%'; band.style.width = Math.max(1.5, (hi - lo) / scale * 100) + '%';
+      band.className = 'rng-band' + (lo > limit ? ' over' : hi > limit ? ' maybe' : '');
+      document.getElementById('rngLim').style.left = (limit / scale * 100) + '%';
+      document.getElementById('rngLab').textContent = limit + ' mg limit';
       var h = document.getElementById('resH'), p = document.getElementById('resP'), l = document.getElementById('resL'); l.textContent = '';
       var tips = [];
       if (hi <= limit) {
