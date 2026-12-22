@@ -105,7 +105,7 @@ const others = TOOLS.filter((t) => t.slug !== slug);
     </div>
   </article>
 
-  <BookInline flush heading={bookHeading} campaign="tools" medium={slug} sub="Free. 15 minutes. Kat calls you at the time you book, listens, explains how she can help and suggests a next step. Telehealth Australia-wide or in person at Milton." />
+  <BookInline flush heading={bookHeading} campaign="tools" medium={slug} sub="Free. 15 minutes. No obligation. Kat calls you at the time you book, listens, explains how she can help and suggests a next step. Telehealth Australia-wide or in person at Milton." />
 
   <BookBar slot="after" href="#book" tool label="Free<br>15 minutes" cta="Pick a time for a free call" />
   <PageScript slot="after" />
@@ -122,7 +122,7 @@ const others = TOOLS.filter((t) => t.slug !== slug);
         if (el.hidden) el.hidden = false;
         say(summary);
         if (scroll && first && el.getBoundingClientRect().top > window.innerHeight * 0.6) el.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-        if (!sent) { sent = true; (window.dataLayer = window.dataLayer || []).push({ event: 'krn_tool_result', tool: name }); }
+        if (!sent) { sent = true; (window.dataLayer = window.dataLayer || []).push({ event: 'krn_tool_result', tool: name }); var b0 = document.getElementById('bookbar'); if (b0) b0.classList.remove('pre'); }
         pill(el, summary);
       },
       /* Match the call prompt, and the softer option, to the result. */
@@ -146,7 +146,7 @@ const others = TOOLS.filter((t) => t.slug !== slug);
         res.parentNode.insertBefore(pillEl, res);
         res.setAttribute('tabindex', '-1');
         pillEl.addEventListener('click', function(){ setTimeout(function(){ res.focus({ preventScroll: true }); }, 50); });
-        if ('IntersectionObserver' in window) { pillIo = new IntersectionObserver(function(es){ pillEl.hidden = es[0].isIntersecting; }, { threshold: 0.15 }); pillIo.observe(res); }
+        if ('IntersectionObserver' in window) { pillIo = new IntersectionObserver(function(es){ pillEl.hidden = es[0].isIntersecting; var b1 = document.getElementById('bookbar'); if (b1) b1.classList.toggle('by-pill', !es[0].isIntersecting && es[0].boundingClientRect.top > 0); }, { threshold: 0.15 }); pillIo.observe(res); }
       }
       pillEl.textContent = 'See result';
       if (summary) { var sp = document.createElement('span'); sp.className = 'pill-b'; sp.textContent = ': ' + summary; pillEl.appendChild(sp); }
@@ -168,7 +168,7 @@ const others = TOOLS.filter((t) => t.slug !== slug);
     var hb = document.querySelector('header a.btn-coral[href*="calendly.com"]');
     if (hb) { hb.setAttribute('href', '#book'); hb.addEventListener('click', function(){ (window.dataLayer = window.dataLayer || []).push({ event: 'krn_tool_cta', tool: name }); }); }
     /* Hide the phone bar while a call button inside the result is on screen, so one coral button leads. */
-    var bb = document.getElementById('bookbar');
+    var bb = document.getElementById('bookbar'); if (bb && !sent) bb.classList.add('pre');
     if (bb && 'IntersectionObserver' in window) {
       var vis = [], io = new IntersectionObserver(function(es){ es.forEach(function(en){ var i = vis.indexOf(en.target); if (en.isIntersecting && i < 0) vis.push(en.target); if (!en.isIntersecting && i >= 0) vis.splice(i, 1); }); bb.classList.toggle('by-cta', vis.length > 0); });
       [].forEach.call(root.querySelectorAll('a.btn-coral[data-tool-cta]'), function(a){ io.observe(a); });

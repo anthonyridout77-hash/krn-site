@@ -73,7 +73,7 @@ const data = { groups: SERVE_GROUPS, targets: SERVE_TARGETS };
         th.scope = 'row'; th.textContent = g.name;
         a.className = 'num'; a.textContent = K.fmt(had);
         var pips = document.createElement('span'); pips.className = 'pips'; pips.setAttribute('aria-hidden', 'true');
-        for (var k = 0; k < Math.ceil(need); k++) { var pip = document.createElement('i'), slot = Math.min(1, need - k), fill = Math.max(0, Math.min(slot, had - k)); if (slot < 1) pip.className = 'half'; pip.style.setProperty('--f', (slot < 1 ? fill * 100 : fill / slot * 100) + '%'); pips.appendChild(pip); }
+        for (var k = 0; k < Math.ceil(need); k++) { var pip = document.createElement('i'), slot = Math.min(1, need - k), fill = Math.max(0, Math.min(slot, had - k)); if (slot < 1) pip.className = 'half'; pip.style.setProperty('--f', (fill / slot * 100) + '%'); pips.appendChild(pip); }
         b.className = 'num'; b.textContent = K.fmt(need);
         tr.className = 'has-pips'; tr.appendChild(th); tr.appendChild(a); tr.appendChild(b); tb.appendChild(tr);
         var pr = document.createElement('tr'), pd = document.createElement('td'); pr.className = 'pips-row'; pr.setAttribute('aria-hidden', 'true'); pd.colSpan = 3; pd.appendChild(pips); pr.appendChild(pd); tb.appendChild(pr);

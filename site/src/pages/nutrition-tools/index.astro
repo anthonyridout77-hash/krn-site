@@ -35,7 +35,7 @@ const listLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
       <div class="tool-grid">
         {TOOLS.map((t, i) => (
           <a class:list={['tool-tile', { lead: i === 0 }]} href={toolUrl(t.slug)}>
-            <img src={t.image} srcset={`${t.image.replace('.webp', '-480.webp')} 480w, ${t.image} 960w`} sizes="(max-width:699px) 34vw, 520px" alt="" width="960" height="720" loading={i < 1 ? 'eager' : 'lazy'} decoding="async" />
+            <img src={t.image} srcset={`${t.image.replace('.webp', '-480.webp')} 480w, ${t.image} 960w`} sizes="(max-width:699px) 92px, 520px" alt="" width="960" height="720" loading={i < 1 ? 'eager' : 'lazy'} decoding="async" />
             <span class="tile-body">
               <span class="who">{t.forWho}</span>
               <h2>{t.title}</h2>
@@ -61,7 +61,7 @@ const listLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
       </div>
     </div>
   </article>
-  <BookInline flush heading="Book a free 15-minute call to see how Kat can help" campaign="tools" medium="tools-hub" sub="Free. 15 minutes. Kat calls you at the time you book, listens, explains how she can help and suggests a next step. Telehealth Australia-wide or in person at Milton." />
+  <BookInline flush heading="Book a free 15-minute call to see how Kat can help" campaign="tools" medium="tools-hub" sub="Free. 15 minutes. No obligation. Kat calls you at the time you book, listens, explains how she can help and suggests a next step. Telehealth Australia-wide or in person at Milton." />
   <BookBar slot="after" href="#book" />
   <PageScript slot="after" />
 </Base>
