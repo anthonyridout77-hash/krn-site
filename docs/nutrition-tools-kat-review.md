@@ -57,7 +57,7 @@ Figures live in `site/src/data/tools.ts`. Change a figure there and here togethe
 
 ## Photos (added 22 Dec)
 
-Three stock photos from Pexels (free licence, no attribution needed): caffeine page 894696, food serves page 8759163, tools hub 5202219. The other photos are from the site's own library.
+Five stock photos from Pexels (free licence, no attribution needed): caffeine 894696, food serves 8759163, fish 676560, protein 6107770, tools hub 5202219. The nutrient calculator photo is from the site's own library; it shows a bowl in a paper takeaway dish, so Kat may prefer a home-plated photo there.
 
 ## One wording item for Kat
 

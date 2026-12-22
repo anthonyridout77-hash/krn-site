@@ -31,8 +31,9 @@ const data = { stages: PROTEIN_STAGES, foods: PROTEIN_FOODS };
       <div class="tool-sum">
         <p class="tool-big" id="sumBig" style="font-size:1.3rem;margin-top:0"></p>
         <div class="meter" aria-hidden="true"><i id="sumBar"></i></div>
-        <p id="sumP"></p>
       </div>
+      <p id="sumP"></p>
+      <p class="tool-talk"><a class="btn btn-coral" href="#book" data-tool-cta>Pick a time for a free call</a></p>
       <div class="tool-steps" role="group" aria-label="Foods in your day">
         {PROTEIN_FOODS.map((f) => (<Stepper id={f.id} label={f.label} hint={`about ${f.g} g protein`} max={6} />))}
       </div>

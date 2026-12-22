@@ -85,7 +85,7 @@ const faq = [
       h.textContent = H; p.textContent = P;
       /* A plain tally of the serves entered above. It restates the inputs and sets no target. */
       var tl = document.getElementById('resT'); tl.textContent = '';
-      [['Shark (flake), swordfish or marlin', a], ['Orange roughy or catfish', b], ['Other fish and seafood', c]].forEach(function(r){
+      [['Shark (flake), swordfish, broadbill or marlin', a], ['Orange roughy (deep sea perch) or catfish', b], ['Any other fish or seafood', c]].forEach(function(r){
         if (!r[1]) return;
         var row = document.createElement('p'), lab = document.createElement('span'), dots = document.createElement('span');
         lab.textContent = r[0] + ': ' + K.fmt(r[1]) + (r[1] === 1 ? ' serve' : ' serves'); dots.className = 'pips';

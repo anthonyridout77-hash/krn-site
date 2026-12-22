@@ -136,3 +136,9 @@ Read this first in any new session.
 - Phone flow now shows one bottom element at a time: "See result" bar, then nothing while the result is on screen, then the booking bar. Header call button on tool pages goes to the on-page calendar and is tracked.
 - Protein tool: running total sticks under the header while foods are tapped.
 - Open: protein photo (eggs) keeps being marked as plain; fish result has no visual; "best avoided" in the fish FAQ is Kat's to reword.
+
+### 22 Dec 2026, 12:50pm: council round 9, ready to merge once Kat signs off
+
+- Round 9 scores: design 8.9, conversion 9.1 (pass), phone UX 8.7, compliance 9.3 (pass). The one blocker (protein running total hiding the focused control on keyboard) is fixed and retested: 0 hidden controls at 320 and 390.
+- New this round: protein photo (grilled chicken, Pexels 6107770), fish result tally dots, protein end-of-result call button.
+- To go live: Kat signs off `docs/nutrition-tools-kat-review.md`, then Anthony merges PR 112. Cloudflare deploys main automatically.

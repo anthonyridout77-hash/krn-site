@@ -194,3 +194,7 @@ html:has(.hub-hero){scroll-padding-bottom:140px}
 .fish-tally p{margin:0;display:grid;gap:.25rem;font-size:.92rem;font-weight:600;color:var(--heading)}
 .fish-tally .pips{margin-top:0}
 .fish-tally:empty{display:none}
+.fish-tally p{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .7rem}
+/* Round 9 fixes */
+.tool-sum{top:70px}
+html:has(.tool-sum){scroll-padding-top:200px}
