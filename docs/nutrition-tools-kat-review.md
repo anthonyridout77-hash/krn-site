@@ -89,12 +89,12 @@ Why: the nutrient tool only asked for a stage, so it was a look-up table and not
 For Kat to approve or change:
 
 1. Age group. New choice "19 to 50" (default) or "14 to 18". Figures for 14 to 18, before pregnancy / pregnant / breastfeeding, from the NHMRC Nutrient Reference Values:
-   - Folate 400 / 600 / 500 µg DFE (not re-read on the NRV site today, the page would not load)
+   - Folate 400 / 600 / 500 µg DFE (600 and 500 re-read 22 Dec; the 400 figure for girls 14 to 18 not pregnant still to be checked by Kat)
    - Iodine 150 / 220 / 270 µg
    - Iron 15 / 27 / 10 mg
    - Choline 400 / 415 / 525 mg
    - Calcium 1,300 / 1,300 / 1,300 mg
-   - Protein 45 / 58 / 63 g (the 45 g figure for girls not pregnant was not re-read today; 58 and 63 were)
+   - Protein 45 / 58 / 63 g (all three re-read 22 Dec)
    - Fibre 22 / 25 / 27 g
    - Fluids 1.6 / 1.8 / 2.3 L. Fluids note for this age reads "about 6 cups a day before pregnancy".
 2. Weight, optional. Label: "Your weight in kilograms (optional)". Hint: "Only used for your protein target. If you are pregnant, use your weight before pregnancy. Leave it blank for the standard figure." With a weight entered, protein is weight times the NRV rate: 19 to 50, 0.75 / 1.0 / 1.1 g per kg; 14 to 18, 0.77 / 1.02 / 1.1 g per kg. The higher pregnancy rate still starts in the second trimester. Accepts 35 to 250 kg.
@@ -104,3 +104,9 @@ For Kat to approve or change:
 5. Guide line changed to: "This table is for women aged 19 to 50. Several targets differ for ages 14 to 18, so choose that age in the calculator above to see them."
 
 Email option, all five tools: it now sits open, above the meal plan option, and is named for the result. Labels: "Email me my targets", "Email me my caffeine tally" (or "Email me my tally and these swaps" when the day is over or near the limit), "Email me my fish check", "Email me my day of serves", "Email me my protein target and day". The email itself is unchanged: a link back to the tool, no health wording.
+
+## Tick box wording (22 Dec 2026)
+
+The tick box on "Email me this result" stays unticked by default. Wording changed from "Also send me Kat's short email series. Unsubscribe any time." to "Yes, also send me Kat's free guide and her short emails with practical food ideas. Unsubscribe any time." The free guide is Nourished: 7 Nutrition Foundations, which email 1 of the series links to.
+
+Series emails, same day: email 1 and the footer no longer say the person asked for the Preconception Checklist, because tool and meal plan leads never did. Email 1 now opens "Thanks for signing up. Here is the guide I like to start people with:" with the subject and heading "A guide to start with". Email 6 says "from these emails". The footer says "You are receiving this because you asked for Kat's emails at katridout.com.au."
