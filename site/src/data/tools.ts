@@ -38,33 +38,41 @@ export const STAGES = [
   { id: 'bf', label: 'Breastfeeding' },
 ] as const;
 
+/* Age groups used by the nutrient tool. */
+export const AGES = [
+  { id: 'adult', label: '19 to 50' },
+  { id: 'teen', label: '14 to 18' },
+] as const;
+
 /* NRV daily targets, women 19 to 50. base = not pregnant, preg = pregnancy, bf = lactation.
+   teen = the same three figures for ages 14 to 18. perKg = protein RDI in grams per kg of body weight.
    kind: RDI (Recommended Dietary Intake) or AI (Adequate Intake). */
 export const NUTRIENTS = [
-  { id: 'folate', name: 'Folate', unit: 'µg DFE', kind: 'RDI', base: 400, preg: 600, bf: 500,
+  { id: 'folate', name: 'Folate', unit: 'µg DFE', kind: 'RDI', base: 400, preg: 600, bf: 500, teen: { base: 400, preg: 600, bf: 500 },
     why: 'Supports your baby\u2019s early brain and spinal cord development and making new cells.',
     foods: 'Leafy greens, broccoli, legumes, avocado, oranges, and bread and breakfast cereals fortified with folic acid.' },
-  { id: 'iodine', name: 'Iodine', unit: 'µg', kind: 'RDI', base: 150, preg: 220, bf: 270,
+  { id: 'iodine', name: 'Iodine', unit: 'µg', kind: 'RDI', base: 150, preg: 220, bf: 270, teen: { base: 150, preg: 220, bf: 270 },
     why: 'Needed for thyroid hormones, which guide your baby\u2019s brain and nervous system development.',
     foods: 'Bread made with iodised salt, dairy foods, eggs, and cooked seafood.' },
-  { id: 'iron', name: 'Iron', unit: 'mg', kind: 'RDI', base: 18, preg: 27, bf: 9,
+  { id: 'iron', name: 'Iron', unit: 'mg', kind: 'RDI', base: 18, preg: 27, bf: 9, teen: { base: 15, preg: 27, bf: 10 },
     why: 'Carries oxygen in your blood. Blood volume rises in pregnancy, so the target rises too.',
     foods: 'Lean red meat, chicken, fish, legumes, tofu, iron-fortified cereals and leafy greens. Add a vitamin C food such as capsicum or citrus to help absorb iron from plant foods.' },
-  { id: 'choline', name: 'Choline', unit: 'mg', kind: 'AI', base: 425, preg: 440, bf: 550,
+  { id: 'choline', name: 'Choline', unit: 'mg', kind: 'AI', base: 425, preg: 440, bf: 550, teen: { base: 400, preg: 415, bf: 525 },
     why: 'Works alongside folate in your baby\u2019s brain development.',
     foods: 'Eggs, lean meat, chicken, fish, milk, legumes and wholegrains.' },
-  { id: 'calcium', name: 'Calcium', unit: 'mg', kind: 'RDI', base: 1000, preg: 1000, bf: 1000,
+  { id: 'calcium', name: 'Calcium', unit: 'mg', kind: 'RDI', base: 1000, preg: 1000, bf: 1000, teen: { base: 1300, preg: 1300, bf: 1300 },
     why: 'Builds your baby\u2019s bones and teeth and looks after your own.',
     foods: 'Milk, yoghurt, cheese, calcium-fortified soy drinks, firm tofu set with calcium, tinned fish with bones, almonds.' },
-  { id: 'protein', name: 'Protein', unit: 'g', kind: 'RDI', base: 46, preg: 60, bf: 67, pregFrom: 't2',
+  { id: 'protein', name: 'Protein', unit: 'g', kind: 'RDI', base: 46, preg: 60, bf: 67, teen: { base: 45, preg: 58, bf: 63 }, perKg: { base: 0.75, preg: 1.0, bf: 1.1 }, perKgTeen: { base: 0.77, preg: 1.02, bf: 1.1 }, pregFrom: 't2',
     why: 'Builds new tissue for you and your baby. The higher target applies from the second trimester.',
     foods: 'Lean meat, chicken, fish, eggs, dairy foods, tofu, legumes, nuts and seeds.' },
-  { id: 'fibre', name: 'Fibre', unit: 'g', kind: 'AI', base: 25, preg: 28, bf: 30,
+  { id: 'fibre', name: 'Fibre', unit: 'g', kind: 'AI', base: 25, preg: 28, bf: 30, teen: { base: 22, preg: 25, bf: 27 },
     why: 'Keeps your bowels regular, which matters more as pregnancy slows digestion.',
     foods: 'Wholegrain bread and cereals, oats, legumes, vegetables, fruit, nuts and seeds.' },
-  { id: 'fluids', name: 'Fluids', unit: 'L', kind: 'AI', base: 2.1, preg: 2.3, bf: 2.6,
+  { id: 'fluids', name: 'Fluids', unit: 'L', kind: 'AI', base: 2.1, preg: 2.3, bf: 2.6, teen: { base: 1.6, preg: 1.8, bf: 2.3 },
     why: 'Supports your higher blood volume in pregnancy and milk supply when breastfeeding.',
-    foods: 'Mostly water. Milk and other drinks count too. That is about 8 cups a day before pregnancy, and a little more when pregnant or breastfeeding.' },
+    foods: 'Mostly water. Milk and other drinks count too. That is about 8 cups a day before pregnancy, and a little more when pregnant or breastfeeding.',
+    foodsTeen: 'Mostly water. Milk and other drinks count too. That is about 6 cups a day before pregnancy, and a little more when pregnant or breastfeeding.' },
 ] as const;
 
 /* Caffeine per serve, from the Pregnancy, Birth and Baby chart (healthdirect, reviewed July 2024).

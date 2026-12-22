@@ -202,3 +202,8 @@ html:has(.tool-sum){scroll-padding-top:200px}
 .tool-mp label.tool-ck{display:flex;gap:.6rem;align-items:center;min-height:44px;font-weight:400}
 .tool-mp label.tool-ck input{width:22px;height:22px;min-height:22px;flex:none;padding:0;accent-color:var(--sage-deep)}
 .tool-soft+.tool-soft{margin-top:.6rem}
+/* Optional number field (nutrient calculator weight). */
+.tool-num{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin:1.1rem 0 .5rem}
+.tool-num label{font-weight:600;color:var(--heading)}
+.tool-num input{width:7rem;min-height:44px;padding:.4rem .7rem;border:1.5px solid var(--sage);border-radius:10px;font:inherit;color:var(--fg);background:var(--bg)}
+.tool-num input:focus-visible{outline:3px solid var(--sage-deep);outline-offset:2px}

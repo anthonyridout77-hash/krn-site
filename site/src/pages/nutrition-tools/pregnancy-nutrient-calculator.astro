@@ -1,18 +1,19 @@
 ---
 import Tool from '../../layouts/Tool.astro';
 import ToolNext from '../../components/ToolNext.astro';
-import { STAGES, NUTRIENTS } from '../../data/tools';
+import { STAGES, AGES, NUTRIENTS } from '../../data/tools';
 const faq = [
   { q: 'Do I need to hit every target every day?', a: 'No. These are average daily targets for healthy women, so think across a week rather than one day. Some days will be higher and some lower, especially if nausea or tiredness gets in the way.' },
   { q: 'Can I get all of this from food?', a: 'Food covers most of it. The exceptions in Australian guidance are folic acid and iodine: a daily supplement with at least 400 micrograms of folic acid is recommended when planning a pregnancy and for the first three months, and a daily supplement with 150 micrograms of iodine is recommended when planning, pregnant or breastfeeding. Check with your GP first if you have a thyroid condition. Some women are advised a higher dose of folic acid by their doctor, so ask your GP which dose suits you. Iron is individual, so ask your GP or midwife about checking your levels.' },
   { q: 'Why does the iron target drop when breastfeeding?', a: 'The breastfeeding figure assumes your periods have not returned yet, so you are losing less iron. If your iron was low in pregnancy or after birth, your own needs may be higher. Your GP can check.' },
-  { q: 'Are these figures for Australia?', a: 'Yes. They are the Nutrient Reference Values for Australia and New Zealand, set by the National Health and Medical Research Council, for women aged 19 to 50.' },
+  { q: 'Are these figures for Australia?', a: 'Yes. They are the Nutrient Reference Values for Australia and New Zealand, set by the National Health and Medical Research Council. The calculator covers ages 14 to 18 and 19 to 50.' },
+  { q: 'Why does the calculator ask for my weight?', a: 'It is optional. The Australian protein target is set in grams for each kilogram of body weight, so adding your weight gives a protein figure for you. Leave it blank and you get the standard figure. Nothing else in the result uses it.' },
 ];
 const data = { stages: STAGES, nutrients: NUTRIENTS };
 ---
 <Tool slug="pregnancy-nutrient-calculator" metaTitle="Pregnancy Nutrient Calculator: Australian Targets" h1="Pregnancy nutrient needs calculator"
-  description="Free Australian calculator: see your daily folate, iodine, iron, choline, calcium and protein targets for preconception, each trimester and breastfeeding."
-  lede="Pick your stage to see your daily targets for the nutrients that matter most, how they have changed, and the everyday foods that supply them."
+  description="Free Australian calculator: enter your stage and age to see your daily folate, iodine, iron, choline, calcium and protein targets, from preconception to breastfeeding."
+  lede="Pick your stage and age to see your daily targets for the nutrients that matter most, how they have changed, and the everyday foods that supply them."
   faq={faq} sources={['nrv', 'adgPregnancy']}>
   <div class="tool-card">
     <fieldset>
@@ -21,6 +22,14 @@ const data = { stages: STAGES, nutrients: NUTRIENTS };
         {STAGES.map((s) => (<label><input type="radio" name="stage" value={s.id} /><span>{s.label}</span></label>))}
       </div>
     </fieldset>
+    <fieldset>
+      <legend>How old are you?</legend>
+      <div class="chips">
+        {AGES.map((a, i) => (<label><input type="radio" name="age" value={a.id} checked={i === 0} /><span>{a.label}</span></label>))}
+      </div>
+    </fieldset>
+    <p class="tool-num"><label for="kg">Your weight in kilograms (optional)</label><input id="kg" name="kg" type="number" inputmode="decimal" min="35" max="250" step="0.5" autocomplete="off" /></p>
+    <p class="tool-hint">Only used for your protein target. If you are pregnant, use your weight before pregnancy. Leave it blank for the standard figure.</p>
     <div class="tool-result" id="res" hidden>
       <p class="tool-result-h" id="resH"></p>
       <p id="resP"></p>
@@ -31,14 +40,14 @@ const data = { stages: STAGES, nutrients: NUTRIENTS };
         <tbody id="resB"></tbody>
       </table>
       <p id="resS" style="font-size:.93rem"></p>
-      <ToolNext heading="Knowing the targets is the easy part" text="Fitting them into real meals around nausea, work and family is the harder part. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
+      <ToolNext emailLabel="Email me my targets" heading="Knowing the targets is the easy part" text="Fitting them into real meals around nausea, work and family is the harder part. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
     </div>
     <noscript><p>This calculator needs JavaScript. The full table of targets is in the guide below.</p></noscript>
   </div>
 
   <Fragment slot="guide">
     <h2>Daily targets at every stage</h2>
-    <p>For women aged 19 to 50. Targets differ for teenagers, so if you are under 19 ask your GP, midwife or dietitian. RDI is the Recommended Dietary Intake and AI is the Adequate Intake.</p>
+    <p>This table is for women aged 19 to 50. Several targets differ for ages 14 to 18, so choose that age in the calculator above to see them. RDI is the Recommended Dietary Intake and AI is the Adequate Intake.</p>
     <table>
       <thead><tr><th scope="col">Nutrient</th><th scope="col">Before pregnancy</th><th scope="col">Pregnant</th><th scope="col">Breastfeeding</th></tr></thead>
       <tbody>
@@ -63,23 +72,27 @@ const data = { stages: STAGES, nutrients: NUTRIENTS };
     };
     function render(){
       var st = window.krnTool.radio('stage'); if (!st) return;
+      var teen = window.krnTool.radio('age') === 'teen', kg = window.krnTool.num('kg');
       document.getElementById('resH').textContent = intro[st][0] + ': your daily targets';
-      document.getElementById('resP').textContent = intro[st][1];
+      document.getElementById('resP').textContent = intro[st][1] + (teen ? ' These are the targets for ages 14 to 18.' : '');
       var tb = document.getElementById('resB'); tb.textContent = '';
       data.nutrients.forEach(function(n){
         var preg = st === 't1' || st === 't2' || st === 't3';
-        var v = st === 'bf' ? n.bf : preg ? (n.pregFrom === 't2' && st === 't1' ? n.base : n.preg) : n.base;
+        var key = st === 'bf' ? 'bf' : preg ? (n.pregFrom === 't2' && st === 't1' ? 'base' : 'preg') : 'base';
+        var set = teen ? n.teen : n, v = set[key], base = set.base, rate = 0;
+        if (n.perKg && kg) { var pk = teen ? n.perKgTeen : n.perKg; rate = pk[key]; v = Math.round(rate * kg); base = Math.round(pk.base * kg); }
         var tr = document.createElement('tr'), th = document.createElement('th'), td = document.createElement('td');
         th.scope = 'row'; th.textContent = n.name;
         var tr2 = document.createElement('tr'), td2 = document.createElement('td'); td2.colSpan = 2; td2.className = 'more';
         var d = document.createElement('details'), sm = document.createElement('summary'), p1 = document.createElement('p'), p2 = document.createElement('p');
-        sm.textContent = 'Why it matters and where to find ' + n.name.toLowerCase(); p1.textContent = n.why; p2.textContent = 'Foods: ' + n.foods;
+        sm.textContent = 'Why it matters and where to find ' + n.name.toLowerCase(); p1.textContent = n.why; p2.textContent = 'Foods: ' + (teen && n.foodsTeen ? n.foodsTeen : n.foods);
         d.appendChild(sm); d.appendChild(p1); d.appendChild(p2); td2.appendChild(d); tr2.appendChild(td2);
         td.className = 'num'; td.textContent = v + ' ' + n.unit;
         var c = document.createElement('span'); c.className = 'chg';
-        if (st !== 'planning') { var pc = Math.round((v - n.base) / n.base * 100); c.textContent = pc === 0 ? 'same as before pregnancy' : (pc > 0 ? 'up ' + pc + '%' : 'down ' + Math.abs(pc) + '%') + ' on before pregnancy'; }
+        if (st !== 'planning') { var pc = Math.round((v - base) / base * 100); c.textContent = pc === 0 ? 'same as before pregnancy' : (pc > 0 ? 'up ' + pc + '%' : 'down ' + Math.abs(pc) + '%') + ' on before pregnancy'; }
         else c.textContent = n.kind;
-        if (st !== 'planning') { var mx = Math.max(v, n.base), cmp = document.createElement('span'); cmp.className = 'cmp'; cmp.setAttribute('aria-hidden', 'true'); var b0 = document.createElement('i'), b1 = document.createElement('i'); b0.style.width = (n.base / mx * 100) + '%'; b1.className = 'now'; b1.style.width = (v / mx * 100) + '%'; cmp.appendChild(b1); cmp.appendChild(b0); td.appendChild(cmp); }
+        if (rate) c.textContent += ', worked out at ' + rate + ' g for each kg';
+        if (st !== 'planning') { var mx = Math.max(v, base), cmp = document.createElement('span'); cmp.className = 'cmp'; cmp.setAttribute('aria-hidden', 'true'); var b0 = document.createElement('i'), b1 = document.createElement('i'); b0.style.width = (base / mx * 100) + '%'; b1.className = 'now'; b1.style.width = (v / mx * 100) + '%'; cmp.appendChild(b1); cmp.appendChild(b0); td.appendChild(cmp); }
         td.appendChild(c); tr.appendChild(th); tr.appendChild(td); tb.appendChild(tr); tb.appendChild(tr2);
       });
       document.getElementById('resK').hidden = st === 'planning';

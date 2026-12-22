@@ -81,3 +81,26 @@ Wording for Kat to approve:
 - Email body: "Hi [first name], You asked me to email your result from the [tool name]. This link opens the tool with your answers filled in, so you can come back to it any time. [Open my result] The tool gives general information. It is a guide, not personal advice, and everybody's needs are different. If you would like to talk yours through, book a free 15-minute call with me. I will listen to where you are at and suggest a next step. Telehealth Australia-wide or in person at Milton. Kat Ridout, Accredited Practising Dietitian, Katrina Ridout Nutrition"
 
 How it works: the email holds no health statement and no result text, only a link back to the tool. People who tick the box join the existing Nourished email series (lead store 206342, source website-tool-[tool]). Order to go live: Kat approves, switch the scenario on, send one test, then merge.
+
+## Nutrient calculator: age and weight inputs, and named email option (22 Dec 2026, waiting on Kat)
+
+Why: the nutrient tool only asked for a stage, so it was a look-up table and not a calculator. It now also asks age group and, optionally, weight.
+
+For Kat to approve or change:
+
+1. Age group. New choice "19 to 50" (default) or "14 to 18". Figures for 14 to 18, before pregnancy / pregnant / breastfeeding, from the NHMRC Nutrient Reference Values:
+   - Folate 400 / 600 / 500 µg DFE (not re-read on the NRV site today, the page would not load)
+   - Iodine 150 / 220 / 270 µg
+   - Iron 15 / 27 / 10 mg
+   - Choline 400 / 415 / 525 mg
+   - Calcium 1,300 / 1,300 / 1,300 mg
+   - Protein 45 / 58 / 63 g (the 45 g figure for girls not pregnant was not re-read today; 58 and 63 were)
+   - Fibre 22 / 25 / 27 g
+   - Fluids 1.6 / 1.8 / 2.3 L. Fluids note for this age reads "about 6 cups a day before pregnancy".
+2. Weight, optional. Label: "Your weight in kilograms (optional)". Hint: "Only used for your protein target. If you are pregnant, use your weight before pregnancy. Leave it blank for the standard figure." With a weight entered, protein is weight times the NRV rate: 19 to 50, 0.75 / 1.0 / 1.1 g per kg; 14 to 18, 0.77 / 1.02 / 1.1 g per kg. The higher pregnancy rate still starts in the second trimester. Accepts 35 to 250 kg.
+   - Decision for Kat: keep the weight box or take it out. "Weight before pregnancy" is our wording, not the NRV's. If Kat would rather not ask for weight on this page, it comes out in one edit and the tool keeps the age choice.
+3. New FAQ: "Why does the calculator ask for my weight? It is optional. The Australian protein target is set in grams for each kilogram of body weight, so adding your weight gives a protein figure for you. Leave it blank and you get the standard figure. Nothing else in the result uses it."
+4. Result line for 14 to 18: "These are the targets for ages 14 to 18."
+5. Guide line changed to: "This table is for women aged 19 to 50. Several targets differ for ages 14 to 18, so choose that age in the calculator above to see them."
+
+Email option, all five tools: it now sits open, above the meal plan option, and is named for the result. Labels: "Email me my targets", "Email me my caffeine tally" (or "Email me my tally and these swaps" when the day is over or near the limit), "Email me my fish check", "Email me my day of serves", "Email me my protein target and day". The email itself is unchanged: a link back to the tool, no health wording.
