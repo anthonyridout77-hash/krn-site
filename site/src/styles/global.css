@@ -304,3 +304,4 @@ footer .eyebrow{display:block;color:#fff;font-weight:600;font-size:.95rem}
 @media (min-width:600px){.nav-right .phone{min-height:24px;display:inline-flex;align-items:center}}
 .form-hint{margin:.6rem 0;color:#8A2E1E;font-size:.95rem;font-weight:600}
 [aria-invalid=true]{border-color:#8A2E1E!important;box-shadow:0 0 0 1px #8A2E1E}
+@media (max-width:700px){footer a{display:inline-flex;align-items:center;min-height:44px;padding:0}.brand{display:flex;align-items:center;min-height:44px}.nav-right .btn{min-height:44px}.book-inline-alt a{display:inline-flex;align-items:center;min-height:44px}}

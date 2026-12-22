@@ -216,3 +216,6 @@ html:has(.tool-sum){scroll-padding-top:200px}
 .tool-table details summary::after{content:"";flex:none;width:.5rem;height:.5rem;border-right:2px solid var(--sage-deep);border-bottom:2px solid var(--sage-deep);transform:rotate(45deg);margin-left:.2rem}
 .tool-table details[open] summary::after{transform:rotate(-135deg)}
 .tool-sum{border-bottom:1px solid var(--line);padding-bottom:.6rem}
+.fish-adv{font-weight:400;color:var(--fg);flex-basis:100%}
+.tool-mid{margin:.2rem 0}
+@media (max-width:700px){#book p a{display:inline-flex;align-items:center;min-height:44px;line-height:1.3}}

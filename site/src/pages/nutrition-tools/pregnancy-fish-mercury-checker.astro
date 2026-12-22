@@ -37,7 +37,7 @@ const faq = [
       <p class="tool-result-h" id="resH"></p>
       <p id="resP"></p>
       <p class="tool-talk"><a class="btn btn-coral" href="#book" data-tool-cta>Pick a time for a free call</a></p>
-      <div class="fish-tally" id="resT" aria-hidden="true"></div>
+      <div class="fish-tally" id="resT"></div>
       <ToolNext emailLabel="Email me my fish check" heading="Food rules in pregnancy can feel like a lot" text="Mercury, listeria, what to eat more of and what to leave out. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
     </div>
     <noscript><p>This calculator needs JavaScript. The figures it uses are in the guide below.</p></noscript>
@@ -86,12 +86,15 @@ const faq = [
       h.textContent = H; p.textContent = P;
       /* A plain tally of the serves entered above. It restates the inputs and sets no target. */
       var tl = document.getElementById('resT'); tl.textContent = '';
-      [['Shark (flake), swordfish, broadbill or marlin', a], ['Orange roughy (deep sea perch) or catfish', b], ['Any other fish or seafood', c]].forEach(function(r){
+      /* Each row also repeats the limit from the table in the guide below, in the same words. */
+      var lim1 = limited ? 'Advice: 1 serve a fortnight' : 'Advice: 1 serve a week', lim3 = 'Advice: 2 to 3 serves a week';
+      [['Shark (flake), swordfish, broadbill or marlin', a, lim1], ['Orange roughy (deep sea perch) or catfish', b, limited ? 'Advice: 1 serve a week' : lim3], ['Any other fish or seafood', c, lim3]].forEach(function(r){
         if (!r[1]) return;
-        var row = document.createElement('p'), lab = document.createElement('span'), dots = document.createElement('span');
+        var row = document.createElement('p'), lab = document.createElement('span'), dots = document.createElement('span'), adv = document.createElement('span');
         lab.textContent = r[0] + ': ' + K.fmt(r[1]) + (r[1] === 1 ? ' serve' : ' serves'); dots.className = 'pips';
         for (var k = 0; k < Math.ceil(r[1]); k++) { var d = document.createElement('i'); d.style.setProperty('--f', (Math.min(1, r[1] - k) * 100) + '%'); dots.appendChild(d); }
-        row.appendChild(lab); row.appendChild(dots); tl.appendChild(row);
+        adv.className = 'fish-adv'; adv.textContent = r[2];
+        row.appendChild(lab); row.appendChild(dots); row.appendChild(adv); tl.appendChild(row);
       });
       var above = H.indexOf('Above') === 0;
       K.next(above ? (who === 'preg' ? 'Food rules in pregnancy can feel like a lot' : 'Food questions rarely come one at a time') : 'Fish sorted. What about everything else?',
