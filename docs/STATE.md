@@ -111,3 +111,10 @@ Read this first in any new session.
 - Booking UTM utm_campaign=svc-06. The Base.astro booking-link script only passes allowlisted campaign codes; svc-05 and svc-06 were missing and became "external" (fixed in PR #54). Paid visits keep utm_source=google, utm_medium=cpc, utm_content=ads-click; their campaign shows "external" unless the ad campaign name is added to the allowlist.
 - Calendly free-call description mentions over 60s. Dropdown option "Nutrition for women over 60" still to add in the Calendly UI (API cannot edit questions).
 - Google Search pilot (A$200 over 40 days) not built: forecast, overlap and geography go to Anthony after the 25 Nov review.
+
+## 22 Dec 2026 — Nutrition tools (branch feat/nutrition-tools, not merged, Kat gate)
+- /nutrition-tools/ hub and five calculators: pregnancy nutrient needs, caffeine, fish and mercury, daily food serves, protein. Data in `site/src/data/tools.ts`, layout `site/src/layouts/Tool.astro`, styles `site/src/styles/tools.css`.
+- Linked from the header ("Free tools"), footer, homepage and every article (ToolsStrip), and llms.txt.
+- Bookings: on-page calendar with `utm_campaign=tools` (added to the CAMPAIGNS allow-list in Base.astro), `utm_medium=<tool slug>`. dataLayer events `krn_tool_result` and `krn_tool_cta` carry the tool name only. GTM still needs GA4 event tags for these two.
+- Kat signs off every figure and line in `docs/nutrition-tools-kat-review.md` before merge.
+- Next five (one a fortnight after launch): iron check, calcium check, fibre, hydration, due date and trimester guide.

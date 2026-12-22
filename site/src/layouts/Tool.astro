@@ -1,0 +1,169 @@
+---
+/* Layout for the free nutrition tools (/nutrition-tools/<slug>/). Everything is worked out in the
+   visitor's browser: tool answers are never stored or sent. Tracking sends the tool name only.
+   The optional meal plan form in ToolNext sends first name, email, page path and source on submit. */
+import Base from './Base.astro';
+import BookBar from '../components/BookBar.astro';
+import BookInline from '../components/BookInline.astro';
+import PageScript from '../components/PageScript.astro';
+import '../styles/article.css';
+import '../styles/tools.css';
+import { TOOLS, SOURCES, REVIEWED, toolUrl } from '../data/tools';
+import { ORG_ID, PERSON_ID, breadcrumbList } from '../lib/schema';
+
+interface Faq { q: string; a: string }
+interface Props {
+  slug: string;
+  h1?: string;
+  metaTitle: string;
+  description: string;
+  lede: string;
+  faq?: Faq[];
+  sources?: (keyof typeof SOURCES)[];
+  bookHeading?: string;
+}
+const { slug, h1, metaTitle, description, lede, faq = [], sources = [], bookHeading = 'Book a free 15-minute call to see how Kat can help' } = Astro.props;
+const tool = TOOLS.find((t) => t.slug === slug)!;
+const title = h1 ?? tool.title;
+const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
+const crumbs = [{ label: 'Home', href: '/' }, { label: 'Nutrition tools', href: '/nutrition-tools/' }, { label: tool.short }];
+const crumbLd = breadcrumbList(crumbs, pageUrl);
+const reviewedLabel = REVIEWED ? new Date(REVIEWED + 'T00:00:00').toLocaleDateString('en-AU', { month: 'long', year: 'numeric' }) : '';
+/* A plain web page, not a software app: Google's app rich result needs ratings, which the
+   Dietitians Australia rules do not allow. Becomes a MedicalWebPage with a review date once
+   Kat has signed off (REVIEWED in data/tools.ts). */
+const appLd = {
+  '@context': 'https://schema.org', '@type': REVIEWED ? ['WebPage', 'MedicalWebPage'] : 'WebPage', name: title, url: pageUrl, description,
+  inLanguage: 'en-AU', isAccessibleForFree: true,
+  author: { '@type': 'Person', '@id': PERSON_ID, name: 'Katrina Ridout', jobTitle: 'Accredited Practising Dietitian' },
+  publisher: { '@id': ORG_ID },
+  audience: { '@type': 'PeopleAudience', geographicArea: { '@type': 'Country', name: 'Australia' } },
+  isBasedOn: sources.map((k) => SOURCES[k].href),
+  ...(REVIEWED ? { lastReviewed: REVIEWED, dateModified: REVIEWED, reviewedBy: { '@id': PERSON_ID } } : {}),
+};
+const faqLd = faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } : null;
+const others = TOOLS.filter((t) => t.slug !== slug);
+---
+<Base title={`${metaTitle} | Katrina Ridout Nutrition`} description={description}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(appLd)} />
+    {crumbLd && <script type="application/ld+json" set:html={JSON.stringify(crumbLd)} />}
+    {faqLd && <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />}
+  </Fragment>
+
+  <section class="phero">
+    <div class="wrap tool-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        {crumbs.map((c, i) => (<>{i > 0 && <span aria-hidden="true">/</span>}{c.href ? <a href={c.href}>{c.label}</a> : <span>{c.label}</span>}</>))}
+      </nav>
+      <h1>{title}</h1>
+      <p class="lede">{lede}</p>
+      <p class="tool-by">Free tool from <a href="/about-kat/">Katrina Ridout</a>, Accredited Practising Dietitian (APD) and Accredited Nutritionist (AN).{REVIEWED && <> Reviewed <time datetime={REVIEWED}>{reviewedLabel}</time>.</>} Built on Australian guidelines.</p>
+    </div>
+  </section>
+
+  <article class="article" data-tool={slug} data-clarity-mask="true">
+    <div class="wrap tool-wrap">
+      <slot />
+      <p class="tool-private">Your answers are worked out on this page. This tool does not save them or send them to us.</p>
+
+      <div class="prose tool-body">
+        <slot name="guide" />
+
+        {faq.length > 0 && (
+          <>
+            <h2>Common questions</h2>
+            <div class="faq-list">
+              {faq.map((f) => (<details class="faq"><summary>{f.q}</summary><div class="faq-a"><p>{f.a}</p></div></details>))}
+            </div>
+          </>
+        )}
+
+        <p class="tool-note">This tool gives general information for healthy adults. It is a guide, not a diagnosis or personal advice, and everybody's needs are different. Talk with your GP, midwife, obstetrician or an Accredited Practising Dietitian about what is right for you.</p>
+
+        {sources.length > 0 && (
+          <>
+            <h2>Where the numbers come from</h2>
+            <ul class="tool-sources">
+              {sources.map((k) => (<li><a href={SOURCES[k].href} target="_blank" rel="noopener">{SOURCES[k].label}<span class="vh"> (opens in a new tab)</span></a></li>))}
+            </ul>
+          </>
+        )}
+      </div>
+
+      <nav class="tool-more" aria-label="More nutrition tools">
+        <h2 style="font-size:1.3rem">More free tools</h2>
+        <ul>
+          {others.map((t) => (<li><a href={toolUrl(t.slug)}>{t.short}</a></li>))}
+          <li><a href="https://check.katridout.com.au/?utm_source=katridout&utm_medium=tools&utm_campaign=food-check" target="_blank" rel="noopener">Blood test food check<span class="vh"> (opens in a new tab)</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </article>
+
+  <BookInline flush heading={bookHeading} campaign="tools" medium={slug} sub="Free. 15 minutes. Kat calls you at the time you book, listens, explains how she can help and suggests a next step. Telehealth Australia-wide or in person at Milton." />
+
+  <BookBar slot="after" />
+  <PageScript slot="after" />
+  <script is:inline slot="after">
+  /* Shared helpers for the tools: steppers, result reveal and name-only tracking. */
+  (function(){
+    var root = document.querySelector('[data-tool]'); if (!root) return;
+    var name = root.getAttribute('data-tool'), sent = false;
+    window.krnTool = {
+      val: function(id){ var s = root.querySelector('.stepper[data-id="' + id + '"]'); return s ? parseFloat(s.getAttribute('data-val') || '0') : 0; },
+      radio: function(n){ var r = root.querySelector('input[name="' + n + '"]:checked'); return r ? r.value : ''; },
+      show: function(el, summary, scroll){
+        var first = el.hidden || !sent;
+        if (el.hidden) el.hidden = false;
+        say(summary);
+        if (scroll && first && el.getBoundingClientRect().top > window.innerHeight * 0.6) el.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+        if (!sent) { sent = true; (window.dataLayer = window.dataLayer || []).push({ event: 'krn_tool_result', tool: name }); }
+        pill(el, summary);
+      },
+      /* Match the call prompt, and the softer option, to the result. */
+      next: function(h, p, alt){
+        var a = root.querySelector('[data-next-h]'), b = root.querySelector('[data-next-p]');
+        if (a && h) a.textContent = h; if (b && p) b.textContent = p;
+        if (alt) [].forEach.call(root.querySelectorAll('[data-alt]'), function(x){ x.hidden = x.getAttribute('data-alt') !== alt; });
+      },
+      fmt: function(n){ var w = Math.floor(n), h = Math.abs(n - w - 0.5) < 0.01; return h ? (w ? w : '') + '\u00bd' : String(Math.round(n)); }
+    };
+    /* Phone: results can land below the fold. A small sticky pill says so and jumps to the result.
+       It hides itself while the result is on screen. */
+    /* One short spoken update for screen readers, not the whole result on every tap. */
+    var live = document.createElement('p'), sayT; live.className = 'vh'; live.setAttribute('role', 'status'); root.appendChild(live);
+    function say(t){ if (!t) return; clearTimeout(sayT); sayT = setTimeout(function(){ live.textContent = 'Result updated. ' + t + '.'; }, 500); }
+    var pillEl = null, pillIo = null;
+    function pill(res, summary){
+      var card = root.querySelector('.tool-card'); if (!card || !res.id) return;
+      if (!pillEl) {
+        pillEl = document.createElement('a'); pillEl.className = 'tool-pill'; pillEl.href = '#' + res.id; pillEl.hidden = true;
+        res.parentNode.insertBefore(pillEl, res);
+        res.setAttribute('tabindex', '-1');
+        pillEl.addEventListener('click', function(){ setTimeout(function(){ res.focus({ preventScroll: true }); }, 50); });
+        if ('IntersectionObserver' in window) { pillIo = new IntersectionObserver(function(es){ pillEl.hidden = es[0].isIntersecting; }, { threshold: 0.15 }); pillIo.observe(res); }
+      }
+      pillEl.textContent = 'See result' + (summary ? ': ' + summary : '');
+    }
+    root.addEventListener('click', function(e){
+      var b = e.target.closest ? e.target.closest('.stepper button') : null;
+      if (b) {
+        var s = b.parentElement, step = parseFloat(s.getAttribute('data-step') || '1'), max = parseFloat(s.getAttribute('data-max') || '12');
+        var v = parseFloat(s.getAttribute('data-val') || '0') + (b.hasAttribute('data-up') ? step : -step);
+        v = Math.max(0, Math.min(max, Math.round(v * 2) / 2));
+        s.setAttribute('data-val', v); s.querySelector('output').textContent = window.krnTool.fmt(v);
+        root.dispatchEvent(new CustomEvent('tool:change'));
+        return;
+      }
+      var a = e.target.closest ? e.target.closest('a[data-tool-cta]') : null;
+      if (a) (window.dataLayer = window.dataLayer || []).push({ event: 'krn_tool_cta', tool: name });
+    });
+    /* Guide tables that scroll sideways on a phone can be reached and scrolled by keyboard. */
+    [].forEach.call(root.querySelectorAll('.tool-body table'), function(t){ if (t.scrollWidth > t.clientWidth) { t.setAttribute('tabindex', '0'); t.setAttribute('role', 'region'); t.setAttribute('aria-label', 'Table, scrolls sideways'); } });
+    root.addEventListener('change', function(){ root.dispatchEvent(new CustomEvent('tool:change')); });
+    root.addEventListener('input', function(e){ if (e.target.matches && e.target.matches('input[type=number]')) root.dispatchEvent(new CustomEvent('tool:change')); });
+  })();
+  </script>
+  <slot name="script" slot="after" />
+</Base>

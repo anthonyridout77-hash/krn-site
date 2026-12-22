@@ -48,7 +48,7 @@ Fish is where advice goes wrong most often, because women hear mercury and quiet
 
 FSANZ is clear that it is safe to eat two to three serves of fish a week. What matters is limiting the species that carry more naturally occurring mercury, and it names flake, swordfish and orange roughy. The everyday Australian options, salmon, tinned tuna in moderation, sardines, prawns cooked properly, are not the problem.
 
-The limits themselves are specific. For shark (flake), swordfish, broadbill and marlin it is no more than 150 grams in a fortnight, with no other fish that fortnight. For orange roughy (deep sea perch) and catfish it is no more than once a week, with no other fish that week. That is the advice from [FSANZ](https://www.foodstandards.gov.au/consumer/chemicals/mercury). Whatever the fish, cook it to at least 63 degrees and eat it straight away.
+The limits themselves are specific. For shark (flake), swordfish, broadbill and marlin it is no more than 150 grams in a fortnight, with no other fish that fortnight. For orange roughy (deep sea perch) and catfish it is no more than once a week, with no other fish that week. That is the advice from [FSANZ](https://www.foodstandards.gov.au/consumer/chemicals/mercury). Whatever the fish, cook it to at least 63 degrees and eat it straight away. To check your own week, use the free [fish and mercury checker](/nutrition-tools/pregnancy-fish-mercury-checker/).
 
 One more from FSANZ that almost nobody knows: pregnant and breastfeeding women, and children, should have no more than one serve a week of brown seaweed.
 
@@ -62,7 +62,7 @@ All three stay on the menu. They just need cooking through. Cook eggs until the 
 
 On alcohol the Australian guidelines are not ambiguous and there is no point in me softening them. Women who are pregnant or planning a pregnancy should not drink alcohol, and for women who are breastfeeding, not drinking is safest for the baby.
 
-Caffeine is a limit rather than a ban. The Australian guidance is no more than [200 milligrams a day](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/foods-to-avoid-when-pregnant). Worth remembering that tea, cola, energy drinks and chocolate all count toward it, which is how people end up over without noticing.
+Caffeine is a limit rather than a ban. The Australian guidance is no more than [200 milligrams a day](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/foods-to-avoid-when-pregnant). Worth remembering that tea, cola, energy drinks and chocolate all count toward it, which is how people end up over without noticing. The free [pregnancy caffeine calculator](/nutrition-tools/pregnancy-caffeine-calculator/) adds up your day.
 
 Vitamin A is the one that sounds obscure until it matters. The concern is retinol in high doses, which is why liver and liver products, and high-dose vitamin A supplements, are usually left out in pregnancy. The beta-carotene in carrots and sweet potato is a different thing and is not the issue. If you want the actual numbers, including where the upper level sits and why it applies to supplements rather than vegetables, I have written them out in [this piece on vitamin A and vitamin K in pregnancy](/blogs/vitamin-a-vitamin-k-pregnancy-dietitian-brisbane/).
 

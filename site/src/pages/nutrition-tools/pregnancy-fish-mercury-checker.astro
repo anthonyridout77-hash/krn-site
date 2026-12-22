@@ -1,0 +1,95 @@
+---
+import Tool from '../../layouts/Tool.astro';
+import ToolNext from '../../components/ToolNext.astro';
+import Stepper from '../../components/Stepper.astro';
+const faq = [
+  { q: 'Is fish safe to eat when pregnant?', a: 'Yes, and it is encouraged. Fish supplies protein, iodine and omega-3 fats. Australian advice is that two to three serves a week of most fish is safe in pregnancy. Only a few species need limits because they are higher in mercury.' },
+  { q: 'Which fish are high in mercury in Australia?', a: 'Shark (sold as flake), billfish (swordfish, broadbill and marlin), orange roughy (also sold as deep sea perch) and catfish. These are the species named in Food Standards Australia New Zealand advice.' },
+  { q: 'What about tinned tuna and salmon?', a: 'They are not on the Australian list of higher mercury fish, so they count towards your two to three serves a week. Check the serving size on the tin.' },
+  { q: 'I ate flake before I knew I was pregnant. Should I worry?', a: 'One serve is within the advice. The guidance is about your regular pattern over weeks, so leave other fish for the rest of that fortnight and carry on as normal. Talk with your GP or midwife if you are worried.' },
+  { q: 'Does mercury advice cover food safety too?', a: 'No, they are separate. In pregnancy fish should also be cooked through, and raw seafood such as sashimi and oysters and ready-to-eat chilled seafood are best avoided because of listeria.' },
+];
+---
+<Tool slug="pregnancy-fish-mercury-checker" h1="Fish and mercury in pregnancy checker" metaTitle="Fish and Mercury in Pregnancy: Australian Checker"
+  description="Free checker: compare your week of fish with Australian mercury advice for pregnancy, breastfeeding and young children. Based on FSANZ guidance."
+  lede="Two to three serves of most fish a week is considered safe in pregnancy in Australia. A few species need limits. Tap in your week to check."
+  faq={faq} sources={['fsanzMercury', 'fsanzPregnancy']}>
+  <div class="tool-card">
+    <fieldset>
+      <legend>Who is this for?</legend>
+      <div class="chips">
+        <label><input type="radio" name="who" value="preg" checked /><span>Pregnant, planning or breastfeeding</span></label>
+        <label><input type="radio" name="who" value="child" /><span>Child up to 6 years</span></label>
+        <label><input type="radio" name="who" value="rest" /><span>Everyone else</span></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Serves of fish this week</legend>
+    <p class="tool-hint" id="portion">One serve is 150 g.</p>
+    <div class="tool-steps">
+      <Stepper id="a" label="Shark (flake), swordfish, broadbill or marlin" hint="Flake is the usual fish at many fish and chip shops" max={7} />
+      <Stepper id="b" label="Orange roughy (deep sea perch) or catfish" max={7} />
+      <Stepper id="c" label="Any other fish or seafood" hint="Cooked salmon, tinned tuna, snapper, cooked prawns and so on" max={10} />
+    </div>
+    </fieldset>
+    <p class="tool-hint" style="margin-top:.8rem">Had shark (flake), swordfish or marlin last week? That rule runs for a fortnight, so leave other fish this week too.</p>
+    <div class="tool-result" id="res" hidden>
+      <p class="tool-result-h" id="resH"></p>
+      <p id="resP"></p>
+      <ToolNext heading="Food rules in pregnancy can feel like a lot" text="Mercury, listeria, what to eat more of and what to leave out. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
+    </div>
+    <noscript><p>This calculator needs JavaScript. The figures it uses are in the guide below.</p></noscript>
+  </div>
+
+  <Fragment slot="guide">
+    <h2>The Australian advice in one table</h2>
+    <table>
+      <thead><tr><th scope="col">Who</th><th scope="col">One serve</th><th scope="col">Higher mercury fish</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Pregnant, planning pregnancy or breastfeeding</th><td>150 g</td><td>1 serve a week of orange roughy or catfish and no other fish that week, or 1 serve a fortnight of shark (flake) or billfish and no other fish that fortnight</td></tr>
+        <tr><th scope="row">Children up to 6 years</th><td>75 g</td><td>The same pattern as above, with the smaller serve</td></tr>
+        <tr><th scope="row">Everyone else</th><td>150 g</td><td>1 serve a week of shark (flake) or billfish and no other fish that week</td></tr>
+        <tr><th scope="row">All other fish and seafood in pregnancy</th><td>150 g</td><td>No mercury limit applies. 2 to 3 serves a week is considered safe</td></tr>
+      </tbody>
+    </table>
+    <p>For all other fish and seafood, two to three serves a week is considered safe in pregnancy. Fish is a good source of omega-3 fats and iodine, so the aim is to choose well, not to avoid it.</p>
+    <p>Related: <a href="/our-services/pregnancy-nutrition-and-dietetics/">pregnancy nutrition with Kat</a>, <a href="/our-services/nutrition-for-fertility/">nutrition for fertility</a>, and <a href="/blogs/what-not-to-eat-when-pregnant-australia/">foods to avoid during pregnancy in Australia</a>.</p>
+  </Fragment>
+
+  <script is:inline slot="script">
+  (function(){
+    var root = document.querySelector('[data-tool]'), res = document.getElementById('res'), K = window.krnTool;
+    function render(){
+      var who = K.radio('who') || 'preg', a = K.val('a'), b = K.val('b'), c = K.val('c');
+      document.getElementById('portion').textContent = who === 'child' ? 'One serve for a young child is 75 g.' : 'One serve is 150 g.';
+      var h = document.getElementById('resH'), p = document.getElementById('resP');
+      if (a + b + c === 0) { res.hidden = true; return; }
+      var limited = who !== 'rest', H, P;
+      if (a > 0 && limited) {
+        if (a === 1 && b + c === 0) { H = 'Within the advice, with one thing to do'; P = 'One serve of shark (flake) or billfish is the limit for a fortnight. Leave all other fish until the fortnight is up, then go back to two to three serves a week of other fish.'; }
+        else { H = 'Above the mercury advice this week'; P = 'Shark (flake) and billfish are limited to one serve a fortnight, with no other fish in that fortnight. There is no need to panic about one week. From here, skip fish for the rest of the fortnight and choose other fish such as salmon or tinned tuna next time.'; }
+      } else if (a > 0) {
+        if (a === 1 && b + c === 0) { H = 'Within the advice'; P = 'One serve of shark (flake) or billfish is the limit for the week. Leave other fish until next week.'; }
+        else { H = 'Above the mercury advice this week'; P = 'Shark (flake) and billfish are limited to one serve a week, with no other fish that week. Choosing other fish most weeks keeps you within the advice.'; }
+      } else if (b > 0 && limited) {
+        if (b === 1 && c === 0) { H = 'Within the advice, with one thing to do'; P = 'One serve of orange roughy or catfish is the limit for the week. Leave other fish until next week.'; }
+        else { H = 'Above the mercury advice this week'; P = 'Orange roughy and catfish are limited to one serve a week, with no other fish that week. There is no need to panic about one week. Next week, choose other fish such as salmon or tinned tuna.'; }
+      } else {
+        var t = b + c;
+        if (t < 2) { H = 'Within the advice, with room for more'; P = 'You have had ' + K.fmt(t) + ' serve' + (t === 1 ? '' : 's') + ' of other fish. Two to three serves a week is considered safe' + (who === 'preg' ? ' in pregnancy' : '') + ', and fish is a good source of omega-3 fats and iodine.'; }
+        else if (t <= 3) { H = 'Right on the advice'; P = 'Two to three serves a week of other fish is the pattern the Australian advice describes.'; }
+        else { H = 'More than the two to three serves in the advice'; P = who === 'rest' ? 'None of these fish are on the higher mercury list. Fish is a nourishing choice, and the Australian mercury advice for the general population only limits shark (flake) and billfish.' : who === 'child' ? 'None of these fish are on the higher mercury list. The Australian advice for young children describes two to three serves a week (75 g each) as safe, so that is the pattern to aim for most weeks.' : 'None of these fish are on the higher mercury list. The Australian advice for pregnancy describes two to three serves a week as safe, so that is the pattern to aim for most weeks.'; }
+      }
+      if (who === 'preg' && !(H.indexOf('Above') === 0)) P += ' In pregnancy, have fish cooked through and leave raw and chilled ready-to-eat seafood for later, because of listeria.';
+      h.textContent = H; p.textContent = P;
+      var above = H.indexOf('Above') === 0;
+      K.next(above ? (who === 'preg' ? 'Food rules in pregnancy can feel like a lot' : 'Food questions rarely come one at a time') : 'Fish sorted. What about everything else?',
+        above ? (who === 'preg' ? 'One week does not undo a healthy pregnancy diet. ' : 'One week is only a snapshot. ') + 'On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'
+          : 'Mercury, listeria, what to eat more of and what to leave out. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.',
+        who === 'preg' ? 'mealplan' : 'foodcheck');
+      K.show(res, H);
+    }
+    root.addEventListener('tool:change', render);
+  })();
+  </script>
+</Tool>

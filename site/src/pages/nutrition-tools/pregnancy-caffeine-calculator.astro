@@ -1,0 +1,109 @@
+---
+import Tool from '../../layouts/Tool.astro';
+import ToolNext from '../../components/ToolNext.astro';
+import Stepper from '../../components/Stepper.astro';
+import { CAFFEINE } from '../../data/tools';
+const faq = [
+  { q: 'How much caffeine is OK in pregnancy in Australia?', a: 'Food Standards Australia New Zealand advises no more than 200 milligrams of caffeine a day from all sources when you are pregnant or breastfeeding. For other adults the figure is 400 milligrams a day.' },
+  { q: 'How many coffees is 200 mg?', a: 'It depends on the coffee. As a guide, one espresso-style coffee (about 145 milligrams) or two cups of instant coffee (about 160 milligrams) fits within 200 milligrams. Cafe coffees vary a lot with the beans, the number of shots and the cup size, so treat any figure as an estimate.' },
+  { q: 'Do I have to give up coffee completely?', a: 'Not on current Australian advice. The limit is a daily total, so many women keep one coffee they enjoy and swap the rest. If you would rather cut it out, that is fine too.' },
+  { q: 'Does tea count? What about chocolate?', a: 'Yes, both contain caffeine. Black and green tea have about 10 to 50 milligrams a cup depending on how strong you make it, and a 100 gram bar of chocolate has about 20 milligrams. Most herbal teas have no caffeine, but check with your midwife or GP about which herbal teas suit pregnancy.' },
+  { q: 'What if I am trying to conceive?', a: 'The Australian limit is written for pregnancy and breastfeeding. Because you may not know you are pregnant for the first few weeks, some women choose to follow the pregnancy limit while trying. Talk with your GP or dietitian about what suits you.' },
+];
+---
+<Tool slug="pregnancy-caffeine-calculator" metaTitle="Pregnancy Caffeine Calculator: Australian Limit"
+  description="Free calculator: add up coffee, tea, cola and chocolate and compare your day with the Australian 200 mg caffeine limit for pregnancy."
+  lede="The Australian limit in pregnancy and breastfeeding is 200 mg of caffeine a day. Tap in what you drink on a usual day to see where you sit."
+  faq={faq} sources={['fsanzCaffeine', 'pbbCaffeine']}>
+  <div class="tool-card">
+    <fieldset>
+      <legend>Who is this for?</legend>
+      <div class="chips">
+        <label><input type="radio" name="who" value="preg" checked /><span>Pregnant or breastfeeding</span></label>
+        <label><input type="radio" name="who" value="adult" /><span>Another adult</span></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>What do you have on a usual day?</legend>
+    <div class="tool-steps">
+      {CAFFEINE.items.map((i) => (<Stepper id={i.id} label={i.label} hint={`${i.serve}: about ${i.lo === i.hi ? i.lo : `${i.lo} to ${i.hi}`} mg`} />))}
+    </div>
+    </fieldset>
+    <div class="tool-result" id="res" hidden>
+      <p class="tool-big" id="resBig"></p>
+      <div class="meter" aria-hidden="true"><i id="resBar"></i></div>
+      <p class="meter-cap" id="resLim"></p>
+      <p class="tool-result-h gap" id="resH"></p>
+      <p id="resP"></p>
+      <ul id="resL"></ul>
+      <ToolNext heading="Caffeine sorted. Anything else on your mind?" text="Tiredness in pregnancy and with a new baby often has more than one cause, and food is part of it. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
+    </div>
+    <noscript><p>This calculator needs JavaScript. The figures it uses are in the guide below.</p></noscript>
+  </div>
+
+  <Fragment slot="guide">
+    <h2>Caffeine in everyday drinks and foods</h2>
+    <table>
+      <thead><tr><th scope="col">Drink or food</th><th scope="col">Serve</th><th scope="col">Caffeine (about)</th></tr></thead>
+      <tbody>
+        {CAFFEINE.items.map((i) => (<tr><th scope="row">{i.label}</th><td>{i.serve}</td><td>{i.lo === i.hi ? i.lo : `${i.lo} to ${i.hi}`} mg</td></tr>))}
+      </tbody>
+    </table>
+    <p>These are typical figures. The real amount changes with the brand, the beans, how long tea brews and the size of the cup, so check the label on packaged drinks. Some cold and flu, headache and other medicines also contain caffeine. Ask your pharmacist.</p>
+    <h2>Easy ways to bring the total down</h2>
+    <ul>
+      <li>Keep the coffee you enjoy most and make the others decaf.</li>
+      <li>Order a small, or a single shot.</li>
+      <li>Brew tea for a shorter time.</li>
+      <li>Swap cola and energy drinks for sparkling water with citrus or a splash of juice.</li>
+    </ul>
+    <p>Related: <a href="/our-services/pregnancy-nutrition-and-dietetics/">pregnancy nutrition with Kat</a>, <a href="/our-services/postnatal-nutrition/">postnatal and breastfeeding nutrition</a>, and <a href="/blogs/what-not-to-eat-when-pregnant-australia/">foods to avoid during pregnancy in Australia</a>.</p>
+  </Fragment>
+
+  <script is:inline slot="script" define:vars={{ C: CAFFEINE }}>
+  (function(){
+    var root = document.querySelector('[data-tool]'), res = document.getElementById('res'), K = window.krnTool;
+    function render(){
+      var lo = 0, hi = 0, n = 0;
+      C.items.forEach(function(i){ var q = K.val(i.id); n += q; lo += q * i.lo; hi += q * i.hi; });
+      if (!n) { res.hidden = true; return; }
+      var preg = K.radio('who') !== 'adult', limit = preg ? C.limitPregBf : C.limitAdult, who = preg ? 'pregnancy and breastfeeding' : 'adults';
+      document.getElementById('resBig').textContent = (lo === hi ? 'About ' + lo : 'About ' + lo + ' to ' + hi) + ' mg a day';
+      document.getElementById('resBar').style.width = Math.min(100, Math.round(hi / limit * 100)) + '%';
+      document.getElementById('resLim').textContent = 'Bar shows your day against the ' + limit + ' mg limit' + (hi > limit ? '. You are past the end of it.' : '.');
+      var h = document.getElementById('resH'), p = document.getElementById('resP'), l = document.getElementById('resL'); l.textContent = '';
+      var tips = [];
+      if (hi <= limit) {
+        h.textContent = 'Within the ' + limit + ' mg limit for ' + who;
+        p.textContent = (hi === limit ? 'On these figures you are right at the limit.' : 'On these figures you are about ' + (limit - hi) + ' mg under the limit.') + ' Cafe coffees vary, so a larger or stronger cup can change the picture.';
+      } else if (lo <= limit) {
+        h.textContent = 'Close to the ' + limit + ' mg limit for ' + who;
+        p.textContent = 'Depending on how strong your tea or coffee is, you could be just under or just over. One small swap would give you room.';
+      } else {
+        h.textContent = 'Over the ' + limit + ' mg limit for ' + who;
+        p.textContent = 'You are at least ' + (lo - limit) + ' mg over on a usual day. There is no need to panic about what you have already had. A swap or two brings it back under:';
+      }
+      if (hi > limit || lo > limit) {
+        if (K.val('espresso') > 1) tips.push('Make one of your espresso coffees a decaf: saves about 140 mg.');
+        else if (K.val('espresso') === 1 && K.val('instant') + K.val('tea') > 1) tips.push('Keep your espresso coffee and swap a later tea or instant coffee for decaf or herbal tea.');
+        if (K.val('instant') > 1) tips.push('Swap one instant coffee for decaf: saves about 78 mg.');
+        if (K.val('energy') > 0) tips.push('Leave out the energy drink: saves about 80 mg a can.');
+        if (K.val('cola') > 0) tips.push('Swap cola for sparkling water: saves about 35 mg a can.');
+        if (K.val('tea') > 2) tips.push('Brew tea for a shorter time, or make one a caffeine-free tea.');
+        if (!tips.length) tips.push('Swap one caffeinated drink for decaf coffee, a caffeine-free tea or water.');
+        tips.forEach(function(t){ var li = document.createElement('li'); li.textContent = t; l.appendChild(li); });
+      }
+      if (preg && K.val('energy') > 0) { var li = document.createElement('li'); li.textContent = 'Energy drinks carry a label advising they are not recommended in pregnancy or breastfeeding.'; l.appendChild(li); }
+      var over = lo > limit, near = !over && hi > limit;
+      K.next(
+        over ? 'Want help with energy without the extra coffee?' : near ? 'Cutting back but still tired?' : preg ? 'Caffeine sorted. Anything else on your mind?' : 'Want a hand with your energy through the day?',
+        (over || near) && preg ? 'Tiredness in pregnancy and with a new baby often has more than one cause, and food is part of it. Mention ongoing tiredness to your GP or midwife too. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'
+          : over || near ? 'Tiredness often has more than one cause, and food is part of it. Mention ongoing tiredness to your GP too. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'
+          : 'Food questions rarely come one at a time. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.',
+        preg ? 'mealplan' : 'foodcheck');
+      K.show(res, (lo === hi ? 'About ' + lo : lo + ' to ' + hi) + ' mg');
+    }
+    root.addEventListener('tool:change', render);
+  })();
+  </script>
+</Tool>

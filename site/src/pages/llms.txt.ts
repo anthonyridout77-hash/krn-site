@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { blogUrl, byNewest, recipeUrl, serviceUrl } from '../lib/content';
+import { TOOLS, toolUrl } from '../data/tools';
 
 // llms.txt (https://llmstxt.org): a plain-text map of the site for AI assistants and crawlers.
 // Built from the content collections, so new articles appear automatically on the next deploy.
@@ -51,6 +52,10 @@ export const GET: APIRoute = async ({ site }) => {
     line('Pregnancy dietitian Adelaide (telehealth)', '/pregnancy-dietitian-adelaide/'),
     line('Fertility and pregnancy dietitian Gold Coast (telehealth)', '/fertility-pregnancy-dietitian-gold-coast/'),
     line('Fertility and pregnancy dietitian Canberra (telehealth)', '/fertility-pregnancy-dietitian-canberra/'),
+    '',
+    '## Free nutrition tools (calculators built on Australian guidelines: NHMRC Nutrient Reference Values, Australian Dietary Guidelines, FSANZ)',
+    line('All nutrition tools', '/nutrition-tools/'),
+    ...TOOLS.map((t) => line(t.title, toolUrl(t.slug), t.blurb)),
     '',
     '## Services',
     ...services.map((s) => line(s.data.title, serviceUrl(s), s.data.description)),
