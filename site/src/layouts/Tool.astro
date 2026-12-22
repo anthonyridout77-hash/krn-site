@@ -131,11 +131,16 @@ const others = TOOLS.filter((t) => t.slug !== slug);
         if (a && h) a.textContent = h; if (b && p) b.textContent = p;
         if (alt) [].forEach.call(root.querySelectorAll('[data-alt]'), function(x){ x.hidden = x.getAttribute('data-alt') !== alt; });
       },
+      /* A number typed into a named field, or null when it is blank or outside min and max. */
+      num: function(n){ var el = root.querySelector('.tool-card input[type=number][name="' + n + '"]'); if (!el || el.value === '') return null; var v = parseFloat(el.value), lo = parseFloat(el.min), hi = parseFloat(el.max); return isFinite(v) && !(v < lo) && !(v > hi) ? v : null; },
+      /* Name the "email me" option after what this result holds. */
+      email: function(label){ var a = root.querySelector('[data-email-h]'), b = root.querySelector('[data-email-b]'); if (a && label) a.textContent = label; if (b && label && !b.disabled) b.textContent = label; },
       /* Answers as a short code (letters, digits, : , . _ -) for the "email me this result" link. */
       state: function(){
         var out = [];
         [].forEach.call(root.querySelectorAll('.tool-card input[type=radio]:checked'), function(r){ if (!r.closest('form')) out.push(r.name + ':' + r.value); });
         [].forEach.call(root.querySelectorAll('.stepper[data-id]'), function(s){ var v = parseFloat(s.getAttribute('data-val') || '0'); if (v > 0) out.push(s.getAttribute('data-id') + ':' + v); });
+        [].forEach.call(root.querySelectorAll('.tool-card input[type=number][name]'), function(n){ if (!n.closest('form') && n.value !== '' && isFinite(parseFloat(n.value))) out.push(n.name + ':' + parseFloat(n.value)); });
         var str = out.join(','); return /^[a-zA-Z0-9:,._-]{1,400}$/.test(str) ? str : '';
       },
       restore: function(str){
@@ -144,6 +149,8 @@ const others = TOOLS.filter((t) => t.slug !== slug);
           var i = pair.indexOf(':'); if (i < 1) return; var k = pair.slice(0, i), v = pair.slice(i + 1);
           var s = root.querySelector('.stepper[data-id="' + k + '"]');
           if (s) { var n = parseFloat(v), max = parseFloat(s.getAttribute('data-max') || '99'); if (!(n >= 0)) return; n = Math.min(n, max); s.setAttribute('data-val', n); s.querySelector('output').textContent = window.krnTool.fmt(n); return; }
+          var num = root.querySelector('.tool-card input[type=number][name="' + k + '"]');
+          if (num && !num.closest('form')) { if (isFinite(parseFloat(v))) num.value = parseFloat(v); return; }
           [].forEach.call(root.querySelectorAll('.tool-card input[type=radio]'), function(r){ if (r.name === k && r.value === v) r.checked = true; });
         });
         root.dispatchEvent(new CustomEvent('tool:change'));

@@ -3,14 +3,26 @@
    on the same page. The email form posts to the same Make route as /pregnancy-meal-plan/
    (form: 'mealplan'), only when the visitor chooses to send it. Tool answers are never included.
    A second form, "Email me this result", sends the answers as a short code only when the visitor asks. */
-interface Props { heading?: string; text?: string; alt?: 'mealplan' | 'foodcheck' }
-const { heading = 'Want to talk it through with a dietitian?', text = 'On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step. Telehealth Australia-wide or in person in Brisbane.', alt = 'mealplan' } = Astro.props;
+interface Props { heading?: string; text?: string; alt?: 'mealplan' | 'foodcheck'; emailLabel?: string }
+const { heading = 'Want to talk it through with a dietitian?', text = 'On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step. Telehealth Australia-wide or in person in Brisbane.', alt = 'mealplan', emailLabel = 'Email me this result' } = Astro.props;
 ---
 <div class="tool-next">
   <h3 data-next-h>{heading}</h3>
   <p data-next-p>{text}</p>
   <a class="btn btn-coral" href="#book" data-tool-cta>Pick a time for a free call</a>
   <p class="tool-who"><img src="/images/apd-logo.webp" alt="" width="127" height="126" loading="lazy"><span>Katrina Ridout, Accredited Practising Dietitian (APD)<br>Free, 15 minutes, no obligation</span></p>
+  <details class="tool-soft" open>
+    <summary data-email-h>{emailLabel}</summary>
+    <form class="tool-mp tool-er" novalidate>
+      <label>First name<input name="fname" type="text" autocomplete="given-name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label class="tool-ck"><input name="consent" type="checkbox" value="yes"><span>Also send me Kat's short email series. Unsubscribe any time.</span></label>
+      <button class="btn btn-line" type="submit" data-email-b>{emailLabel}</button>
+      <small>We email you a link that opens this tool with your answers filled in. We keep your name, your email and which tool you used. <a href="/privacy-policy/">Privacy policy</a></small>
+      <p class="tool-ok" role="status" aria-live="polite" hidden>Sent. Check your inbox in a minute, and your spam folder just in case.</p>
+      <p class="tool-err" role="alert" hidden>That did not send. Please try again, or email <a href="mailto:info@katridout.com.au">info@katridout.com.au</a>.</p>
+    </form>
+  </details>
   <details class="tool-soft" data-alt="mealplan" hidden={alt !== 'mealplan'}>
     <summary>Not ready to talk? Get the free 7-Day Pregnancy Meal Plan by email</summary>
     <form class="tool-mp" novalidate>
@@ -22,23 +34,11 @@ const { heading = 'Want to talk it through with a dietitian?', text = 'On a free
       <p class="tool-err" role="alert" hidden>That did not send. Please email <a href="mailto:info@katridout.com.au">info@katridout.com.au</a> and we will send the plan by hand.</p>
     </form>
   </details>
-  <details class="tool-soft">
-    <summary>Email me this result</summary>
-    <form class="tool-mp tool-er" novalidate>
-      <label>First name<input name="fname" type="text" autocomplete="given-name" required></label>
-      <label>Email<input name="email" type="email" autocomplete="email" required></label>
-      <label class="tool-ck"><input name="consent" type="checkbox" value="yes"><span>Also send me Kat's short email series. Unsubscribe any time.</span></label>
-      <button class="btn btn-line" type="submit">Email me my result</button>
-      <small>We email you a link that opens this tool with your answers filled in. We keep your name, your email and which tool you used. <a href="/privacy-policy/">Privacy policy</a></small>
-      <p class="tool-ok" role="status" aria-live="polite" hidden>Sent. Check your inbox in a minute, and your spam folder just in case.</p>
-      <p class="tool-err" role="alert" hidden>That did not send. Please try again, or email <a href="mailto:info@katridout.com.au">info@katridout.com.au</a>.</p>
-    </form>
-  </details>
   <p class="alt" data-alt="foodcheck" hidden={alt !== 'foodcheck'}>Had bloods done lately? Try the free <a href="https://check.katridout.com.au/?utm_source=katridout&utm_medium=tools&utm_campaign=food-check" target="_blank" rel="noopener">blood test food check<span class="vh"> (opens in a new tab)</span></a>.</p>
 </div>
 <script is:inline>
 (function(){
-  var f = document.querySelector('form.tool-mp'); if (!f || f.krn) return; f.krn = true;
+  var f = document.querySelector('form.tool-mp:not(.tool-er)'); if (!f || f.krn) return; f.krn = true;
   var ENDPOINT = 'https://hook.eu1.make.com/7ws9ylhmcf8pwpnmeh4k6bq58bu6i6oe';
   f.addEventListener('submit', function(ev){
     ev.preventDefault();
