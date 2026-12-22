@@ -51,8 +51,8 @@ Figures live in `site/src/data/tools.ts`. Change a figure there and here togethe
 
 ## Deliberate choices
 - No BMI, kilojoule, weight gain or weight loss tools. The serves tool only ever shows room to add.
-- No tool asks for weight. The protein tool uses the standard daily figure.
-- Tool answers are never saved or sent. The only thing sent is a first name and email if the visitor chooses the meal plan form (same Make route as /pregnancy-meal-plan/), with the page path and the word "tools" as the source. Tracking sends the tool name only (`krn_tool_result`, `krn_tool_cta`). The tool area is masked from Clarity.
+- The nutrient calculator has an optional weight box (added 22 Dec, see the section below). No other tool asks for weight.
+- Tool answers are worked out on the page. They are sent only if the visitor chooses "Email me this result": then the answers (stage, age group, weight if entered, amounts tapped in) go to Make with their first name and email so the emailed link can reopen them. The email option is hidden when the 14 to 18 age group is chosen. The meal plan form sends a first name and email only.
 - Every result ends with one step: the free call calendar on the same page (`utm_campaign=tools`, `utm_medium=<tool>`).
 
 ## Photos (added 22 Dec)
