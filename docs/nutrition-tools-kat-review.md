@@ -54,3 +54,11 @@ Figures live in `site/src/data/tools.ts`. Change a figure there and here togethe
 - No tool asks for weight. The protein tool uses the standard daily figure.
 - Tool answers are never saved or sent. The only thing sent is a first name and email if the visitor chooses the meal plan form (same Make route as /pregnancy-meal-plan/), with the page path and the word "tools" as the source. Tracking sends the tool name only (`krn_tool_result`, `krn_tool_cta`). The tool area is masked from Clarity.
 - Every result ends with one step: the free call calendar on the same page (`utm_campaign=tools`, `utm_medium=<tool>`).
+
+## Photos (added 22 Dec)
+
+Three stock photos from Pexels (free licence, no attribution needed): caffeine page 894696, food serves page 8759163, tools hub 5202219. The other photos are from the site's own library.
+
+## One wording item for Kat
+
+The fish checker FAQ uses "best avoided". House rules ban "best". Kat to reword that sentence.
