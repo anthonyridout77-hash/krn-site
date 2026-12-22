@@ -37,6 +37,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <meta property="og:title" content={title}>
   <meta property="og:description" content={description}>
   <meta property="og:image" content={new URL(image, Astro.site)}>
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:url" content={canonical}>
   <meta name="theme-color" content="#FFFFFF">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">

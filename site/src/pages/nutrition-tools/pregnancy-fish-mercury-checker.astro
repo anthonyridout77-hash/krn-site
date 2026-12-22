@@ -32,11 +32,11 @@ const faq = [
       <Stepper id="c" label="Any other fish or seafood" hint="Cooked salmon, tinned tuna, snapper, cooked prawns and so on" max={10} />
     </div>
     </fieldset>
-    <p class="tool-hint" style="margin-top:.8rem">Had shark (flake), swordfish or marlin last week? That rule runs for a fortnight, so leave other fish this week too.</p>
+    <p class="tool-hint" id="fortnight" style="margin-top:.8rem">Had shark (flake), swordfish or marlin last week? That rule runs for a fortnight, so leave other fish this week too.</p>
     <div class="tool-result" id="res" hidden>
       <p class="tool-result-h" id="resH"></p>
       <p id="resP"></p>
-      <p class="tool-talk"><a class="btn btn-coral" href="#book" data-tool-cta>Pick a time for a free call</a></p>
+      <p class="tool-talk tool-mid">Rather talk it through with Kat? <a href="#book" data-tool-cta>Pick a time for a free call</a></p>
       <div class="fish-tally" id="resT"></div>
       <ToolNext emailLabel="Email me my fish check" heading="Food rules in pregnancy can feel like a lot" text="Mercury, listeria, what to eat more of and what to leave out. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
     </div>
@@ -64,6 +64,7 @@ const faq = [
     function render(){
       var who = K.radio('who') || 'preg', a = K.val('a'), b = K.val('b'), c = K.val('c');
       document.getElementById('portion').textContent = who === 'child' ? 'One serve for a young child is 75 g.' : 'One serve is 150 g.';
+      document.getElementById('fortnight').hidden = who === 'rest';
       var h = document.getElementById('resH'), p = document.getElementById('resP');
       if (a + b + c === 0) { res.hidden = true; return; }
       var limited = who !== 'rest', H, P;
