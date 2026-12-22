@@ -70,7 +70,7 @@ const { heading = 'Want to talk it through with a dietitian?', text = 'On a free
     var data = { form: 'toolresult', tool: root.getAttribute('data-tool'), state: state, page: location.origin + location.pathname,
       fname: f.elements.fname.value.trim(), email: f.elements.email.value.trim(), consent: f.elements.consent.checked ? 'yes' : 'no' };
     fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
-      .then(function(r){ if (!r.ok) throw new Error(r.status); (window.dataLayer = window.dataLayer || []).push({ event: 'form_submit_success', form: 'toolresult' }); okEl.hidden = false; f.reset(); btn.textContent = 'Sent'; })
+      .then(function(r){ if (!r.ok) throw new Error(r.status); /* Own event name: form_submit_success fires the Google Ads Website Enquiry conversion, and a result email is not an enquiry. */ (window.dataLayer = window.dataLayer || []).push({ event: 'krn_tool_email', tool: root.getAttribute('data-tool') }); okEl.hidden = false; f.reset(); btn.textContent = 'Sent'; })
       .catch(function(){ errEl.hidden = false; btn.disabled = false; btn.textContent = label; });
   });
 })();
