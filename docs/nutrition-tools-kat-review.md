@@ -64,3 +64,6 @@ Three stock photos from Pexels (free licence, no attribution needed): caffeine p
 The fish checker FAQ uses "best avoided". House rules ban "best". Kat to reword that sentence.
 
 Fish checker photo is also Pexels stock (676560), swapped in on council advice for a brighter, cooked fillet.
+Protein calculator photo is Pexels stock (6107770): grilled chicken breast.
+
+Fish checker result now shows a tally of the serves entered (dots). It restates the inputs only and sets no target.

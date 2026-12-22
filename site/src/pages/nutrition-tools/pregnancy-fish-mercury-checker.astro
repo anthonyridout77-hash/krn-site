@@ -36,6 +36,7 @@ const faq = [
     <div class="tool-result" id="res" hidden>
       <p class="tool-result-h" id="resH"></p>
       <p id="resP"></p>
+      <div class="fish-tally" id="resT" aria-hidden="true"></div>
       <ToolNext heading="Food rules in pregnancy can feel like a lot" text="Mercury, listeria, what to eat more of and what to leave out. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
     </div>
     <noscript><p>This calculator needs JavaScript. The figures it uses are in the guide below.</p></noscript>
@@ -82,6 +83,15 @@ const faq = [
       }
       if (who === 'preg' && !(H.indexOf('Above') === 0)) P += ' In pregnancy, have fish cooked through and leave raw and chilled ready-to-eat seafood for later, because of listeria.';
       h.textContent = H; p.textContent = P;
+      /* A plain tally of the serves entered above. It restates the inputs and sets no target. */
+      var tl = document.getElementById('resT'); tl.textContent = '';
+      [['Shark (flake), swordfish or marlin', a], ['Orange roughy or catfish', b], ['Other fish and seafood', c]].forEach(function(r){
+        if (!r[1]) return;
+        var row = document.createElement('p'), lab = document.createElement('span'), dots = document.createElement('span');
+        lab.textContent = r[0] + ': ' + K.fmt(r[1]) + (r[1] === 1 ? ' serve' : ' serves'); dots.className = 'pips';
+        for (var k = 0; k < Math.ceil(r[1]); k++) { var d = document.createElement('i'); d.style.setProperty('--f', (Math.min(1, r[1] - k) * 100) + '%'); dots.appendChild(d); }
+        row.appendChild(lab); row.appendChild(dots); tl.appendChild(row);
+      });
       var above = H.indexOf('Above') === 0;
       K.next(above ? (who === 'preg' ? 'Food rules in pregnancy can feel like a lot' : 'Food questions rarely come one at a time') : 'Fish sorted. What about everything else?',
         above ? 'One week is only a snapshot. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'

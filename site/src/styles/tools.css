@@ -190,3 +190,7 @@ html:has(.hub-hero){scroll-padding-bottom:140px}
 .tool-card .tool-result{margin-top:1.2rem}
 .tool-body table:focus-visible{outline:3px solid var(--sage-deep);outline-offset:2px}
 .stepper button{border-color:var(--sage-deep)}
+.fish-tally{margin-top:.9rem;display:grid;gap:.5rem}
+.fish-tally p{margin:0;display:grid;gap:.25rem;font-size:.92rem;font-weight:600;color:var(--heading)}
+.fish-tally .pips{margin-top:0}
+.fish-tally:empty{display:none}
