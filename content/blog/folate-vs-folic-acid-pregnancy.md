@@ -117,3 +117,5 @@ Kat xx
 1. [Folate (folic acid) and pregnancy](https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/folate-and-pregnancy). Pregnancy, Birth and Baby (Healthdirect Australia).
 2. [Vitamins and minerals in pregnancy](https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/pregnancy/Pages/vitamins-minerals.aspx). NSW Health.
 3. [Folic acid versus 5-methyl tetrahydrofolate supplementation in pregnancy](https://pubmed.ncbi.nlm.nih.gov/32868164/). PubMed, 2020.
+
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.

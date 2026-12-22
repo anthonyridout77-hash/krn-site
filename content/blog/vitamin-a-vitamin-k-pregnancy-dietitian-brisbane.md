@@ -115,3 +115,5 @@ Everything here is general education and is not a substitute for advice about yo
 ### Sources
 
 NHMRC Nutrient Reference Values for Australia and New Zealand, vitamin A and vitamin K. Better Health Channel, Victorian Government, pregnancy and diet. MotherSafe, Royal Hospital for Women, vitamins and minerals in pregnancy and breastfeeding. All checked on 3 October 2026.
+
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.

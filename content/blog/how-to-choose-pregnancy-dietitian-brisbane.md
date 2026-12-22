@@ -87,3 +87,4 @@ wpUrl: "https://www.katridout.com.au/blogs/how-to-choose-pregnancy-dietitian-bri
 </ol>
 <p>This is general information, not individual advice. Always be guided by your GP, obstetrician or fertility specialist. Kat xx</p>
 
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.

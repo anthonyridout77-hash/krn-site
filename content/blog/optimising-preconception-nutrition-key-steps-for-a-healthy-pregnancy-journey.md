@@ -57,3 +57,5 @@ Optimising preconception nutrition sets a solid foundation for a healthy pregnan
 For more information on optimising your preconception nutrition or to schedule a consultation with Katrina Ridout, contact her office today.
 
 If you would rather work through the preconception period with support than piece it together alone, Kat Ridout is a [fertility dietitian](/our-services/nutrition-for-fertility/) who sees women Australia-wide by telehealth.
+
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.

@@ -74,3 +74,4 @@ wpUrl: "https://www.katridout.com.au/blogs/thyroid-health-fertility-diet/"
 <li><a href="https://doi.org/10.1089/thy.2016.0457">Alexander EK, et al. 2017 Guidelines of the American Thyroid Association for the diagnosis and management of thyroid disease during pregnancy and the postpartum.</a> Thyroid. 2017;27(3):315-389.</li>
 </ol>
 
+Read more: [Fertility and Preconception Dietitian](/our-services/nutrition-for-fertility/), in Milton or by telehealth.

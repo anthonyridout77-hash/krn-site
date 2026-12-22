@@ -1,6 +1,6 @@
 ---
 title: "Pregnancy Dietitian"
-seoTitle: "Pregnancy Dietitian Brisbane and Online"
+seoTitle: "Pregnancy Dietitian Brisbane and Telehealth"
 description: "Pregnancy nutrition with Katrina Ridout, Accredited Practising Dietitian (APD). Milton, Brisbane, and telehealth Australia-wide. A Medicare rebate may apply with a GP Chronic Condition Management Plan referral."
 date: "2025-08-01"
 updated: "2026-11-20"

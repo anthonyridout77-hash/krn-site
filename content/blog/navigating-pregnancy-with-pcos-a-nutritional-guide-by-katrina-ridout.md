@@ -31,3 +31,5 @@ Remember, every woman’s experience with PCOS is unique, so it’s essential to
 
 
 Kat works one to one on PMOS (PCOS) in person in Milton, Brisbane, or by telehealth anywhere in Australia. See [how her PMOS (PCOS) service works](/our-services/prenatal-nutrition-and-dietetics/polycystic-ovary-syndrome/).
+
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.

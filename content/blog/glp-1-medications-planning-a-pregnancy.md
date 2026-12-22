@@ -69,3 +69,5 @@ If you would like to talk it through with someone who is not going to lecture yo
 
 Kat xx  
 Accredited Practising Dietitian (APD)
+
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.

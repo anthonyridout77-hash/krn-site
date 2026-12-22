@@ -76,3 +76,4 @@ wpUrl: "https://www.katridout.com.au/blogs/vegetarian-diet-while-pregnant/"
 <li>Pregnancy, Birth and Baby (Healthdirect). <a href="https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/foods-to-avoid-when-pregnant">Foods to avoid when pregnant</a>.</li>
 </ol>
 
+Read more: [Pregnancy Dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Milton or by telehealth.
