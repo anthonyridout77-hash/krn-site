@@ -11,14 +11,14 @@ const { heading = 'Want to talk it through with a dietitian?', text = 'On a free
   <p data-next-p>{text}</p>
   <a class="btn btn-coral" href="#book" data-tool-cta>Pick a time for a free call</a>
   <p class="tool-who"><img src="/images/apd-logo.webp" alt="" width="127" height="126" loading="lazy"><span>Katrina Ridout, Accredited Practising Dietitian (APD)<br>Free, 15 minutes, no obligation</span></p>
-  <details class="tool-soft" open>
+  <details class="tool-soft">
     <summary data-email-h>{emailLabel}</summary>
     <form class="tool-mp tool-er" novalidate>
       <label>First name<input name="fname" type="text" autocomplete="given-name" required></label>
       <label>Email<input name="email" type="email" autocomplete="email" required></label>
       <label class="tool-ck"><input name="consent" type="checkbox" value="yes"><span>Yes, also send me Kat's free guide and her short emails with practical food ideas. Unsubscribe any time.</span></label>
       <button class="btn btn-line" type="submit" data-email-b>{emailLabel}</button>
-      <small>We email you a link that opens this tool with your answers filled in. We keep your name, your email and which tool you used. <a href="/privacy-policy/">Privacy policy</a></small>
+      <small>We email you a link that opens this tool with your answers filled in. Your answers are sent with your request so the link can reopen them. We keep your name, your email and which tool you used. <a href="/privacy-policy/">Privacy policy</a></small>
       <p class="tool-ok" role="status" aria-live="polite" hidden>Sent. Check your inbox in a minute, and your spam folder just in case.</p>
       <p class="tool-err" role="alert" hidden>That did not send. Please try again, or email <a href="mailto:info@katridout.com.au">info@katridout.com.au</a>.</p>
     </form>
@@ -58,6 +58,10 @@ const { heading = 'Want to talk it through with a dietitian?', text = 'On a free
    The email carries a link back to this page; the result itself is worked out here again. */
 (function(){
   var f = document.querySelector('form.tool-er'); if (!f || f.krn) return; f.krn = true;
+  /* The email option is for adults: hide it when the 14 to 18 age group is chosen. */
+  var rootA = document.querySelector('[data-tool]');
+  function ageGate(){ var teen = rootA && rootA.querySelector('input[name="age"][value="teen"]:checked'), d = f.closest('details'); if (d) d.hidden = !!teen; }
+  if (rootA) { rootA.addEventListener('tool:change', ageGate); ageGate(); }
   var ENDPOINT = 'https://hook.eu1.make.com/ft8o467xr0tcd3ivmtnwtesuej7bz0nz';
   f.addEventListener('submit', function(ev){
     ev.preventDefault();

@@ -171,7 +171,9 @@ const others = TOOLS.filter((t) => t.slug !== slug);
         res.setAttribute('tabindex', '-1');
         pillEl.addEventListener('click', function(){ setTimeout(function(){ res.focus({ preventScroll: true }); }, 50); });
         if ('IntersectionObserver' in window) { pillIo = new IntersectionObserver(function(es){ pillEl.hidden = es[0].isIntersecting; }, { threshold: 0.02 });
-          new IntersectionObserver(function(es){ var b1 = document.getElementById('bookbar'); if (b1) b1.classList.toggle('by-pill', es[0].isIntersecting || es[0].boundingClientRect.top > 0); }, { threshold: 0 }).observe(res); pillIo.observe(res); }
+          /* Hide the bar while the top of the result is near the screen; in a long result it comes back once the reader is most of a screen in. */
+          var barTick = false, barSet = function(){ barTick = false; var b1 = document.getElementById('bookbar'); if (!b1) return; var r = res.getBoundingClientRect(); b1.classList.toggle('by-pill', r.top > -0.8 * window.innerHeight); };
+          window.addEventListener('scroll', function(){ if (!barTick) { barTick = true; requestAnimationFrame(barSet); } }, { passive: true }); barSet(); pillIo.observe(res); }
       }
       pillEl.textContent = 'See result';
       if (summary) { var sp = document.createElement('span'); sp.className = 'pill-b'; sp.textContent = ': ' + summary; pillEl.appendChild(sp); }

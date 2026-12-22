@@ -207,3 +207,12 @@ html:has(.tool-sum){scroll-padding-top:200px}
 .tool-num label{font-weight:600;color:var(--heading)}
 .tool-num input{width:7rem;min-height:44px;padding:.4rem .7rem;border:1.5px solid var(--sage);border-radius:10px;font:inherit;color:var(--fg);background:var(--bg)}
 .tool-num input:focus-visible{outline:3px solid var(--sage-deep);outline-offset:2px}
+
+/* Council round 10 */
+.chips span,.stepper button,.tool-mp input,.tool-mp .btn-line,.tool-num input{border-color:var(--sage-deep)}
+.bookbar:not(.show),.bookbar.show.pre,.bookbar.show.by-pill,.bookbar.show.by-cta,.bookbar.show.over-cal{visibility:hidden}
+.tool-table details summary{list-style:none;gap:.4rem}
+.tool-table details summary::-webkit-details-marker{display:none}
+.tool-table details summary::after{content:"";flex:none;width:.5rem;height:.5rem;border-right:2px solid var(--sage-deep);border-bottom:2px solid var(--sage-deep);transform:rotate(45deg);margin-left:.2rem}
+.tool-table details[open] summary::after{transform:rotate(-135deg)}
+.tool-sum{border-bottom:1px solid var(--line);padding-bottom:.6rem}
