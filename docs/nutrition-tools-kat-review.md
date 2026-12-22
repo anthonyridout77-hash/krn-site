@@ -45,7 +45,7 @@ Figures live in `site/src/data/tools.ts`. Change a figure there and here togethe
 - Protein powder FAQ.
 - The "why" and "foods" line for each nutrient.
 - Byline: "Free tool from Katrina Ridout, Accredited Practising Dietitian (APD) and Accredited Nutritionist (AN). Built on Australian guidelines."
-- Every call prompt heading that changes with the result (set by `K.next(...)` in each tool page), e.g. "Want help with energy without the extra coffee?", "Food rules in pregnancy can feel like a lot", "Want help adding more [food group]?".
+- Every call prompt heading that changes with the result (set by `K.next(...)` in each tool page), e.g. "Want help with energy without the extra coffee?", "Food rules in pregnancy can feel like a lot", "Want help adding more [food group]?", and the five stage prompts in the nutrient tool ("Getting ready to conceive?", "First trimester and food feels hard?", "Knowing the targets is the easy part", "Third trimester and running out of room?", "Feeding a baby and forgetting to feed yourself?").
 - Listeria line on pregnancy fish results; "see your GP or midwife if you cannot keep food or fluids down" (first trimester); "mention ongoing tiredness to your GP or midwife" (caffeine); under-19 lines; "Iron needs are at their highest now" (third trimester).
 - Once signed off, set `REVIEWED` in `site/src/data/tools.ts` to the review date. That switches on the "Reviewed" line and review schema.
 

@@ -77,8 +77,8 @@ const faq = [
         h.textContent = 'Within the ' + limit + ' mg limit for ' + who;
         p.textContent = (hi === limit ? 'On these figures you are right at the limit.' : 'On these figures you are about ' + (limit - hi) + ' mg under the limit.') + ' Cafe coffees vary, so a larger or stronger cup can change the picture.';
       } else if (lo <= limit) {
-        h.textContent = 'Close to the ' + limit + ' mg limit for ' + who;
-        p.textContent = 'Depending on how strong your tea or coffee is, you could be just under or just over. One small swap would give you room.';
+        h.textContent = 'Could be over the ' + limit + ' mg limit for ' + who;
+        p.textContent = 'Depending on how strong your tea or coffee is, you could be under the limit or up to ' + (hi - limit) + ' mg over. A swap or two would give you room.';
       } else {
         h.textContent = 'Over the ' + limit + ' mg limit for ' + who;
         p.textContent = 'You are at least ' + (lo - limit) + ' mg over on a usual day. There is no need to panic about what you have already had. A swap or two brings it back under:';

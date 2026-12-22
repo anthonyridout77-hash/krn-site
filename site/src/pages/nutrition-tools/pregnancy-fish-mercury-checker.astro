@@ -10,7 +10,7 @@ const faq = [
   { q: 'Does mercury advice cover food safety too?', a: 'No, they are separate. In pregnancy fish should also be cooked through, and raw seafood such as sashimi and oysters and ready-to-eat chilled seafood are best avoided because of listeria.' },
 ];
 ---
-<Tool slug="pregnancy-fish-mercury-checker" h1="Fish and mercury in pregnancy checker" metaTitle="Fish and Mercury in Pregnancy: Australian Checker"
+<Tool slug="pregnancy-fish-mercury-checker" h1="Fish and mercury in pregnancy checker" metaTitle="Fish and Mercury in Pregnancy: Australian Guide"
   description="Free checker: compare your week of fish with Australian mercury advice for pregnancy, breastfeeding and young children. Based on FSANZ guidance."
   lede="Two to three serves of most fish a week is considered safe in pregnancy in Australia. A few species need limits. Tap in your week to check."
   faq={faq} sources={['fsanzMercury', 'fsanzPregnancy']}>
@@ -84,7 +84,7 @@ const faq = [
       h.textContent = H; p.textContent = P;
       var above = H.indexOf('Above') === 0;
       K.next(above ? (who === 'preg' ? 'Food rules in pregnancy can feel like a lot' : 'Food questions rarely come one at a time') : 'Fish sorted. What about everything else?',
-        above ? (who === 'preg' ? 'One week does not undo a healthy pregnancy diet. ' : 'One week is only a snapshot. ') + 'On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'
+        above ? 'One week is only a snapshot. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'
           : 'Mercury, listeria, what to eat more of and what to leave out. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.',
         who === 'preg' ? 'mealplan' : 'foodcheck');
       K.show(res, H);

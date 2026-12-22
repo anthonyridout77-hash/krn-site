@@ -144,7 +144,8 @@ const others = TOOLS.filter((t) => t.slug !== slug);
         pillEl.addEventListener('click', function(){ setTimeout(function(){ res.focus({ preventScroll: true }); }, 50); });
         if ('IntersectionObserver' in window) { pillIo = new IntersectionObserver(function(es){ pillEl.hidden = es[0].isIntersecting; }, { threshold: 0.15 }); pillIo.observe(res); }
       }
-      pillEl.textContent = 'See result' + (summary ? ': ' + summary : '');
+      pillEl.textContent = 'See result';
+      if (summary) { var sp = document.createElement('span'); sp.className = 'pill-b'; sp.textContent = ': ' + summary; pillEl.appendChild(sp); }
     }
     root.addEventListener('click', function(e){
       var b = e.target.closest ? e.target.closest('.stepper button') : null;
@@ -160,7 +161,7 @@ const others = TOOLS.filter((t) => t.slug !== slug);
       if (a) (window.dataLayer = window.dataLayer || []).push({ event: 'krn_tool_cta', tool: name });
     });
     /* Guide tables that scroll sideways on a phone can be reached and scrolled by keyboard. */
-    [].forEach.call(root.querySelectorAll('.tool-body table'), function(t){ if (t.scrollWidth > t.clientWidth) { t.setAttribute('tabindex', '0'); t.setAttribute('role', 'region'); t.setAttribute('aria-label', 'Table, scrolls sideways'); } });
+    [].forEach.call(root.querySelectorAll('.tool-body table'), function(t){ if (t.scrollWidth > t.clientWidth) { t.setAttribute('tabindex', '0'); } });
     root.addEventListener('change', function(){ root.dispatchEvent(new CustomEvent('tool:change')); });
     root.addEventListener('input', function(e){ if (e.target.matches && e.target.matches('input[type=number]')) root.dispatchEvent(new CustomEvent('tool:change')); });
   })();

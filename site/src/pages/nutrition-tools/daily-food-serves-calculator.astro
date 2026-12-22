@@ -11,7 +11,7 @@ const faq = [
 ];
 const data = { groups: SERVE_GROUPS, targets: SERVE_TARGETS };
 ---
-<Tool slug="daily-food-serves-calculator" metaTitle="Daily Food Serves Calculator (Australian Guidelines)"
+<Tool slug="daily-food-serves-calculator" metaTitle="Daily Food Serves Calculator: Australian Guide"
   description="Free calculator: tally your day against the Australian Dietary Guidelines for your age and stage, including pregnancy, and see what to add."
   lede="Choose who you are, then tap in what you ate today. The tally shows which of the five food groups have room to add."
   faq={faq} sources={['adgServes', 'adgPregnancy']}>
@@ -84,7 +84,7 @@ const data = { groups: SERVE_GROUPS, targets: SERVE_TARGETS };
         h.textContent = 'Room to add: ' + short.slice(0, 2).map(function(s){ return s.n; }).join(' and ');
         p.textContent = 'The biggest gap today is ' + short[0].n + ', by about ' + K.fmt(short[0].d) + ' serve' + (short[0].d <= 1 ? '' : 's') + '. One day is only a snapshot. If this is a usual day, adding one serve to that group is a good first step.';
       }
-      K.next(short.length ? 'Want help adding more ' + short[0].n + '?' : 'A good day. Want it to be your usual day?',
+      K.next(entered < 3 ? 'Want to talk it through with a dietitian?' : short.length ? 'Want help adding more ' + short[0].n + '?' : 'A good day. Want it to be your usual day?',
         short.length ? 'There is usually a reason a food group is hard: appetite, time, budget, taste. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'
           : 'Keeping this up through a busy week is the harder part. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.',
         who === 'preg' || who === 'bf' ? 'mealplan' : 'foodcheck');

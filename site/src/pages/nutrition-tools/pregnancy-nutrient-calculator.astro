@@ -10,7 +10,7 @@ const faq = [
 ];
 const data = { stages: STAGES, nutrients: NUTRIENTS };
 ---
-<Tool slug="pregnancy-nutrient-calculator" metaTitle="Pregnancy Nutrient Calculator (Australian Targets)" h1="Pregnancy nutrient needs calculator"
+<Tool slug="pregnancy-nutrient-calculator" metaTitle="Pregnancy Nutrient Calculator: Australian Targets" h1="Pregnancy nutrient needs calculator"
   description="Free Australian calculator: see your daily folate, iodine, iron, choline, calcium and protein targets for preconception, each trimester and breastfeeding."
   lede="Pick your stage to see your daily targets for the nutrients that matter most, how they have changed, and the everyday foods that supply them."
   faq={faq} sources={['nrv', 'adgPregnancy']}>
@@ -83,7 +83,7 @@ const data = { stages: STAGES, nutrients: NUTRIENTS };
       document.getElementById('resS').textContent = st === 'bf'
         ? 'Supplements: Australian guidance recommends a daily supplement with 150 micrograms of iodine while breastfeeding. Check with your GP first if you have a thyroid condition.'
         : (st === 'planning' || st === 't1')
-          ? 'Supplements: Australian guidance recommends a daily supplement with at least 400 micrograms of folic acid from at least one month before pregnancy through the first three months, and 150 micrograms of iodine. Check with your GP first if you have a thyroid condition. Some women are advised a higher dose by their doctor, for example with diabetes, some medicines or a previous pregnancy affected by a neural tube defect. Ask your GP which dose suits you.'
+          ? 'Supplements: Australian guidance recommends a daily supplement with at least 400 micrograms of folic acid from at least one month before pregnancy through the first three months, and 150 micrograms of iodine. Check with your GP first if you have a thyroid condition. Some women are advised a higher dose of folic acid by their doctor, for example with diabetes, some medicines or a previous pregnancy affected by a neural tube defect. Ask your GP which dose suits you.'
           : 'Supplements: Australian guidance recommends a daily supplement with 150 micrograms of iodine through pregnancy. Check with your GP first if you have a thyroid condition. Ask your GP or midwife about your iron levels.';
       var nx = {
         planning: ['Getting ready to conceive?', 'The months before pregnancy are a good time to look at food, supplements and bloods together. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'],
