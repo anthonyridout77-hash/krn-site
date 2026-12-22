@@ -24,6 +24,7 @@ const data = { stages: STAGES, nutrients: NUTRIENTS };
     <div class="tool-result" id="res" hidden>
       <p class="tool-result-h" id="resH"></p>
       <p id="resP"></p>
+      <p class="tool-talk"><a href="#book" data-tool-cta>Talk it through with Kat on a free call</a></p>
       <table class="tool-table">
         <thead><tr><th scope="col">Nutrient</th><th scope="col">Daily target</th></tr></thead>
         <tbody id="resB"></tbody>
@@ -84,6 +85,14 @@ const data = { stages: STAGES, nutrients: NUTRIENTS };
         : (st === 'planning' || st === 't1')
           ? 'Supplements: Australian guidance recommends a daily supplement with at least 400 micrograms of folic acid from at least one month before pregnancy through the first three months, and 150 micrograms of iodine. Check with your GP first if you have a thyroid condition. Some women are advised a higher dose by their doctor, for example with diabetes, some medicines or a previous pregnancy affected by a neural tube defect. Ask your GP which dose suits you.'
           : 'Supplements: Australian guidance recommends a daily supplement with 150 micrograms of iodine through pregnancy. Check with your GP first if you have a thyroid condition. Ask your GP or midwife about your iron levels.';
+      var nx = {
+        planning: ['Getting ready to conceive?', 'The months before pregnancy are a good time to look at food, supplements and bloods together. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'],
+        t1: ['First trimester and food feels hard?', 'Nausea and tiredness can make any target feel out of reach. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'],
+        t2: ['Knowing the targets is the easy part', 'Fitting them into real meals around work and family is the harder part. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'],
+        t3: ['Third trimester and running out of room?', 'Smaller meals, reflux and tiredness all change how you eat now. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'],
+        bf: ['Feeding a baby and forgetting to feed yourself?', 'Needs are high while breastfeeding and time is short. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.']
+      };
+      window.krnTool.next(nx[st][0], nx[st][1], 'mealplan');
       window.krnTool.show(res, intro[st][0] + ' targets ready', true);
     }
     root.addEventListener('tool:change', render);

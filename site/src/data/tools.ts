@@ -23,10 +23,10 @@ export const SOURCES = {
   adgServes: { label: 'Australian Dietary Guidelines: recommended number of serves for adults', href: 'https://www.eatforhealth.gov.au/food-essentials/how-much-do-we-need-each-day/recommended-number-serves-adults' },
   adgPregnancy: { label: 'Australian Dietary Guidelines: healthy eating during your pregnancy', href: 'https://www.eatforhealth.gov.au/sites/default/files/files/the_guidelines/n55h_healthy_eating_during_pregnancy.pdf' },
   fsanzMercury: { label: 'Food Standards Australia New Zealand: mercury in fish', href: 'https://www.foodstandards.gov.au/consumer/chemicals/mercury' },
-  fsanzPregnancy: { label: 'Food Standards Australia New Zealand: pregnancy and healthy eating', href: 'https://foodstandards.gov.au/consumer/nutrition/pregnancy/pregnancy-and-healthy-eating' },
-  fsanzCaffeine: { label: 'Food Standards Australia New Zealand: recommended maximum caffeine levels', href: 'https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/caffeine-powders-and-high-caffeine-content-foods' },
+  fsanzPregnancy: { label: 'Food Standards Australia New Zealand: pregnancy and healthy eating', href: 'https://www.foodstandards.gov.au/consumer/nutrition/pregnancy/pregnancy-and-healthy-eating' },
+  fsanzCaffeine: { label: 'Food Standards Australia New Zealand: caffeine powders and high caffeine content foods (recommended maximum levels)', href: 'https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/caffeine-powders-and-high-caffeine-content-foods' },
   pbbCaffeine: { label: 'Pregnancy, Birth and Baby (healthdirect): caffeine during pregnancy', href: 'https://www.pregnancybirthbaby.org.au/caffeine-during-pregnancy' },
-  afcd: { label: 'Australian Food Composition Database (FSANZ)', href: 'https://www.foodstandards.gov.au/science-data/food-composition-databases' },
+  afcd: { label: 'Australian Food Composition Database (FSANZ)', href: 'https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd' },
 };
 
 /* Life stages used by the nutrient and protein tools (women 19 to 50 years). */

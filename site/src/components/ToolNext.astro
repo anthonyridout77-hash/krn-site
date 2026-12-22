@@ -17,8 +17,8 @@ const { heading = 'Want to talk it through with a dietitian?', text = 'On a free
       <label>Email<input name="email" type="email" autocomplete="email" required></label>
       <button class="btn btn-line" type="submit">Email me the meal plan</button>
       <small>You will also get a short series of emails from Kat. Unsubscribe any time. <a href="/privacy-policy/">Privacy policy</a></small>
-      <p class="ok" role="status" aria-live="polite" hidden>Sent. Check your inbox in a minute, and your spam folder just in case.</p>
-      <p class="err" role="alert" hidden>That did not send. Please email <a href="mailto:info@katridout.com.au">info@katridout.com.au</a> and we will send the plan by hand.</p>
+      <p class="tool-ok" role="status" aria-live="polite" hidden>Sent. Check your inbox in a minute, and your spam folder just in case.</p>
+      <p class="tool-err" role="alert" hidden>That did not send. Please email <a href="mailto:info@katridout.com.au">info@katridout.com.au</a> and we will send the plan by hand.</p>
     </form>
   </details>
   <p class="alt" data-alt="foodcheck" hidden={alt !== 'foodcheck'}>Had bloods done lately? Try the free <a href="https://check.katridout.com.au/?utm_source=katridout&utm_medium=tools&utm_campaign=food-check" target="_blank" rel="noopener">blood test food check<span class="vh"> (opens in a new tab)</span></a>.</p>
@@ -30,7 +30,7 @@ const { heading = 'Want to talk it through with a dietitian?', text = 'On a free
   f.addEventListener('submit', function(ev){
     ev.preventDefault();
     var ok = window.krnValidate ? window.krnValidate(f) : f.checkValidity(); if (!ok) return;
-    var btn = f.querySelector('button'), okEl = f.querySelector('.ok'), errEl = f.querySelector('.err'), label = btn.textContent;
+    var btn = f.querySelector('button'), okEl = f.querySelector('.tool-ok'), errEl = f.querySelector('.tool-err'), label = btn.textContent;
     okEl.hidden = true; errEl.hidden = true; btn.disabled = true; btn.textContent = 'Sending';
     var data = { form: 'mealplan', page: location.origin + location.pathname, source: 'tools' };
     [].forEach.call(f.querySelectorAll('input'), function(el){ data[el.name] = el.value.trim(); });

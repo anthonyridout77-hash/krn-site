@@ -11,9 +11,9 @@ import { breadcrumbList } from '../../lib/schema';
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const crumbs = [{ label: 'Home', href: '/' }, { label: 'Nutrition tools' }];
 const crumbLd = breadcrumbList(crumbs, pageUrl);
-const listLd = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Free nutrition tools', itemListElement: TOOLS.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.title, url: new URL(toolUrl(t.slug), Astro.site).toString() })) };
+const listLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Free pregnancy and fertility nutrition calculators', url: pageUrl, inLanguage: 'en-AU', mainEntity: { '@type': 'ItemList', itemListElement: TOOLS.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.title, url: new URL(toolUrl(t.slug), Astro.site).toString() })) } };
 ---
-<Base title="Free Nutrition Calculators for Fertility and Pregnancy | Katrina Ridout Nutrition" description="Free Australian nutrition calculators from dietitian Katrina Ridout, APD: pregnancy nutrients, caffeine, fish and mercury, protein and daily serves.">
+<Base title="Free Australian Pregnancy Nutrition Calculators | Katrina Ridout Nutrition" description="Free Australian nutrition calculators from dietitian Katrina Ridout, APD: pregnancy nutrients, caffeine, fish and mercury, protein and daily serves.">
   <Fragment slot="head">
     {crumbLd && <script type="application/ld+json" set:html={JSON.stringify(crumbLd)} />}
     <script type="application/ld+json" set:html={JSON.stringify(listLd)} />
@@ -21,7 +21,7 @@ const listLd = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'F
   <section class="phero">
     <div class="wrap tool-wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Nutrition tools</span></nav>
-      <h1>Free nutrition tools</h1>
+      <h1>Free pregnancy and fertility nutrition calculators</h1>
       <p class="lede">Quick calculators for fertility, pregnancy and breastfeeding, built on Australian guidelines. No sign-up, and your answers are not saved.</p>
       <p class="tool-by">From <a href="/about-kat/">Katrina Ridout</a>, Accredited Practising Dietitian (APD) and Accredited Nutritionist (AN).</p>
     </div>

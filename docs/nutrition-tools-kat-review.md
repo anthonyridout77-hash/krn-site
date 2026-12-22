@@ -30,10 +30,10 @@ Figures live in `site/src/data/tools.ts`. Change a figure there and here togethe
 - Protein RDI breastfeeding 67 g (1.1 g/kg)
 - NHMRC iodine statement: 150 µg daily when pregnant, breastfeeding or considering pregnancy, with the thyroid caveat
 - Folic acid at least 400 µg from one month before to the end of the first trimester (Pregnancy, Birth and Baby)
+- Energy drinks must carry a statement that they are not recommended for children, pregnant or lactating women (FSANZ, warning and advisory statements)
 
 ## Not confirmed: Kat to check
 - Protein per food (list below)
-- Energy drink label line ("not recommended in pregnancy or breastfeeding", Food Standards Code 2.6.4)
 - Higher-dose folic acid caveat wording
 - Salmon and tinned tuna named as "other fish" choices
 
@@ -44,10 +44,13 @@ Figures live in `site/src/data/tools.ts`. Change a figure there and here togethe
 - Protein per food (approximate, rounded; Australian Food Composition Database): 2 eggs 13 g, Greek yoghurt 200 g 12 g, milk 250 mL 9 g, cheese 40 g 10 g, chicken 100 g 28 g, lean beef 100 g 30 g, fish 100 g 24 g, tuna 95 g tin 20 g, firm tofu 150 g 18 g, legumes 1 cup 14 g, nuts 30 g 6 g, peanut butter 1 tbsp 5 g, bread 2 slices 8 g, oats ½ cup 5 g.
 - Protein powder FAQ.
 - The "why" and "foods" line for each nutrient.
-- Byline: "Free tool from Katrina Ridout, Accredited Practising Dietitian. Built on Australian guidelines."
+- Byline: "Free tool from Katrina Ridout, Accredited Practising Dietitian (APD) and Accredited Nutritionist (AN). Built on Australian guidelines."
+- Every call prompt heading that changes with the result (set by `K.next(...)` in each tool page), e.g. "Want help with energy without the extra coffee?", "Food rules in pregnancy can feel like a lot", "Want help adding more [food group]?".
+- Listeria line on pregnancy fish results; "see your GP or midwife if you cannot keep food or fluids down" (first trimester); "mention ongoing tiredness to your GP or midwife" (caffeine); under-19 lines; "Iron needs are at their highest now" (third trimester).
+- Once signed off, set `REVIEWED` in `site/src/data/tools.ts` to the review date. That switches on the "Reviewed" line and review schema.
 
 ## Deliberate choices
 - No BMI, kilojoule, weight gain or weight loss tools. The serves tool only ever shows room to add.
 - No tool asks for weight. The protein tool uses the standard daily figure.
-- Tool answers are never saved or sent. The only thing sent is a first name and email if the visitor chooses the meal plan form (same Make route as /pregnancy-meal-plan/). Tracking sends the tool name only (`krn_tool_result`, `krn_tool_cta`). The tool area is masked from Clarity.
+- Tool answers are never saved or sent. The only thing sent is a first name and email if the visitor chooses the meal plan form (same Make route as /pregnancy-meal-plan/), with the page path and the word "tools" as the source. Tracking sends the tool name only (`krn_tool_result`, `krn_tool_cta`). The tool area is masked from Clarity.
 - Every result ends with one step: the free call calendar on the same page (`utm_campaign=tools`, `utm_medium=<tool>`).

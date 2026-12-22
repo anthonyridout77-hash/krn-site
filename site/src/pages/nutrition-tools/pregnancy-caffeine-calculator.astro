@@ -11,7 +11,7 @@ const faq = [
   { q: 'What if I am trying to conceive?', a: 'The Australian limit is written for pregnancy and breastfeeding. Because you may not know you are pregnant for the first few weeks, some women choose to follow the pregnancy limit while trying. Talk with your GP or dietitian about what suits you.' },
 ];
 ---
-<Tool slug="pregnancy-caffeine-calculator" metaTitle="Pregnancy Caffeine Calculator (Australian 200 mg Limit)"
+<Tool slug="pregnancy-caffeine-calculator" metaTitle="Pregnancy Caffeine Calculator: Australian Limit"
   description="Free calculator: add up coffee, tea, cola and chocolate and compare your day with the Australian 200 mg caffeine limit for pregnancy."
   lede="The Australian limit in pregnancy and breastfeeding is 200 mg of caffeine a day. Tap in what you drink on a usual day to see where you sit."
   faq={faq} sources={['fsanzCaffeine', 'pbbCaffeine']}>
@@ -75,13 +75,13 @@ const faq = [
       var tips = [];
       if (hi <= limit) {
         h.textContent = 'Within the ' + limit + ' mg limit for ' + who;
-        p.textContent = 'On these figures you are about ' + (limit - hi) + ' mg under the limit. Cafe coffees vary, so a larger or stronger cup can change the picture.';
+        p.textContent = (hi === limit ? 'On these figures you are right at the limit.' : 'On these figures you are about ' + (limit - hi) + ' mg under the limit.') + ' Cafe coffees vary, so a larger or stronger cup can change the picture.';
       } else if (lo <= limit) {
         h.textContent = 'Close to the ' + limit + ' mg limit for ' + who;
         p.textContent = 'Depending on how strong your tea or coffee is, you could be just under or just over. One small swap would give you room.';
       } else {
         h.textContent = 'Over the ' + limit + ' mg limit for ' + who;
-        p.textContent = 'You are about ' + (lo - limit) + ' mg over on a usual day. There is no need to panic about what you have already had. A swap or two brings it back under:';
+        p.textContent = 'You are at least ' + (lo - limit) + ' mg over on a usual day. There is no need to panic about what you have already had. A swap or two brings it back under:';
       }
       if (hi > limit || lo > limit) {
         if (K.val('espresso') > 1) tips.push('Make one of your espresso coffees a decaf: saves about 140 mg.');
@@ -97,7 +97,8 @@ const faq = [
       var over = lo > limit, near = !over && hi > limit;
       K.next(
         over ? 'Want help with energy without the extra coffee?' : near ? 'Cutting back but still tired?' : preg ? 'Caffeine sorted. Anything else on your mind?' : 'Want a hand with your energy through the day?',
-        over || near ? 'Tiredness in pregnancy and with a new baby often has more than one cause, and food is part of it. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'
+        (over || near) && preg ? 'Tiredness in pregnancy and with a new baby often has more than one cause, and food is part of it. Mention ongoing tiredness to your GP or midwife too. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'
+          : over || near ? 'Tiredness often has more than one cause, and food is part of it. Mention ongoing tiredness to your GP too. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.'
           : 'Food questions rarely come one at a time. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step.',
         preg ? 'mealplan' : 'foodcheck');
       K.show(res, (lo === hi ? 'About ' + lo : lo + ' to ' + hi) + ' mg');
