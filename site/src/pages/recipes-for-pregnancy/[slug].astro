@@ -5,6 +5,7 @@ import BookBar from '../../components/BookBar.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import PageScript from '../../components/PageScript.astro';
 import RecipeCard from '../../components/RecipeCard.astro';
+import LeadBox from '../../components/LeadBox.astro';
 import '../../styles/article.css';
 import '../../styles/recipe.css';
 import { recipeSlug, recipeUrl, byNewest, isoDate } from '../../lib/content';
@@ -181,6 +182,8 @@ const storeKey = `krn-recipe-${recipe.id}`;
       <div class="wrap"><div class="prose" set:html={extraHtml} /></div>
     </article>
   )}
+
+  <section class="article"><div class="wrap"><LeadBox kind="mealplan" /></div></section>
 
   <CtaBand
     heading="Want meals planned around your pregnancy?"
