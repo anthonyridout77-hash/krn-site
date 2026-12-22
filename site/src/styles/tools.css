@@ -198,3 +198,7 @@ html:has(.hub-hero){scroll-padding-bottom:140px}
 /* Round 9 fixes */
 .tool-sum{top:70px}
 html:has(.tool-sum){scroll-padding-top:200px}
+
+.tool-mp label.tool-ck{display:flex;gap:.6rem;align-items:center;min-height:44px;font-weight:400}
+.tool-mp label.tool-ck input{width:22px;height:22px;min-height:22px;flex:none;padding:0;accent-color:var(--sage-deep)}
+.tool-soft+.tool-soft{margin-top:.6rem}

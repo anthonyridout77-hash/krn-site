@@ -69,7 +69,7 @@ const others = TOOLS.filter((t) => t.slug !== slug);
   <article class="article" data-tool={slug} data-clarity-mask="true">
     <div class="wrap tool-wrap">
       <slot />
-      <p class="tool-private">Your answers are worked out on this page. This tool does not save them or send them to us.</p>
+      <p class="tool-private">Your answers are worked out on this page. Nothing is saved or sent to us unless you ask us to email your result.</p>
 
       <div class="prose tool-body">
         <slot name="guide" />
@@ -131,6 +131,23 @@ const others = TOOLS.filter((t) => t.slug !== slug);
         if (a && h) a.textContent = h; if (b && p) b.textContent = p;
         if (alt) [].forEach.call(root.querySelectorAll('[data-alt]'), function(x){ x.hidden = x.getAttribute('data-alt') !== alt; });
       },
+      /* Answers as a short code (letters, digits, : , . _ -) for the "email me this result" link. */
+      state: function(){
+        var out = [];
+        [].forEach.call(root.querySelectorAll('.tool-card input[type=radio]:checked'), function(r){ if (!r.closest('form')) out.push(r.name + ':' + r.value); });
+        [].forEach.call(root.querySelectorAll('.stepper[data-id]'), function(s){ var v = parseFloat(s.getAttribute('data-val') || '0'); if (v > 0) out.push(s.getAttribute('data-id') + ':' + v); });
+        var str = out.join(','); return /^[a-zA-Z0-9:,._-]{1,400}$/.test(str) ? str : '';
+      },
+      restore: function(str){
+        if (!/^[a-zA-Z0-9:,._-]{1,400}$/.test(str)) return;
+        str.split(',').forEach(function(pair){
+          var i = pair.indexOf(':'); if (i < 1) return; var k = pair.slice(0, i), v = pair.slice(i + 1);
+          var s = root.querySelector('.stepper[data-id="' + k + '"]');
+          if (s) { var n = parseFloat(v), max = parseFloat(s.getAttribute('data-max') || '99'); if (!(n >= 0)) return; n = Math.min(n, max); s.setAttribute('data-val', n); s.querySelector('output').textContent = window.krnTool.fmt(n); return; }
+          [].forEach.call(root.querySelectorAll('.tool-card input[type=radio]'), function(r){ if (r.name === k && r.value === v) r.checked = true; });
+        });
+        root.dispatchEvent(new CustomEvent('tool:change'));
+      },
       fmt: function(n){ var w = Math.floor(n), h = Math.abs(n - w - 0.5) < 0.01; return h ? (w ? w : '') + '\u00bd' : String(Math.round(n)); }
     };
     /* Phone: results can land below the fold. A small sticky pill says so and jumps to the result.
@@ -180,6 +197,8 @@ const others = TOOLS.filter((t) => t.slug !== slug);
     /* Guide tables that scroll sideways on a phone can be reached and scrolled by keyboard. */
     [].forEach.call(root.querySelectorAll('.tool-body table'), function(t){ if (t.scrollWidth > t.clientWidth) { t.setAttribute('tabindex', '0'); t.setAttribute('role', 'region'); t.setAttribute('aria-label', 'Table, scrolls sideways'); } });
     root.addEventListener('change', function(){ root.dispatchEvent(new CustomEvent('tool:change')); });
+    /* A link from the result email carries the answers after #r= ; fill them in once the tool's own script is ready. */
+    var m = /^#r=([a-zA-Z0-9:,._-]{1,400})$/.exec(location.hash); if (m) window.addEventListener('load', function(){ window.krnTool.restore(m[1]); });
     root.addEventListener('input', function(e){ if (e.target.matches && e.target.matches('input[type=number]')) root.dispatchEvent(new CustomEvent('tool:change')); });
   })();
   </script>

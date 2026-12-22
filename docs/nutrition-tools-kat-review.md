@@ -67,3 +67,17 @@ Fish checker photo is also Pexels stock (676560), swapped in on council advice f
 Protein calculator photo is Pexels stock (6107770): grilled chicken breast.
 
 Fish checker result now shows a tally of the serves entered (dots). It restates the inputs only and sets no target.
+
+## Email me this result (22 Dec 2026, waiting on Kat)
+
+New opt-in box inside each tool result. Nothing is live until this PR is merged and the Make scenario "KRN Tool Result Email" (9342487) is switched on.
+
+Wording for Kat to approve:
+
+- Privacy line under each tool, changed to: "Your answers are worked out on this page. Nothing is saved or sent to us unless you ask us to email your result."
+- Tick box, unticked by default: "Also send me Kat's short email series. Unsubscribe any time."
+- Note under the button: "We email you a link that opens this tool with your answers filled in. We keep your name, your email and which tool you used."
+- Email subject: "Your result from the [tool name]"
+- Email body: "Hi [first name], You asked me to email your result from the [tool name]. This link opens the tool with your answers filled in, so you can come back to it any time. [Open my result] The tool gives general information. It is a guide, not personal advice, and everybody's needs are different. If you would like to talk yours through, book a free 15-minute call with me. I will listen to where you are at and suggest a next step. Telehealth Australia-wide or in person at Milton. Kat Ridout, Accredited Practising Dietitian, Katrina Ridout Nutrition"
+
+How it works: the email holds no health statement and no result text, only a link back to the tool. People who tick the box join the existing Nourished email series (lead store 206342, source website-tool-[tool]). Order to go live: Kat approves, switch the scenario on, send one test, then merge.
