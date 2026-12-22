@@ -13,35 +13,44 @@ const crumbs = [{ label: 'Home', href: '/' }, { label: 'Nutrition tools' }];
 const crumbLd = breadcrumbList(crumbs, pageUrl);
 const listLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Free pregnancy and fertility nutrition calculators', url: pageUrl, inLanguage: 'en-AU', mainEntity: { '@type': 'ItemList', itemListElement: TOOLS.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.title, url: new URL(toolUrl(t.slug), Astro.site).toString() })) } };
 ---
-<Base title="Free Australian Pregnancy Nutrition Calculators | Katrina Ridout Nutrition" description="Free Australian nutrition calculators from dietitian Katrina Ridout, APD: pregnancy nutrients, caffeine, fish and mercury, protein and daily serves.">
+<Base title="Free Australian Pregnancy Nutrition Calculators | Katrina Ridout Nutrition" image="/images/tools/hub.webp" description="Free Australian nutrition calculators from dietitian Katrina Ridout, APD: pregnancy nutrients, caffeine, fish and mercury, protein and daily serves.">
   <Fragment slot="head">
     {crumbLd && <script type="application/ld+json" set:html={JSON.stringify(crumbLd)} />}
     <script type="application/ld+json" set:html={JSON.stringify(listLd)} />
+    <link rel="preload" as="image" href="/images/tools/hub.webp" fetchpriority="high" media="(min-width:860px)" />
   </Fragment>
-  <section class="phero">
-    <div class="wrap tool-wrap">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Nutrition tools</span></nav>
-      <h1>Free pregnancy and fertility nutrition calculators</h1>
-      <p class="lede">Quick calculators for fertility, pregnancy and breastfeeding, built on Australian guidelines. No sign-up, and your answers are not saved.</p>
-      <p class="tool-by">From <a href="/about-kat/">Katrina Ridout</a>, Accredited Practising Dietitian (APD) and Accredited Nutritionist (AN).</p>
+  <section class="phero tool-hero hub-hero">
+    <div class="wrap tool-hero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Nutrition tools</span></nav>
+        <h1>Free pregnancy and fertility nutrition calculators</h1>
+        <p class="lede">Quick calculators for fertility, pregnancy and breastfeeding, built on Australian guidelines. No sign-up, and your answers are not saved.</p>
+        <p class="tool-by">From <a href="/about-kat/">Katrina Ridout</a>, Accredited Practising Dietitian (APD) and Accredited Nutritionist (AN).</p>
+      </div>
+      <figure class="tool-photo"><span class="panel" aria-hidden="true"></span><picture><source media="(max-width:859px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" /><img src="/images/tools/hub.webp" alt="Green vegetables and fruit laid out on a white cloth" width="960" height="720" fetchpriority="high" decoding="async" /></picture></figure>
     </div>
   </section>
   <article class="article">
-    <div class="wrap tool-wrap">
+    <div class="wrap tool-wrap hub-wrap">
       <div class="tool-grid">
-        {TOOLS.map((t) => (
-          <a class="tool-tile" href={toolUrl(t.slug)}>
-            <span class="who">{t.forWho}</span>
-            <h2>{t.title}</h2>
-            <p>{t.blurb}</p>
-            <span class="go">Open the tool</span>
+        {TOOLS.map((t, i) => (
+          <a class:list={['tool-tile', { lead: i === 0 }]} href={toolUrl(t.slug)}>
+            <img src={t.image} srcset={`${t.image.replace('.webp', '-480.webp')} 480w, ${t.image} 960w`} sizes="(max-width:699px) 92px, 520px" alt="" width="960" height="720" loading={i < 1 ? 'eager' : 'lazy'} decoding="async" />
+            <span class="tile-body">
+              <span class="who">{t.forWho}</span>
+              <h2>{t.title}</h2>
+              <p>{t.blurb}</p>
+              <span class="go">Open the tool</span>
+            </span>
           </a>
         ))}
-        <a class="tool-tile" href="https://check.katridout.com.au/?utm_source=katridout&utm_medium=tools&utm_campaign=food-check">
-          <span class="who">Anyone with recent bloods</span>
-          <h2>Blood test food check</h2>
-          <p>Type in a few numbers from your blood test and see which everyday foods to include for where you are right now.</p>
-          <span class="go">Open the tool</span>
+        <a class="tool-tile plain" href="https://check.katridout.com.au/?utm_source=katridout&utm_medium=tools&utm_campaign=food-check">
+          <span class="tile-body">
+            <span class="who">Anyone with recent bloods</span>
+            <h2>Blood test food check</h2>
+            <p>Type in a few numbers from your blood test and see which everyday foods to include for where you are right now.</p>
+            <span class="go">Open the tool</span>
+          </span>
         </a>
       </div>
       <div class="prose tool-body">
@@ -52,7 +61,7 @@ const listLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
       </div>
     </div>
   </article>
-  <BookInline flush heading="Book a free 15-minute call to see how Kat can help" campaign="tools" medium="tools-hub" sub="Free. 15 minutes. Kat calls you at the time you book, listens, explains how she can help and suggests a next step. Telehealth Australia-wide or in person at Milton." />
-  <BookBar slot="after" />
+  <BookInline flush heading="Book a free 15-minute call to see how Kat can help" campaign="tools" medium="tools-hub" sub="Free. 15 minutes. No obligation. Kat calls you at the time you book, listens, explains how she can help and suggests a next step. Telehealth Australia-wide or in person at Milton." />
+  <BookBar slot="after" href="#book" />
   <PageScript slot="after" />
 </Base>

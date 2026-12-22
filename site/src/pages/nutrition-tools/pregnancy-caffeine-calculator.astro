@@ -31,10 +31,11 @@ const faq = [
     </fieldset>
     <div class="tool-result" id="res" hidden>
       <p class="tool-big" id="resBig"></p>
-      <div class="meter" aria-hidden="true"><i id="resBar"></i></div>
-      <p class="meter-cap" id="resLim"></p>
+      <div class="rng" aria-hidden="true"><i class="rng-band" id="rngBand"></i><span class="rng-limit" id="rngLim"><b id="rngLab"></b></span><span class="rng-zero">0</span><span class="rng-max" id="rngMax"></span></div>
+      <p class="rng-cap" id="rngCap" aria-hidden="true">The band is your day, from the lowest to the highest estimate.</p>
       <p class="tool-result-h gap" id="resH"></p>
       <p id="resP"></p>
+      <p class="tool-talk"><a class="btn btn-coral" href="#book" data-tool-cta>Pick a time for a free call</a></p>
       <ul id="resL"></ul>
       <ToolNext heading="Caffeine sorted. Anything else on your mind?" text="Tiredness in pregnancy and with a new baby often has more than one cause, and food is part of it. On a free 15-minute call, Kat listens to where you are at, explains how she can help and suggests a next step." />
     </div>
@@ -69,16 +70,19 @@ const faq = [
       if (!n) { res.hidden = true; return; }
       var preg = K.radio('who') !== 'adult', limit = preg ? C.limitPregBf : C.limitAdult, who = preg ? 'pregnancy and breastfeeding' : 'adults';
       document.getElementById('resBig').textContent = (lo === hi ? 'About ' + lo : 'About ' + lo + ' to ' + hi) + ' mg a day';
-      document.getElementById('resBar').style.width = Math.min(100, Math.round(hi / limit * 100)) + '%';
-      document.getElementById('resLim').textContent = 'Bar shows your day against the ' + limit + ' mg limit' + (hi > limit ? '. You are past the end of it.' : '.');
+      var scale = Math.ceil(Math.max(limit * 1.5, hi * 1.08) / 10) * 10, band = document.getElementById('rngBand');
+      var bw = Math.max(5, (hi - lo) / scale * 100), bl = lo / scale * 100; if (hi <= limit) bl = Math.max(0, Math.min(bl, hi / scale * 100 - bw)); band.style.left = bl + '%'; band.style.width = bw + '%';
+      band.className = 'rng-band' + (lo > limit ? ' over' : hi > limit ? ' maybe' : '');
+      document.getElementById('rngCap').textContent = hi > lo ? 'The band is your day, from the lowest to the highest estimate.' : 'The mark is your day.'; var lim = document.getElementById('rngLim'), lp = limit / scale * 100; lim.style.left = lp + '%'; lim.className = 'rng-limit' + (lp < 28 ? ' near0' : ''); document.getElementById('rngMax').textContent = Math.round(scale / 10) * 10 + ' mg';
+      document.getElementById('rngLab').textContent = limit + ' mg limit';
       var h = document.getElementById('resH'), p = document.getElementById('resP'), l = document.getElementById('resL'); l.textContent = '';
       var tips = [];
       if (hi <= limit) {
         h.textContent = 'Within the ' + limit + ' mg limit for ' + who;
         p.textContent = (hi === limit ? 'On these figures you are right at the limit.' : 'On these figures you are about ' + (limit - hi) + ' mg under the limit.') + ' Cafe coffees vary, so a larger or stronger cup can change the picture.';
       } else if (lo <= limit) {
-        h.textContent = 'Close to the ' + limit + ' mg limit for ' + who;
-        p.textContent = 'Depending on how strong your tea or coffee is, you could be just under or just over. One small swap would give you room.';
+        h.textContent = 'Could be over the ' + limit + ' mg limit for ' + who;
+        p.textContent = 'Depending on how strong your tea or coffee is, you could be under the limit or up to ' + (hi - limit) + ' mg over. A swap or two would give you room.';
       } else {
         h.textContent = 'Over the ' + limit + ' mg limit for ' + who;
         p.textContent = 'You are at least ' + (lo - limit) + ' mg over on a usual day. There is no need to panic about what you have already had. A swap or two brings it back under:';

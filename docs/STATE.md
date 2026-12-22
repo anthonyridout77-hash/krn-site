@@ -116,5 +116,29 @@ Read this first in any new session.
 - /nutrition-tools/ hub and five calculators: pregnancy nutrient needs, caffeine, fish and mercury, daily food serves, protein. Data in `site/src/data/tools.ts`, layout `site/src/layouts/Tool.astro`, styles `site/src/styles/tools.css`.
 - Linked from the header ("Free tools"), footer, homepage and every article (ToolsStrip), and llms.txt.
 - Bookings: on-page calendar with `utm_campaign=tools` (added to the CAMPAIGNS allow-list in Base.astro), `utm_medium=<tool slug>`. dataLayer events `krn_tool_result` and `krn_tool_cta` carry the tool name only. GTM still needs GA4 event tags for these two.
-- Kat signs off every figure and line in `docs/nutrition-tools-kat-review.md` before merge.
+- Kat signs off every figure and line in `docs/nutrition-tools-kat-review.md` before merge. After sign-off set `REVIEWED` in `site/src/data/tools.ts` to the review date.
+- Reviewed by a four-judge council (conversion, clinical, search, phone usability) over four rounds on 22 Dec; all four passed at 9 or above. PR #112.
+- The meal plan form inside each result posts `form: 'mealplan', source: 'tools'` to the Website Forms Make scenario (same route as /pregnancy-meal-plan/).
 - Next five (one a fortnight after launch): iron check, calcium check, fibre, hydration, due date and trimester guide.
+
+### 22 Dec 2026, later: tool photos and council round 5
+
+- Photos now match each tool (coffee, grilled salmon, eggs, food trays, nutrient bowl). All from `public/images/wp/`; crops in `public/images/tools/` with 480px versions for hub tiles.
+- Council round 5 on the visuals, before fixes: design 7, conversion 8, phone UX 8, compliance 8. No blockers. Fixes applied in commits `00aea2b` and the one after; not re-judged.
+- Still open from the judges: caffeine and hub photos are upscaled crops (fresh stock photos would lift them); the coral button sits low in the nutrient and serves results on phones (the phone booking bar now goes to the on-page calendar instead); "See result" pill can cover a row label; "best avoided" in the fish FAQ is Kat's to reword.
+- Site-wide fix included: phone booking bar now readable in dark mode (`global.css`).
+- Marketing plan: project doc `claude/KRN_Nutrition_Tools_Marketing_Plan_2026-12-22.md`. Nothing promoted until Kat signs off and PR 112 merges.
+
+### 22 Dec 2026, midday: council rounds 6 to 8 on the tools visuals
+
+- Fresh Pexels photos for caffeine (894696), food serves (8759163), fish (676560) and the hub (5202219), noted in the Kat review doc.
+- Scores by round (design, conversion, phone UX, compliance): R6 8.6, 8.8, 9.3, 9.3. R7 8.6, 8.7, 9.3, 9.3. R8 8.6, 8.8, 8.8 (compliance not re-run). No blockers in any round. Round 8 fixes are applied but not re-judged.
+- Phone flow now shows one bottom element at a time: "See result" bar, then nothing while the result is on screen, then the booking bar. Header call button on tool pages goes to the on-page calendar and is tracked.
+- Protein tool: running total sticks under the header while foods are tapped.
+- Open: protein photo (eggs) keeps being marked as plain; fish result has no visual; "best avoided" in the fish FAQ is Kat's to reword.
+
+### 22 Dec 2026, 12:50pm: council round 9, ready to merge once Kat signs off
+
+- Round 9 scores: design 8.9, conversion 9.1 (pass), phone UX 8.7, compliance 9.3 (pass). The one blocker (protein running total hiding the focused control on keyboard) is fixed and retested: 0 hidden controls at 320 and 390.
+- New this round: protein photo (grilled chicken, Pexels 6107770), fish result tally dots, protein end-of-result call button.
+- To go live: Kat signs off `docs/nutrition-tools-kat-review.md`, then Anthony merges PR 112. Cloudflare deploys main automatically.
