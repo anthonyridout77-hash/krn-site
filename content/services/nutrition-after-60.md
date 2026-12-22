@@ -1,6 +1,6 @@
 ---
 title: "Eating Well After 60"
-seoTitle: "Dietitian for Over 60s, Brisbane and Online"
+seoTitle: "Dietitian for Over 60s, Brisbane and Telehealth"
 description: "Practical nutrition help for men and women in their 60s and 70s, with Kat Ridout APD. Milton, Brisbane or telehealth Australia-wide."
 date: "2026-11-14"
 updated: "2026-11-14"

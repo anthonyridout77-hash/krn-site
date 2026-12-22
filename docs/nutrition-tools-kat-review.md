@@ -110,3 +110,7 @@ Email option, all five tools: it now sits open, above the meal plan option, and 
 The tick box on "Email me this result" stays unticked by default. Wording changed from "Also send me Kat's short email series. Unsubscribe any time." to "Yes, also send me Kat's free guide and her short emails with practical food ideas. Unsubscribe any time." The free guide is Nourished: 7 Nutrition Foundations, which email 1 of the series links to.
 
 Series emails, same day: email 1 and the footer no longer say the person asked for the Preconception Checklist, because tool and meal plan leads never did. Email 1 now opens "Thanks for signing up. Here is the guide I like to start people with:" with the subject and heading "A guide to start with". Email 6 says "from these emails". The footer says "You are receiving this because you asked for Kat's emails at katridout.com.au."
+
+## Kat sign-off, 22 Dec 2026 (relayed by Anthony, 5:06pm)
+
+Confirmed: the optional weight box stays; folate 400 µg DFE for girls 14 to 18 not pregnant; the new lines in series email 1, email 6 and the footer.
