@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { blogUrl, byNewest, isoDate, recipeUrl, serviceUrl } from '../lib/content';
+import { TOOLS, toolUrl } from '../data/tools';
 
 // llms-full.txt: the full text of every public article, recipe and service page in one
 // plain-text file, so AI assistants can read the practice's content without crawling.
@@ -55,6 +56,11 @@ export const GET: APIRoute = async ({ site }) => {
   const out: string[] = [...header, '# Services', ''];
   for (const s of services) {
     out.push(section(s.data.title, `${origin}${serviceUrl(s)}`, s.data.description ? [`Summary: ${s.data.description}`] : [], toText(s.body)));
+  }
+  out.push('# Free nutrition tools', '');
+  out.push(section('All nutrition tools', `${origin}/nutrition-tools/`, [], 'Free interactive calculators built on Australian guidelines: NHMRC Nutrient Reference Values, Australian Dietary Guidelines and FSANZ.'));
+  for (const t of TOOLS) {
+    out.push(section(t.title, `${origin}${toolUrl(t.slug)}`, [`For: ${t.forWho}`], t.blurb));
   }
   out.push('# Articles', '');
   for (const p of blog) {
