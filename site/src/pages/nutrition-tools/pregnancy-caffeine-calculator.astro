@@ -69,7 +69,7 @@ const faq = [
       var preg = K.radio('who') !== 'adult', limit = preg ? C.limitPregBf : C.limitAdult, who = preg ? 'pregnancy and breastfeeding' : 'adults';
       document.getElementById('resBig').textContent = (lo === hi ? 'About ' + lo : 'About ' + lo + ' to ' + hi) + ' mg a day';
       var scale = Math.max(limit * 1.5, hi * 1.08), band = document.getElementById('rngBand');
-      band.style.left = (lo / scale * 100) + '%'; band.style.width = Math.max(1.5, (hi - lo) / scale * 100) + '%';
+      var bw = Math.max(3, (hi - lo) / scale * 100), bl = lo / scale * 100; if (hi <= limit) bl = Math.max(0, Math.min(bl, hi / scale * 100 - bw)); band.style.left = bl + '%'; band.style.width = bw + '%';
       band.className = 'rng-band' + (lo > limit ? ' over' : hi > limit ? ' maybe' : '');
       document.getElementById('rngLim').style.left = (limit / scale * 100) + '%';
       document.getElementById('rngLab').textContent = limit + ' mg limit';

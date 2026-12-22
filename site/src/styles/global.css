@@ -270,7 +270,7 @@ footer a{text-decoration:none;display:inline-block;padding:.3rem 0;min-height:24
 footer .eyebrow{display:block;color:#fff;font-weight:600;font-size:.95rem}
 .copy{font-size:.8rem;color:var(--forest-fg);opacity:.85}
 
-.bookbar{position:fixed;left:0;right:0;bottom:0;z-index:9;padding:.7rem var(--gr) calc(.7rem + env(safe-area-inset-bottom,0px)) var(--gl);background:rgba(255,255,255,.85);color:var(--forest);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-top:1px solid rgba(44,40,38,.08);color:#fff;display:flex;gap:.7rem;align-items:center;transform:translateY(110%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.bookbar{position:fixed;left:0;right:0;bottom:0;z-index:9;padding:.7rem var(--gr) calc(.7rem + env(safe-area-inset-bottom,0px)) var(--gl);background:rgba(255,255,255,.85);background:color-mix(in srgb,var(--bg) 85%,transparent);color:var(--forest);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-top:1px solid rgba(44,40,38,.08);color:#fff;display:flex;gap:.7rem;align-items:center;transform:translateY(110%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
 .bookbar.show{transform:none}
 .bookbar.show.over-cal{transform:translateY(110%)}
 .bookbar .btn{flex:1}

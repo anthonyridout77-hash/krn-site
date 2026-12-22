@@ -107,7 +107,7 @@ const others = TOOLS.filter((t) => t.slug !== slug);
 
   <BookInline flush heading={bookHeading} campaign="tools" medium={slug} sub="Free. 15 minutes. Kat calls you at the time you book, listens, explains how she can help and suggests a next step. Telehealth Australia-wide or in person at Milton." />
 
-  <BookBar slot="after" />
+  <BookBar slot="after" href="#book" tool />
   <PageScript slot="after" />
   <script is:inline slot="after">
   /* Shared helpers for the tools: steppers, result reveal and name-only tracking. */
@@ -164,6 +164,9 @@ const others = TOOLS.filter((t) => t.slug !== slug);
       var a = e.target.closest ? e.target.closest('a[data-tool-cta]') : null;
       if (a) (window.dataLayer = window.dataLayer || []).push({ event: 'krn_tool_cta', tool: name });
     });
+    /* The phone booking bar sits outside the tool card; count its taps as tool CTAs too. */
+    var bar = document.querySelector('#bookbar a[data-tool-cta]');
+    if (bar) bar.addEventListener('click', function(){ (window.dataLayer = window.dataLayer || []).push({ event: 'krn_tool_cta', tool: name }); });
     /* Guide tables that scroll sideways on a phone can be reached and scrolled by keyboard. */
     [].forEach.call(root.querySelectorAll('.tool-body table'), function(t){ if (t.scrollWidth > t.clientWidth) { t.setAttribute('tabindex', '0'); } });
     root.addEventListener('change', function(){ root.dispatchEvent(new CustomEvent('tool:change')); });

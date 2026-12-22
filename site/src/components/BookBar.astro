@@ -1,4 +1,4 @@
 ---
-const { label = "15 minutes<br>Kat listens, you get a next step", cta = "Book a free call", href = "https://calendly.com/katridout/15-minute-investigative-callback" } = Astro.props;
+const { label = "15 minutes<br>Kat listens, you get a next step", cta = "Book a free call", href = "https://calendly.com/katridout/15-minute-investigative-callback", tool = false } = Astro.props;
 ---
-<div class="bookbar" id="bookbar"><small set:html={label}></small><a class="btn btn-coral" href={href}>{cta}</a></div>
+<div class="bookbar" id="bookbar"><small set:html={label}></small><a class="btn btn-coral" href={href} data-tool-cta={tool ? '' : undefined}>{cta}</a></div>

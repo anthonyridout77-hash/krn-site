@@ -119,7 +119,7 @@
 .hub-wrap .tool-body{max-width:68ch}
 /* Caffeine: your day as a range against the limit. */
 .rng{position:relative;height:16px;margin:2.2rem 0 2.2rem;border-radius:999px;background:var(--bg);border:1px solid var(--mint-2)}
-.rng-band{position:absolute;top:-1px;bottom:-1px;border-radius:999px;background:var(--sage);min-width:14px;transition:left .3s cubic-bezier(.2,.8,.2,1),width .3s cubic-bezier(.2,.8,.2,1)}
+.rng-band{position:absolute;top:-1px;bottom:-1px;border-radius:999px;background:var(--sage);transition:left .3s cubic-bezier(.2,.8,.2,1),width .3s cubic-bezier(.2,.8,.2,1)}
 .rng-band.maybe{background:var(--sage-deep)}
 .rng-band.over{background:var(--forest)}
 .rng-limit{position:absolute;top:-10px;bottom:-10px;width:2px;background:var(--heading);transition:left .3s cubic-bezier(.2,.8,.2,1)}
@@ -130,13 +130,22 @@
 .cmp{display:grid;gap:3px;margin:.35rem 0 .15rem;min-width:7.5rem}
 .cmp i{display:block;height:6px;border-radius:999px;background:var(--sage);opacity:.55}
 .cmp i.now{background:var(--forest);opacity:1;height:8px}
-.cmp-key{display:flex;gap:1.2rem;font-size:.82rem;color:var(--fg-soft);margin-top:.7rem}
+.cmp-key{display:flex;gap:1.2rem;font-size:.82rem;color:var(--fg-soft);margin:.9rem 0 .2rem}
 .cmp-key span{display:inline-flex;align-items:center;gap:.4rem}
 .cmp-key i{display:inline-block;width:22px;height:6px;border-radius:999px;background:var(--sage);opacity:.55}
 .cmp-key i.now{background:var(--forest);opacity:1;height:8px}
 .cmp-key[hidden]{display:none}
 /* Serves: one pip a serve. */
 .pips{display:flex;flex-wrap:wrap;gap:5px;margin-top:.5rem}
-.pips i{--f:0%;display:block;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--sage);background:linear-gradient(90deg,var(--forest) var(--f),transparent var(--f))}
+.pips i{--f:0%;display:block;position:relative;overflow:hidden;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--sage)}
+.pips i::before{content:"";position:absolute;inset:0 auto 0 0;width:var(--f);background:var(--forest)}
+.pips-key{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.82rem;color:var(--fg-soft);margin-top:.7rem}
+.pips-key span{display:inline-flex;align-items:center;gap:.4rem}
+.pips-key .pips{margin:0}
 .pips i.half{width:11px;height:11px;align-self:center}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .rng-band.over,:root:not([data-theme="light"]) .cmp i.now,:root:not([data-theme="light"]) .cmp-key i.now{background:var(--heading)}:root:not([data-theme="light"]) .pips i{background:linear-gradient(90deg,var(--heading) var(--f),transparent var(--f))}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .rng-band.over,:root:not([data-theme="light"]) .cmp i.now,:root:not([data-theme="light"]) .cmp-key i.now,:root:not([data-theme="light"]) .pips i::before{background:var(--heading)}}
+:root[data-theme="dark"] .rng-band.over,:root[data-theme="dark"] .cmp i.now,:root[data-theme="dark"] .cmp-key i.now,:root[data-theme="dark"] .pips i::before{background:var(--heading)}
+
+/* Phone: tool names in the first screen. Hub photo drops out, tiles go compact with a thumbnail. */
+@media (max-width:859px){.hub-hero .tool-photo{display:none}}
+@media (max-width:699px){.tool-tile:not(.plain){flex-direction:row}.tool-tile:not(.plain) img{width:34%;height:auto;aspect-ratio:auto;align-self:stretch;flex:none}.tool-tile .tile-body{padding:1rem 1.1rem;gap:.3rem;min-width:0}.tool-tile .tile-body p:not(.who){font-size:.95rem}}
