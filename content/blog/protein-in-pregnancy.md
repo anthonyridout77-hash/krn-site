@@ -20,6 +20,8 @@ Protein provides the building blocks for your baby’s tissues and organs, the p
 
 In Australia, the recommended intake sits around 60 grams a day in the second and third trimesters, up from roughly 46 grams a day before pregnancy. That’s a meaningful increase, but notice what it isn’t. It isn’t 120 grams. It isn’t a shake with every meal. For most women it’s an extra snack or a slightly bigger serve at dinner.
 
+To find the target for your stage and see how a day adds up, use the free [pregnancy protein calculator](/nutrition-tools/pregnancy-protein-calculator/).
+
 ![Healthy high-protein breakfast served on a wooden table](/images/wp/2026/07/krn-protein-in-pregnancy-body1-v2.jpg)
 
 A breakfast with eggs and dairy is an easy way to get a head start on your protein for the day.
