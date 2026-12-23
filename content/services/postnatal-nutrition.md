@@ -1,7 +1,7 @@
 ---
 title: "Postpartum and Breastfeeding Dietitian"
 seoTitle: "Postpartum and Breastfeeding Dietitian Brisbane and Telehealth"
-description: "Postpartum and breastfeeding dietitian Kat Ridout, Accredited Practising Dietitian, sees new mums by telehealth anywhere in Australia and in person in Milton, Brisbane, from birth to two years."
+description: "Postpartum and breastfeeding dietitian Kat Ridout, APD, by telehealth anywhere in Australia and in person in Milton, Brisbane, from birth to two years."
 date: "2025-08-04"
 updated: "2026-11-11"
 wpId: "510"
@@ -21,18 +21,14 @@ Getting back to feeling like yourself after having a baby isn’t always easy. T
 That’s where I come in. As an Accredited Practising Dietitian, I can guide you in nourishing your body so you recover well, restore your energy and feel supported in your new role as a mum.
 I can help you with:
 
-✅ Weight concerns
-
-✅ Breastfeeding
-
-✅ Allergies and intolerances
-
-✅ Disordered eating
+- Weight concerns
+- Breastfeeding
+- Allergies and intolerances
+- Disordered eating
 
 
-✅ Energy and sleep
-
-✅ Goal setting
+- Energy and sleep
+- Goal setting
 
 With up-to-date, evidence-based nutrition, I can recommend the most effective strategies to help your body recover, stay nourished and feel strong after birth.
 If you’re ready to feel confident and supported in your postnatal journey, I’d love to guide you toward the healthiest start for both you and your baby.
@@ -49,17 +45,12 @@ Nourishing yourself with the right foods helps your body heal, restores your ene
 
 ### Quick tips for postnatal mums:
 
-✅ Stay hydrated, especially if breastfeeding
-
-✅ Eat a large variety of foods from the 5 core food groups
-
-✅ Eat high protein foods to rebuild tissues and promote healing as well as healthy hair, skin and nails
-
-✅ Establish a routine for your exercise and mealtimes to get back on track with your health
-
-✅ Get as much sleep and rest as you can. (when baby sleeps, you rest too – stop doing the laundry!)
-
-✅ Have pre-prepared high protein / high carb nutritious snacks on hand when you are tired or time-poor.
+- Stay hydrated, especially if breastfeeding
+- Eat a large variety of foods from the 5 core food groups
+- Eat high protein foods to rebuild tissues and promote healing as well as healthy hair, skin and nails
+- Establish a routine for your exercise and mealtimes to get back on track with your health
+- Get as much sleep and rest as you can. (when baby sleeps, you rest too – stop doing the laundry!)
+- Have pre-prepared high protein / high carb nutritious snacks on hand when you are tired or time-poor.
 
 ## Further reading
 - [Breastfeeding Nutrition and Milk Supply: What Actually Helps?](/blogs/breastfeeding-nutrition-and-milk-supply/)
@@ -71,7 +62,7 @@ Nourishing yourself with the right foods helps your body heal, restores your ene
 
 ### Can I see a postpartum dietitian by telehealth?
 
-Yes. Kat sees postpartum and breastfeeding clients by video anywhere in Australia. The first consultation is 75 minutes and your written plan follows within 2 business days.
+Yes. Kat sees postpartum and breastfeeding clients by telehealth anywhere in Australia. The first consultation is 75 minutes and your written plan follows within 2 business days.
 
 ### What are the nutritional requirements for post pregnancy?
 

@@ -1,6 +1,6 @@
 ---
 title: "What Does a Fertility Dietitian Do? (And When Should You See One)"
-description: "Wondering what a fertility dietitian actually does? Brisbane APD Kat Ridout explains the role, when to see one, Medicare rebates, and what to expect from your first appointment."
+description: "What does a fertility dietitian do? Brisbane APD Kat Ridout explains the role, when to see one, Medicare rebates and what to expect at your first appointment."
 date: "2026-06-16"
 updated: "2026-08-11"
 categories:
@@ -37,7 +37,7 @@ A fertility dietitian works alongside your GP, gynaecologist, or fertility speci
 
 ### 3. Create a personalised fertility nutrition plan
 
-There’s no single “fertility diet.” A woman with PCOS needs a different approach to someone with endometriosis, and both differ from someone preparing for IVF. A fertility dietitian tailors recommendations specifically to you.
+There’s no single “fertility diet.” A woman with PMOS (PCOS) needs a different approach to someone with endometriosis, and both differ from someone preparing for IVF. A fertility dietitian tailors recommendations specifically to you.
 
 ### 4. Review and optimise your supplements
 
@@ -49,7 +49,7 @@ Nutrition before and during an IVF cycle can influence egg quality, embryo devel
 
 ### 6. Address underlying conditions affecting fertility
 
-Conditions like PCOS, endometriosis, thyroid disorders, and insulin resistance all have nutritional components that can be addressed to improve fertility outcomes. Nutritional treatment works alongside — not instead of — medical care.
+Conditions like PMOS, endometriosis, thyroid disorders, and insulin resistance all have nutritional components that can be addressed to improve fertility outcomes. Nutritional treatment works alongside — not instead of — medical care.
 
 ## When Should You See a Fertility Dietitian?
 
@@ -59,7 +59,7 @@ You should consider seeing a fertility dietitian if you:
 
 * Are trying to conceive naturally and want to optimise your chances
 * Have been trying for 6+ months without success
-* Have been diagnosed with PCOS, endometriosis, unexplained infertility, or low AMH
+* Have been diagnosed with PMOS, endometriosis, unexplained infertility, or low AMH
 * Are about to start an IVF or FET cycle
 * Have had a miscarriage and want to understand if nutrition played a role
 * Are unsure which prenatal supplements to take
@@ -67,7 +67,7 @@ You should consider seeing a fertility dietitian if you:
 
 ## Is a Fertility Dietitian Covered by Medicare?
 
-Yes — in Australia, dietitian consultations may be partially covered under a **Medicare Chronic Disease Management (CDM) plan**. If your GP identifies a chronic condition — such as PCOS, endometriosis, or insulin resistance — they can refer you to a dietitian for up to 5 Medicare-rebated sessions per calendar year. Private health insurance also commonly covers dietitian consultations under extras cover.
+Yes — in Australia, dietitian consultations may be partially covered under a **GP Chronic Condition Management Plan (GPCCMP)**. If your GP identifies a chronic condition — such as PMOS, endometriosis, or insulin resistance — they can refer you to a dietitian for up to 5 Medicare-rebated sessions per calendar year. Private health insurance also commonly covers dietitian consultations under extras cover.
 
 ![Smiling woman talking on the phone at home](/images/wp/2026/07/krn-what-does-a-fertility-dietitian-do-body2.jpg)
 
@@ -75,7 +75,7 @@ A quick phone call is all it takes to find out whether we are a good fit.
 
 ## Ready to Get Started?
 
-Katrina Ridout is an Accredited Practising Dietitian based in Brisbane, specialising in fertility, IVF, PCOS, endometriosis, and pregnancy nutrition. She offers in-person consultations in Brisbane and telehealth appointments across Australia.
+Katrina Ridout is an Accredited Practising Dietitian based in Brisbane, specialising in fertility, IVF, PMOS, endometriosis, and pregnancy nutrition. She offers in-person consultations in Brisbane and telehealth appointments across Australia.
 
 [Book a consultation](/contact-us/) to find out how fertility nutrition support could help you on your conception journey.
 

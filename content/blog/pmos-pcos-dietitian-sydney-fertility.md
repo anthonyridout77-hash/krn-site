@@ -10,7 +10,7 @@ image: "/images/wp/2026/10/krn-inositol-pmos-hero-6.jpg"
 imageAlt: "A woman sitting at a kitchen table at home writing in a notebook, in warm natural light"
 ---
 
-Quick answer: If you live in Sydney and have PMOS (previously called PCOS), look for an Accredited Practising Dietitian (APD) who works with PMOS and fertility regularly and will work alongside your GP and fertility clinic. You don't need someone in your suburb. Katrina Ridout Nutrition sees women from Sydney by telehealth video, and in person at Milton in Brisbane.
+Quick answer: If you live in Sydney and have PMOS (previously called PCOS), look for an Accredited Practising Dietitian (APD) who works with PMOS and fertility regularly and will work alongside your GP and fertility clinic. You don't need someone in your suburb. Katrina Ridout Nutrition sees women from Sydney by telehealth, and in person at Milton in Brisbane.
 
 *By Katrina Ridout, Accredited Practising Dietitian (APD), Brisbane. Reviewed November 2026.*
 
@@ -55,17 +55,17 @@ The [Australian Dietary Guidelines](https://www.eatforhealth.gov.au/) are a good
 
 Weight is a sensitive topic with PMOS. The guideline also recognises weight stigma and encourages care that is respectful and focused on health behaviours. That's how I work. If weight is something you want to talk about, we talk about it. If it isn't, we focus on everything else.
 
-You can read more about the link between PMOS and getting pregnant in [Can a dietitian help with PCOS (PMOS) and getting pregnant?](/blogs/dietitian-pcos-pmos-getting-pregnant/), and about the supplement everyone asks about in [Inositol and PMOS](/blogs/inositol-pcos-what-the-2026-evidence-says/).
+You can read more about the link between PMOS and getting pregnant in [Can a dietitian help with PMOS (PCOS) and getting pregnant?](/blogs/dietitian-pcos-pmos-getting-pregnant/), and about the supplement everyone asks about in [Inositol and PMOS](/blogs/inositol-pcos-what-the-2026-evidence-says/).
 
 ## Does telehealth work for PMOS and fertility nutrition?
 
-Yes. Nutrition care is mostly a conversation, so it suits video really well. We can go through your blood results on screen, look at photos of your meals or your pantry, and talk through your cycle history just as we would in a clinic room.
+Yes. Nutrition care is mostly a conversation, so it suits telehealth really well. We can go through your blood results on screen, look at photos of your meals or your pantry, and talk through your cycle history just as we would in a clinic room.
 
 For women in Sydney, that means you can choose a dietitian for fit and experience rather than postcode. No traffic on the M4, no parking, and no rushing out of work. You can join from home, from the car park before a clinic appointment, or on your lunch break.
 
 ## How I work with you, in person at Milton or by telehealth
 
-I see clients in person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064, and by telehealth video Australia-wide, including Sydney.
+I see clients in person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064, and by telehealth Australia-wide, including Sydney.
 
 Your first consult is 75 minutes and it's all about you. We cover your history, cycle, bloods, current eating and supplements. I always start with what you're already doing well, then we find a few simple switches to work on first. Within 2 business days you get a written plan, including an individualised supplement plan. With your permission I'm happy to write to your GP or fertility specialist so everyone is on the same page.
 
@@ -110,7 +110,7 @@ With your permission, yes. I'm happy to write to your GP or fertility specialist
 
 ## Key takeaways
 
-* You don't need to live in Sydney to see a PMOS dietitian; telehealth video works Australia-wide.
+* You don't need to live in Sydney to see a PMOS dietitian; telehealth works Australia-wide.
 * Check the APD credential through Dietitians Australia before you book.
 * Look for someone who works with PMOS and fertility regularly and works alongside your GP and clinic.
 * There is no single PMOS diet; healthy eating and activity tailored to you is the guideline approach.

@@ -1,7 +1,7 @@
 ---
 title: "Fertility and pregnancy dietitian for Adelaide: how telehealth care works"
 seoTitle: "Fertility and Pregnancy Dietitian for Adelaide (Telehealth)"
-description: "Looking for fertility or pregnancy nutrition help in Adelaide? Katrina Ridout Nutrition is a Brisbane APD who sees Adelaide clients by telehealth video."
+description: "Looking for fertility or pregnancy nutrition help in Adelaide? Katrina Ridout Nutrition is a Brisbane APD who sees Adelaide clients by telehealth."
 date: "2026-11-12"
 updated: "2026-11-12"
 categories:
@@ -10,13 +10,13 @@ image: "/images/wp/2026/07/krn-how-to-improve-egg-quality-naturally-body2.jpg"
 imageAlt: "Woman smiling during a video call on her laptop"
 ---
 
-Quick answer: Katrina Ridout Nutrition supports Adelaide women with fertility and pregnancy nutrition by telehealth video. I am an Accredited Practising Dietitian based in Brisbane, with in-person consults in Milton, and I see clients in Adelaide and right across South Australia online. You can read more on my [Adelaide fertility and pregnancy page](/pregnancy-dietitian-adelaide/).
+Quick answer: Katrina Ridout Nutrition supports Adelaide women with fertility and pregnancy nutrition by telehealth. I am an Accredited Practising Dietitian based in Brisbane, with in-person consults in Milton, and I see clients in Adelaide and right across South Australia online. You can read more on my [Adelaide fertility and pregnancy page](/pregnancy-dietitian-adelaide/).
 
 *By Katrina Ridout, Accredited Practising Dietitian (APD), Brisbane. Reviewed November 2026.*
 
 ## Telehealth from Brisbane, care that fits Adelaide life
 
-I want to be upfront. I am not in Adelaide. I am a Brisbane dietitian, and I see Adelaide women by video call. For nutrition, that works well. I do not need to examine you to help with what you eat. I need your story, your bloods, your scans if they are relevant, and an honest picture of your week.
+I want to be upfront. I am not in Adelaide. I am a Brisbane dietitian, and I see Adelaide women by telehealth. For nutrition, that works well. I do not need to examine you to help with what you eat. I need your story, your bloods, your scans if they are relevant, and an honest picture of your week.
 
 Telehealth also means no parking, no waiting room and no time off work to drive across town. You can join from home, from your car on a lunch break, or from the couch with a cup of tea. If you are trying to conceive, going through IVF, or pregnant and tired, that matters. My [fertility and preconception service](/our-services/nutrition-for-fertility/) and [pregnancy service](/our-services/pregnancy-nutrition-and-dietetics/) explain what we cover.
 
@@ -47,7 +47,7 @@ Nutrition is one part of the picture. It supports the care you get from your doc
 
 ## How I work with you by telehealth or in person
 
-My clinic is at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064. If you are ever in Brisbane, you are welcome to see me in person. Everywhere else in Australia, including Adelaide, we meet by telehealth video.
+My clinic is at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064. If you are ever in Brisbane, you are welcome to see me in person. Everywhere else in Australia, including Adelaide, we meet by telehealth.
 
 Your first consult is 75 minutes. We go through your health history, cycles, any treatment so far, your bloods and your usual day of eating. Within 2 business days you receive a written plan and an individualised supplement plan. Follow-ups are for adjusting as things change, for example moving from preconception into pregnancy.
 
@@ -85,7 +85,7 @@ There is no perfect time, but these are common starting points:
 
 ### Can a Brisbane dietitian help me if I live in Adelaide?
 
-Yes. I see Adelaide women by telehealth video. We cover the same ground as an in-person consult, and your medical care stays with your local team.
+Yes. I see Adelaide women by telehealth. We cover the same ground as an in-person consult, and your medical care stays with your local team.
 
 ### Do I need a referral from my GP or fertility clinic?
 
@@ -109,7 +109,7 @@ Recent blood results if you have them, a list of supplements and medications, an
 
 ## Key takeaways
 
-- Katrina Ridout Nutrition is based in Brisbane and sees Adelaide clients by telehealth video.
+- Katrina Ridout Nutrition is based in Brisbane and sees Adelaide clients by telehealth.
 - Fertility, IVF, PMOS and pregnancy nutrition can all be done well online.
 - Look for an APD who works with fertility and pregnancy regularly and builds plans from your bloods.
 - Your first consult is 75 minutes, with a written plan and an individualised supplement plan within 2 business days.

@@ -1,6 +1,6 @@
 ---
 title: "Breastfeeding Nutrition and Milk Supply: What Actually Helps?"
-description: "Worried about milk supply? A Brisbane dietitian (APD) explains what really supports breastfeeding, how to feed yourself with a newborn, and where lactation cookies fit."
+description: "Worried about milk supply? A Brisbane dietitian (APD) on what supports breastfeeding, feeding yourself with a newborn, and where lactation cookies fit."
 date: "2026-07-21"
 updated: "2026-11-10"
 categories:
@@ -48,7 +48,7 @@ Feeding your baby asks a lot of your body, and you deserve to be nourished too.
 
 Some situations deserve more than general tips: recovering from a difficult birth, low iron, dietary restrictions, a bub with suspected allergies, gestational diabetes in the pregnancy just gone, or simply feeling utterly depleted. Tailored advice can lift a surprising amount of weight off your shoulders.
 
-If you’re in the thick of it and wondering whether you’re eating anywhere near enough, I’d love to chat. My free [15-Minute Investigative Callback](https://calendly.com/katridout/15-minute-investigative-callback) is a relaxed conversation about where you’re at, no strings attached.
+If you’re in the thick of it and wondering whether you’re eating anywhere near enough, I’d love to chat. My free [15-minute call](https://calendly.com/katridout/15-minute-investigative-callback) is a relaxed conversation about where you’re at, no strings attached.
 
 You’re doing something enormous. Feed yourself like it.
 

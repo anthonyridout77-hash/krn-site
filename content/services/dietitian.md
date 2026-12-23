@@ -35,7 +35,7 @@ We can support you with far more than you might expect. Dietitians work with a w
 - Weight management, including weight gain and weight loss
 - Nutrient deficiencies, such as low iron
 - Nutrition support for disordered eating, as part of a multidisciplinary care team
-- Women's health: fertility, pregnancy, gestational diabetes, PCOS, endometriosis and postpartum nutritionKatrina Ridout can also provide advice based on the following:
+- Women's health: fertility, pregnancy, gestational diabetes, PMOS (PCOS), endometriosis and postpartum nutritionKatrina Ridout can also provide advice based on the following:
 
 - Developing healthy eating habits
 - Age-based advice

@@ -1,6 +1,6 @@
 ---
 title: "Is folate or folic acid better for pregnancy?"
-description: "Folate and folic acid aren’t the same thing. Here is what Australian guidance recommends, how much you need in pregnancy, and how to read your supplement label, from Brisbane dietitian Katrina Ridout."
+description: "Folate and folic acid aren’t the same thing. What Australian guidance recommends, how much you need in pregnancy, and how to read your supplement label."
 date: "2026-10-12"
 updated: "2026-10-12"
 categories:

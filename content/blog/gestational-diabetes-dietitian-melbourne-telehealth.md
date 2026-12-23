@@ -10,7 +10,7 @@ image: "/images/wp/2026/07/krn-dietitian-nutritionist-fertility-body2.jpg"
 imageAlt: "Woman having a friendly chat in a consultation"
 ---
 
-Quick answer: If you have gestational diabetes in Melbourne, look for an Accredited Practising Dietitian who works with pregnancy often and follows the targets your hospital team or doctor has set. At Katrina Ridout Nutrition I am based in Brisbane and see Melbourne women by telehealth video, so you can get one-to-one help without leaving home. You can read about my [gestational diabetes service](/our-services/pregnancy-nutrition-and-dietetics/gestational-diabetes/) here.
+Quick answer: If you have gestational diabetes in Melbourne, look for an Accredited Practising Dietitian who works with pregnancy often and follows the targets your hospital team or doctor has set. At Katrina Ridout Nutrition I am based in Brisbane and see Melbourne women by telehealth, so you can get one-to-one help without leaving home. You can read about my [gestational diabetes service](/our-services/pregnancy-nutrition-and-dietetics/gestational-diabetes/) here.
 
 *By Katrina Ridout, Accredited Practising Dietitian (APD), Brisbane. Reviewed November 2026.*
 
@@ -71,7 +71,7 @@ The way gestational diabetes is diagnosed in Australia changed in 2025, and serv
 
 ## How I work with Melbourne women by telehealth
 
-I see clients in person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064. Women in Melbourne, regional Victoria and the rest of Australia see me by telehealth video.
+I see clients in person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064. Women in Melbourne, regional Victoria and the rest of Australia see me by telehealth.
 
 Telehealth works well for gestational diabetes. I do not need to examine you. What I need is your results, your readings and an honest picture of your week. You also skip the drive and the parking at 32 weeks pregnant.
 
@@ -112,7 +112,7 @@ Soon after diagnosis is usually most helpful, because there are often only a few
 
 ### Can a Brisbane dietitian help me if I live in Melbourne?
 
-Yes. By telehealth video I can review your readings and results and build a plan with you from anywhere in Australia. Your medical care stays with your Melbourne team.
+Yes. By telehealth I can review your readings and results and build a plan with you from anywhere in Australia. Your medical care stays with your Melbourne team.
 
 ### Do I need a referral to book?
 

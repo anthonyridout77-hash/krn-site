@@ -1,6 +1,6 @@
 ---
 title: "Vitamin K During Pregnancy: Why It Matters and Where to Get It"
-description: "What vitamin K does during pregnancy, the foods that provide it and why it matters for you and your baby, explained by Kat Ridout, Accredited Practising Dietitian."
+description: "What vitamin K does during pregnancy, the foods that provide it and why it matters for you and your baby, explained by Kat Ridout, APD."
 date: "2021-10-28"
 updated: "2026-11-06"
 categories:
@@ -68,6 +68,6 @@ A short consult can sort out which nutrients actually need your attention.
 
 At Katrina Ridout Nutrition, we understand the importance of Vitamin K as well as various other important nutrients. Because of this, we can help to ensure you are meeting all your nutritional needs.
 
-For more nutrition support or to book in for a comprehensive individualised nutrition consultationto optimise your health, be sure to get in touch with Kat Ridout [here](/contact-us/).
+For more nutrition support or to book in for a comprehensive individualised nutrition consultation to optimise your health, be sure to get in touch with Kat Ridout [here](/contact-us/).
 
 If you would like this looked at alongside the rest of your pregnancy nutrition, that is the everyday work of a [pregnancy dietitian](/our-services/pregnancy-nutrition-and-dietetics/), in Brisbane and by telehealth across Australia.

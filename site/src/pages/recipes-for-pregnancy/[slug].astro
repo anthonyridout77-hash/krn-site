@@ -196,7 +196,7 @@ const storeKey = `krn-recipe-${recipe.id}`;
       <div class="wrap">
         <div class="related-head">
           <h2>More recipes</h2>
-          <a href="/recipes-for-pregnancy/">See all recipes</a>
+          <a href="/recipes-for-pregnancy/" style="display:inline-flex;align-items:center;min-height:44px">See all recipes</a>
         </div>
         <div class="pgrid">
           {more.map((r) => <RecipeCard recipe={r} href={recipeUrl(r)} />)}

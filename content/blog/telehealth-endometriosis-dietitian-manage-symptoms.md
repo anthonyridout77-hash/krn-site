@@ -23,7 +23,7 @@ Yes, a dietitian can help with endometriosis, and telehealth means you can do it
 * [Which eating patterns are worth trying for endometriosis symptoms?](#which-eating-patterns-are-worth-trying-for-endometriosis-symptoms)
 * [Can the low FODMAP diet help with endo-related gut symptoms?](#can-the-low-fodmap-diet-help-with-endo-related-gut-symptoms)
 * [Why do iron, bleeding and gut health matter so much with endometriosis?](#why-do-iron-bleeding-and-gut-health-matter-so-much-with-endometriosis)
-* [How I can help](#how-kat-can-help)
+* [How I can help](#how-i-can-help)
 * [Key Takeaways](#key-takeaways)
 * [References](#references)
 

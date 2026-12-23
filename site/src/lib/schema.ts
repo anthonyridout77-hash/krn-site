@@ -70,6 +70,7 @@ export const ORGANIZATION = {
   telephone: '+611300640104',
   email: 'info@katridout.com.au',
   address: ADDRESS,
+  hasMap: 'https://www.google.com/maps/search/?api=1&query=Milton+Village+Medical%2C+36+Baroona+Road%2C+Milton+QLD+4064',
   areaServed: [
     { '@type': 'Country', name: 'Australia' },
     { '@type': 'City', name: 'Brisbane' },
@@ -142,6 +143,22 @@ export function faqFromMarkdown(body: string | undefined): { q: string; a: strin
       return { q, a };
     })
     .filter((x) => x.q && x.a.length > 20);
+}
+
+/** One Service node per service page, tied to the practice and to Kat. */
+export function serviceLd(name: string, description: string | undefined, path: string) {
+  const url = new URL(path, SITE).toString();
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${url}#service`,
+    name,
+    serviceType: 'Dietetics',
+    description,
+    url,
+    provider: { '@id': ORG_ID },
+    areaServed: { '@type': 'Country', name: 'Australia' },
+  };
 }
 
 export function faqPage(pairs: { q: string; a: string }[]) {

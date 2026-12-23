@@ -1,6 +1,6 @@
 ---
 title: "Is vitamin A good for you during pregnancy?"
-description: "Is vitamin A good for you during pregnancy? – Katrina Ridout Nutrition offers pregnancy nutrition coaching to expecting mothers and presents the most reliable nutritional advice you could receive."
+description: "Is vitamin A good for you during pregnancy? What it does, where it comes from and why too much matters, from Katrina Ridout, APD, Brisbane."
 date: "2021-10-19"
 updated: "2026-08-13"
 categories:

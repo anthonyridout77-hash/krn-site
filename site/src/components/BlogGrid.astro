@@ -27,7 +27,7 @@ const sorted = [...posts].sort(byNewest);
 </nav>
 <p class="count" aria-live="polite" data-total={sorted.length} data-suffix={active ? ` in ${categoryLabel(active)}` : ''}>{sorted.length} {sorted.length === 1 ? 'article' : 'articles'}{active ? ` in ${categoryLabel(active)}` : ''}</p>
 <p class="asearch-empty" hidden>No articles match that search. Try a simpler word, or <a href="https://calendly.com/katridout/15-minute-investigative-callback">book a free call</a> and ask Kat.</p>
-<div class="pgrid">
+<div class="pgrid" id="article-grid" data-short={sorted.length > 24 ? '' : undefined}>
   {sorted.map((p) => (
     <div class="asearch-item" data-q={[p.data.title, p.data.description ?? '', ...(p.data.categories ?? []).map(categoryLabel)].join(' ').toLowerCase()}>
     <PostCard
@@ -43,6 +43,8 @@ const sorted = [...posts].sort(byNewest);
     </div>
   ))}
 </div>
+{sorted.length > 24 && <p class="asearch-more"><button type="button" class="btn btn-line" id="article-more">Show all {sorted.length} articles</button></p>}
+<noscript><style>.pgrid[data-short] .asearch-item{display:block!important}.asearch-more{display:none}</style></noscript>
 
 <script>
   const input = document.getElementById('article-search') as HTMLInputElement | null;
@@ -52,6 +54,9 @@ const sorted = [...posts].sort(byNewest);
   const items = Array.from(document.querySelectorAll<HTMLElement>('.asearch-item'));
   const total = Number(count?.dataset.total || items.length);
   const suffix = count?.dataset.suffix || '';
+  const grid = document.getElementById('article-grid');
+  const more = document.getElementById('article-more');
+  let expanded = false;
   const run = () => {
     const q = (input?.value || '').toLowerCase().trim();
     const words = q.split(/\s+/).filter(Boolean);
@@ -64,9 +69,12 @@ const sorted = [...posts].sort(byNewest);
     if (count) count.textContent = q ? `${n} ${n === 1 ? 'article' : 'articles'} match "${input!.value.trim()}"` : `${total} ${total === 1 ? 'article' : 'articles'}${suffix}`;
     if (empty) empty.hidden = n > 0;
     if (clear) clear.hidden = !q;
+    grid?.toggleAttribute('data-short', !!more && !expanded && !q);
+    if (more?.parentElement) more.parentElement.hidden = expanded || !!q;
   };
   input?.addEventListener('input', run);
   clear?.addEventListener('click', () => { if (input) { input.value = ''; run(); input.focus(); } });
+  more?.addEventListener('click', () => { expanded = true; run(); items[24]?.querySelector<HTMLElement>('a')?.focus(); });
   const q0 = new URLSearchParams(location.search).get('q');
   if (q0 && input) { input.value = q0; run(); }
 </script>
@@ -79,5 +87,7 @@ const sorted = [...posts].sort(byNewest);
   .asearch input:focus-visible { outline: 3px solid var(--heading); outline-offset: 2px; }
   .asearch-clear { min-height: 48px; padding: 0 1rem; border: 1.5px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--heading); font: inherit; cursor: pointer; }
   .asearch-empty { margin: 1rem 0; }
-  .asearch-item[hidden] { display: none; }
+  .asearch-item[hidden], .pgrid[data-short] .asearch-item:nth-child(n+25) { display: none; }
+  .asearch-more { margin: 2rem 0 0; text-align: center; }
+  .asearch-more[hidden] { display: none; }
 </style>

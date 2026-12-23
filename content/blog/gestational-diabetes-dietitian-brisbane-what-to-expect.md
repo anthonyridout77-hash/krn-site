@@ -1,6 +1,6 @@
 ---
 title: "Gestational diabetes dietitian in Brisbane: what to expect"
-description: "Who can help with gestational diabetes nutrition in Brisbane? Katrina Ridout Nutrition is an APD in Milton, with telehealth video consults Australia-wide."
+description: "Who can help with gestational diabetes nutrition in Brisbane? Katrina Ridout Nutrition is an APD in Milton, with telehealth consults Australia-wide."
 date: "2026-11-14"
 updated: "2026-11-14"
 categories:
@@ -9,7 +9,7 @@ image: "/images/wp/2026/07/krn-gdm-featured.jpg"
 imageAlt: "A pregnant woman with long curly hair in a green apron preparing food in a bright kitchen"
 ---
 
-Quick answer: For gestational diabetes nutrition in Brisbane, you can see an Accredited Practising Dietitian who works in pregnancy every week. At Katrina Ridout Nutrition I see women in person at Milton Village Medical in Milton, and by telehealth video anywhere in Australia. You can read more on my [gestational diabetes service page](/our-services/pregnancy-nutrition-and-dietetics/gestational-diabetes/).
+Quick answer: For gestational diabetes nutrition in Brisbane, you can see an Accredited Practising Dietitian who works in pregnancy every week. At Katrina Ridout Nutrition I see women in person at Milton Village Medical in Milton, and by telehealth anywhere in Australia. You can read more on my [gestational diabetes service page](/our-services/pregnancy-nutrition-and-dietetics/gestational-diabetes/).
 
 *By Katrina Ridout, Accredited Practising Dietitian (APD), Brisbane. Reviewed November 2026.*
 
@@ -66,7 +66,7 @@ Some women need metformin or insulin as well as food changes. That is not failur
 
 My clinic is at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064. If you are in Brisbane and like face to face, come in.
 
-Many women choose telehealth video instead. I do not need to examine you to help with gestational diabetes. I need your readings and a real picture of your kitchen. Telehealth also means no driving and parking at 32 weeks pregnant. I see women right across Australia this way.
+Many women choose telehealth instead. I do not need to examine you to help with gestational diabetes. I need your readings and a real picture of your kitchen. Telehealth also means no driving and parking at 32 weeks pregnant. I see women right across Australia this way.
 
 ## Working with your Brisbane care team
 
@@ -117,7 +117,7 @@ No. Carbohydrate is an important part of pregnancy eating. We work on the type, 
 
 ### Can I see you by telehealth if I live outside Brisbane?
 
-Yes. I see women across Australia by telehealth video. It covers the same ground as an in-person consult in Milton.
+Yes. I see women across Australia by telehealth. It covers the same ground as an in-person consult in Milton.
 
 ### How many appointments will I need?
 
@@ -129,7 +129,7 @@ For most women glucose levels return to normal after birth. You will usually be 
 
 ## Key takeaways
 
-- Katrina Ridout Nutrition sees women with gestational diabetes in person in Milton, Brisbane, and by telehealth video Australia-wide.
+- Katrina Ridout Nutrition sees women with gestational diabetes in person in Milton, Brisbane, and by telehealth Australia-wide.
 - Look for an APD who works in pregnancy regularly and follows your team's targets.
 - Your first consult is 75 minutes, with a written plan and an individualised supplement plan within 2 business days.
 - Follow-ups adjust your plan as your readings and pregnancy change.

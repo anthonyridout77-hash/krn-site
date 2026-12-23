@@ -1,6 +1,6 @@
 ---
 title: "Male Fertility Diet: What Men Can Eat to Improve Their Fertility"
-description: "Male factor infertility accounts for 50% of conception issues. Learn the evidence-based diet and supplement strategies — zinc, CoQ10, omega-3s, lycopene — that improve sperm quality and DNA integrity."
+description: "Male fertility and diet: what the evidence says about eating patterns, zinc, CoQ10, omega-3s and lycopene, from Brisbane dietitian Kat Ridout, APD."
 date: "2026-06-16"
 updated: "2026-11-10"
 categories:

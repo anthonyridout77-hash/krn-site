@@ -31,6 +31,12 @@ const rows: { label: string; cells: string[] }[] = [
   { label: 'Use within', cells: ['Not applicable', '12 months', '12 months'] },
 ];
 
+const faq: [string, string][] = [
+  ['Do I have to commit to a program?', 'No. You can book a single initial consultation. If you choose a program at or before your second consultation, your initial consultation counts as its first appointment and its fee is credited in full toward the program.'],
+  ['How many appointments are in a program?', 'The Program is five appointments: one 75-minute initial consultation and four reviews, usually across about 12 weeks. The Journey is seven: one initial consultation and six reviews spaced across a pregnancy. Timing is flexible to you.'],
+  ['Does Medicare cover dietitian consultations?', 'If your GP refers you under a GP Chronic Condition Management Plan you may receive a Medicare rebate for up to five allied-health visits a calendar year. Eligibility is your GP\'s decision. Private health extras may also apply; you cannot claim both for the same consultation.'],
+];
+
 const schema = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -42,11 +48,7 @@ const schema = {
     })),
     {
       '@type': 'FAQPage',
-      mainEntity: [
-        { '@type': 'Question', name: 'Do I have to commit to a program?', acceptedAnswer: { '@type': 'Answer', text: 'No. You can book a single initial consultation. If you choose a program at or before your second consultation, your initial consultation counts as its first appointment and its fee is credited in full toward the program.' } },
-        { '@type': 'Question', name: 'How many appointments are in a program?', acceptedAnswer: { '@type': 'Answer', text: 'The Program is five appointments: one 75-minute initial consultation and four reviews, usually across about 12 weeks. The Journey is seven: one initial consultation and six reviews spaced across a pregnancy. Timing is flexible to you.' } },
-        { '@type': 'Question', name: 'Does Medicare cover dietitian consultations?', acceptedAnswer: { '@type': 'Answer', text: 'If your GP refers you under a GP Chronic Condition Management Plan you may receive a Medicare rebate for up to five allied-health visits a calendar year. Eligibility is your GP\'s decision. Private health extras may also apply; you cannot claim both for the same consultation.' } },
-      ],
+      mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
     },
   ],
 };
@@ -54,7 +56,7 @@ const schema = {
 <Article
   inlineBook
   title="Consultations"
-  description="How to start with Katrina Ridout, Accredited Practising Dietitian: a free 15-minute call, then a comprehensive initial consultation, then individual reviews or an optional program. How Medicare rebates apply."
+  description="How to start with Kat Ridout, APD: a free 15-minute call, an initial consultation, then reviews or an optional program. How Medicare rebates apply."
   crumbs={[{ label: 'Home', href: '/' }, { label: 'Consultations' }]}
   lede="Start with a conversation. Build a plan around you. Most new clients begin with a free 15-minute call, then an initial consultation. Ongoing support is your choice."
   ctaHeading="Ready to start?"
@@ -167,7 +169,7 @@ const schema = {
   <ul>
     <li>Your GP may refer you under a GP Chronic Condition Management Plan (GPCCMP) if they consider dietetic care appropriate. Eligibility is your GP's decision.</li>
     <li>The plan allows up to five allied-health visits per calendar year, shared across every allied-health professional on your plan (for example a physiotherapist or psychologist as well as a dietitian). How many of your program appointments attract a rebate depends on how many of those visits you have left.</li>
-    <li>Medicare rebate applicable with a GPCCMP referral. You pay the fee on the day and the rebate is claimed back for you.</li>
+    <li>A Medicare rebate may apply with a GPCCMP referral. You pay the fee on the day and the rebate is claimed back for you.</li>
   </ul>
 
   <h2>Private health</h2>
@@ -181,12 +183,15 @@ const schema = {
     <li>Reschedule or cancel free of charge up to 24 hours before your appointment. Inside 24 hours the fee is retained.</li>
     <li>Program appointments can be used within 12 months of purchase.</li>
   </ul>
+
+  <h2 id="questions">Common questions</h2>
+  <div class="faq-list">{faq.map(([q, a]) => (<details class="faq"><summary>{q}</summary><div class="faq-a"><p>{a}</p></div></details>))}</div>
 </Article>
 
 <style>
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .jump { display: flex; flex-wrap: wrap; gap: .4rem .5rem; margin: 0 0 1rem; }
-  .jump a { font-size: .88rem; text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: .35rem .75rem; color: var(--heading); }
+  .jump a { display: inline-flex; align-items: center; min-height: 44px; font-size: .88rem; text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: .35rem .75rem; color: var(--heading); }
   .jump a:hover { background: var(--mint); }
   .journey { display: flex; flex-wrap: wrap; gap: .4rem .6rem; align-items: center; font-weight: 600; color: var(--heading); margin: 0 0 1.2rem; }
   .journey span[aria-hidden] { color: var(--fg-soft); }

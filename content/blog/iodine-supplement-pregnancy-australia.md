@@ -1,6 +1,6 @@
 ---
 title: "Do you need an iodine supplement in pregnancy in Australia?"
-description: "Most of us don’t get enough iodine from food in pregnancy. Here’s why a daily 150 microgram supplement is recommended in Australia, when to start and how to check your label."
+description: "Most of us don’t get enough iodine from food in pregnancy. Why a daily 150 microgram supplement is recommended in Australia, and when to start."
 date: "2026-10-13"
 updated: "2026-11-10"
 categories:

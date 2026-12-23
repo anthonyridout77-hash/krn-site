@@ -1,7 +1,9 @@
 ---
 import Article from '../layouts/Article.astro';
+import TrustRow from '../components/TrustRow.astro';
 ---
 <Article
+  inlineBook
   title="About Kat"
   description="Katrina Ridout is an Accredited Practising Dietitian focused on fertility, pregnancy and postpartum nutrition. Milton, Brisbane and telehealth Australia-wide."
   lede="Accredited Practising Dietitian. Fertility, pregnancy and postpartum nutrition, in Milton, Brisbane or by telehealth anywhere in Australia."
@@ -9,6 +11,8 @@ import Article from '../layouts/Article.astro';
   ctaHeading="Want to talk it through with Kat?"
   ctaText="A free 15-minute call. Bring your concerns and Kat will explain how she could help. No pressure either way."
 >
+  <p slot="hero" class="hero-cta"><a class="btn btn-coral" href="#book">Book a free 15-minute call</a></p>
+  <TrustRow slot="hero" />
   <figure class="kat">
     <img src="/images/kat-ridout-apd.jpg" alt="Katrina Ridout, Accredited Practising Dietitian" width="480" height="480" loading="eager">
     <figcaption><img class="apd" src="/images/apd-logo.webp" alt="Accredited Practising Dietitian" width="127" height="126" loading="lazy"><span>Accredited Practising Dietitian<br>Dietitians Australia</span></figcaption>
@@ -54,7 +58,6 @@ import Article from '../layouts/Article.astro';
 </Article>
 <style>
   .kat{margin:0 0 1.6em;display:grid;gap:1rem;justify-items:start}
-  @media (min-width:600px){.kat{grid-template-columns:auto 1fr;align-items:end}}
   .kat img:not(.apd){width:min(100%,300px);height:auto;border-radius:22px;background:var(--mint);margin:0}
   .kat figcaption{display:inline-flex;align-items:center;gap:.7rem;background:var(--mint);border-radius:14px;padding:.5rem .9rem .5rem .6rem;font-size:.9rem;line-height:1.25;color:var(--heading);margin:0}
   .kat figcaption .apd{height:44px;width:auto;border-radius:0;margin:0}

@@ -43,7 +43,7 @@ Choline is one of the quiet achievers of early pregnancy nutrition, supporting n
 
 ### Wholegrains and extra virgin olive oil
 
-Swapping refined carbohydrates for wholegrains supports steadier blood sugar and insulin, which matters for egg quality, especially if PCOS is part of your story. Extra virgin olive oil as your main fat rounds out the pattern.
+Swapping refined carbohydrates for wholegrains supports steadier blood sugar and insulin, which matters for egg quality, especially if PMOS (PCOS) is part of your story. Extra virgin olive oil as your main fat rounds out the pattern.
 
 ## What about the two-week wait?
 

@@ -1,6 +1,6 @@
 ---
 title: "Choline in Pregnancy: What Australian Prenatals Miss"
-description: "Most Australian prenatal supplements contain little or no choline. Katrina Ridout, Accredited Practising Dietitian, explains what choline does in pregnancy and the everyday foods that supply it."
+description: "Most Australian prenatal supplements contain little or no choline. What choline does in pregnancy and the everyday foods that supply it, from Kat Ridout, APD."
 date: "2026-08-24"
 updated: "2026-08-24"
 categories:
@@ -86,7 +86,7 @@ Choline has an Australian intake target of 440 mg a day in pregnancy. Roughly th
 
 That is the whole thing. It is a nutrient worth knowing the name of, and it is not worth losing sleep over.
 
-If you would like to go through your own eating with someone, you can book a 15 minute callback here: [book a 15 minute investigative callback](https://calendly.com/katridout/15-minute-investigative-callback).
+If you would like to go through your own eating with someone, you can [book a free 15-minute call](https://calendly.com/katridout/15-minute-investigative-callback).
 
 Kat
 

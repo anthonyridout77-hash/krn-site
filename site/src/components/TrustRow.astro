@@ -1,0 +1,9 @@
+---
+/* Short facts under the first booking button on service, About and listing pages. Facts already published elsewhere on the site. */
+const items = ['Accredited Practising Dietitian (APD)', 'No referral needed', 'Milton or telehealth', 'Kat calls you'];
+---
+<ul class="trust-row">{items.map((t) => <li>{t}</li>)}</ul>
+<style>
+  .trust-row{list-style:none;margin:1rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
+  .trust-row li{margin:0;padding:.3rem .8rem;border-radius:999px;background:var(--bg);border:1px solid var(--mint-2);color:var(--fg);font-size:.86rem;font-weight:500}
+</style>

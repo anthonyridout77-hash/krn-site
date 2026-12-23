@@ -101,7 +101,7 @@ Ask which criteria your result was read against if your test was in 2025, since 
 
 If you have had gestational diabetes before, ask about early testing rather than waiting for the standard window, because that is specifically named in the recommendations.
 
-If you would like the nutrition side of a pregnancy looked at properly alongside your medical care, that is what I do. You can read more about [pregnancy nutrition and dietetics](/our-services/pregnancy-nutrition-and-dietetics/), or bring one question to a [short consult](/one-question-consult/) if that is all you need.
+If you would like the nutrition side of a pregnancy looked at properly alongside your medical care, that is what I do. You can read more about [pregnancy nutrition and dietetics](/our-services/pregnancy-nutrition-and-dietetics/), or [book a free 15-minute call](https://calendly.com/katridout/15-minute-investigative-callback) to talk it through.
 
 General information only, not advice for your own circumstances. Nutrition support works alongside your medical and antenatal care and does not replace it.
 

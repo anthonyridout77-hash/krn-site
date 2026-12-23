@@ -1,6 +1,6 @@
 ---
 title: "Does private health insurance cover dietitian appointments?"
-description: "Does your extras cover include a dietitian? What to check in your policy, how it differs from the Medicare pathway, and how Kat can help in Brisbane or by telehealth."
+description: "Does your extras cover include a dietitian? What to check in your policy, how it differs from Medicare, and how Kat can help in Brisbane or by telehealth."
 date: "2026-10-29"
 updated: "2026-10-29"
 categories:

@@ -80,7 +80,7 @@ Eat more often than feels structured. Keep protein and iron in the snacks, not j
 
 None of that is a meal plan, and in the first weeks after birth that is exactly the point.
 
-If you would like to talk something through, you can [book a free 15 minute investigative callback](https://calendly.com/katridout/15-minute-investigative-callback).
+If you would like to talk something through, you can [book a free 15-minute call](https://calendly.com/katridout/15-minute-investigative-callback).
 
 If you would like the wider picture rather than just the first weeks, I have written about [postnatal nutrition across the first year](/blogs/postnatal-nutrition-first-year/), stage by stage.
 

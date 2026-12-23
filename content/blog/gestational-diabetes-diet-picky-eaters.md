@@ -1,6 +1,6 @@
 ---
 title: "What can I eat with gestational diabetes if I’m a picky eater?"
-description: "Gestational diabetes and a short list of safe foods? Kat Ridout, Accredited Practising Dietitian, shares simple little switches, paired snacks and meal tweaks that work with the foods you already like."
+description: "Gestational diabetes and a short list of safe foods? Kat Ridout, APD, shares simple switches, paired snacks and tweaks that work with foods you already like."
 date: "2026-10-06"
 updated: "2026-10-06"
 categories:
@@ -23,7 +23,7 @@ If your list of safe foods is short and you’ve just been told you have gestati
 * [How do I hide vegetables in meals when I don’t like them?](#how-do-i-hide-vegetables-in-meals-when-i-dont-like-them)
 * [What order should I eat my food in to keep blood sugar steadier?](#what-order-should-i-eat-my-food-in-to-keep-blood-sugar-steadier)
 * [What are some easy snacks and treats that won’t spike my levels?](#what-are-some-easy-snacks-and-treats-that-wont-spike-my-levels)
-* [How I can help you build a plan around the foods you actually eat](#how-i-can-help)
+* [How I can help you build a plan around the foods you actually eat](#how-i-can-help-you-build-a-plan-around-the-foods-you-actually-eat)
 * [Key Takeaways](#key-takeaways)
 * [References](#references)
 

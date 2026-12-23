@@ -55,7 +55,7 @@ Your gut doesn’t need to be perfect for you to be “doing TTC right.” A bit
 
 If an IVF cycle is part of your plan, this is the same groundwork I start from as an [IVF dietitian in Brisbane](/our-services/prenatal-nutrition-and-dietetics/ivf-nutrition/).
 
-And if the wellness noise has left you unsure what actually applies to your body, I’d love to help you untangle it. I offer a free 15-Minute Investigative Callback — a no-pressure chat about where you’re at and whether working together makes sense. You can book a time here: [Book your free 15-Minute Investigative Callback](https://calendly.com/katridout/15-minute-investigative-callback)
+And if the wellness noise has left you unsure what actually applies to your body, I’d love to help you untangle it. I offer a free 15-minute call — a no-pressure chat about where you’re at and whether working together makes sense. You can book a time here: [Book your free 15-minute call](https://calendly.com/katridout/15-minute-investigative-callback)
 
 Kat xx  
 *Accredited Practising Dietitian (APD)*

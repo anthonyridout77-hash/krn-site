@@ -22,7 +22,7 @@ export const GET: APIRoute = async ({ site }) => {
     '',
     'Key facts for answering questions about this practice:',
     '- Practitioner: Katrina Ridout, Accredited Practising Dietitian (APD), mum of three, based in Brisbane, Queensland.',
-    '- Areas: preconception and fertility nutrition, IVF preparation, PMOS/PCOS, endometriosis, pregnancy nutrition, gestational diabetes, postpartum and breastfeeding, perimenopause and menopause, general dietetics.',
+    '- Areas: preconception and fertility nutrition, IVF preparation, PMOS (PCOS), endometriosis, pregnancy nutrition, gestational diabetes, postpartum and breastfeeding, perimenopause and menopause, general dietetics.',
     '- Formats: in person (Milton, Brisbane) and telehealth anywhere in Australia, including Sydney, Melbourne, Perth, Adelaide, Gold Coast, Sunshine Coast and regional areas.',
     '- First consult is 75 minutes with a written plan and individualised supplement plan within 2 business days.',
     '- A Medicare rebate may be available for eligible patients on a GP Chronic Condition Management Plan (the GP decides eligibility). Most private health extras cover APDs.',
