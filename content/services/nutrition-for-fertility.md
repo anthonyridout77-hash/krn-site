@@ -3,7 +3,7 @@ title: "Fertility and Preconception Dietitian"
 seoTitle: "Fertility Dietitian Brisbane and Telehealth"
 description: "Fertility and preconception nutrition with Katrina Ridout, Accredited Practising Dietitian (APD). Milton, Brisbane, and telehealth Australia-wide. A Medicare rebate may apply with a GP Chronic Condition Management Plan referral."
 date: "2025-08-04"
-updated: "2026-11-18"
+updated: "2026-12-23"
 wpId: "527"
 wpUrl: "https://www.katridout.com.au/our-services/nutrition-for-fertility/"
 ---
@@ -12,10 +12,8 @@ wpUrl: "https://www.katridout.com.au/our-services/nutrition-for-fertility/"
 ## The right nutrition can help prepare your body for pregnancy
 
 ### Nutrition support before conception, for women and men
-I’m Katrina Ridout, an Accredited Practising Dietitian (APD). I see women, men and couples who are planning a pregnancy, in person in Milton, Brisbane, and by telehealth Australia-wide.
-If you’re in the preconception or planning stage, evidence-based nutrition that is personalised to you is one practical way to prepare for pregnancy.
-I work alongside your GP, obstetrician, fertility specialist and other health professionals to help women and couples improve their nutrition before conception.
-Every day, I support mums- and dads-to-be with tailored nutrition plans designed to prepare the body for conception, pregnancy and beyond. Whether you are trying naturally, preparing for treatment, or starting again after loss, I can help with eating patterns, supplements and the practical side.
+I’m Katrina Ridout, an Accredited Practising Dietitian (APD) and fertility dietitian in Milton, Brisbane. I see women, men and couples who are planning a pregnancy, in person at Milton Village Medical and by telehealth Australia-wide.
+Whether you are trying naturally, preparing for treatment, or starting again after loss, I can help with eating patterns, supplements and the practical side. The plan is personalised to you, and I work alongside your GP, obstetrician, fertility specialist and other health professionals.
 
 ### Nutrition expertise backed by evidence-based research
 The nutritional support I provide is grounded in the latest clinical research, so you can feel confident you’re receiving advice you can trust. Alongside personalised guidance, I offer fertility meal plans, recipes, education and practical strategies to help you prepare for pregnancy.
@@ -37,8 +35,19 @@ Book a free 15-minute call with Kat and bring your concerns. She will listen, as
 - [Can a male fertility dietitian improve sperm health before conception?](/blogs/male-fertility-dietitian-sperm-health/)
 - [What does a fertility dietitian do, and when should you see one?](/blogs/what-does-a-fertility-dietitian-do/)
 - [What nutrition changes help with fertility over 35?](/blogs/nutrition-changes-fertility-over-35/)
+- [How to choose a fertility dietitian in Brisbane](/blogs/how-to-choose-a-fertility-dietitian-brisbane/)
+- [IVF diet plan: what to eat before, during and after your cycle](/blogs/ivf-diet-plan/)
+- [Endometriosis, diet and fertility](/blogs/endometriosis-diet-fertility/)
 
 ## Frequently Asked Questions
+
+### Who can I see in Brisbane for fertility nutrition?
+
+Katrina Ridout, Accredited Practising Dietitian, sees women, men and couples who are planning a pregnancy, in person at Milton Village Medical in Milton, Brisbane, and by telehealth anywhere in Australia. You can book directly, and the first step is a free 15-minute phone call. Kat provides nutrition assessment and advice alongside your GP or fertility specialist.
+
+### What happens at the first fertility consultation?
+
+The first consultation is 75 minutes, in person or by telehealth. Kat goes through your medical, cycle and diet history, your blood results and your current supplements, and you set goals together. Your written plan follows within 2 business days. Everybody responds differently, so the plan is revised at your review consultations.
 
 ### When should I see a fertility dietitian?
 
