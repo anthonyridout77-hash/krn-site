@@ -2,7 +2,7 @@
 title: "Understanding Preeclampsia & Diet Tips from Brisbane Dietitian"
 description: "Learn how to manage preeclampsia with balanced nutrition. Brisbane dietitian Katrina Ridout shares key diet tips for a healthy pregnancy."
 date: "2025-10-14"
-updated: "2026-10-06"
+updated: "2026-12-23"
 categories:
   - "Latest News & Information"
 image: "/images/wp/2025/10/shutterstock_2443815135-1.jpg"
@@ -11,9 +11,9 @@ wpId: "3879"
 wpUrl: "https://www.katridout.com.au/blogs/understanding-preeclampsia-diet-tips-from-brisbane-dietitian/"
 ---
 
-Preeclampsia is a pregnancy complication characterised by high blood pressure and signs of damage to other organ systems, often the kidneys. It typically occurs after 20 weeks of pregnancy and can pose serious risks to both the mother and baby if not managed properly. Understanding preeclampsia and adopting appropriate lifestyle and dietary strategies is essential for expectant mothers.
+Preeclampsia is a pregnancy complication characterised by high blood pressure and signs of damage to other organ systems, often the kidneys. It typically occurs after 20 weeks of pregnancy and can pose serious risks to both the mother and baby if not managed properly. It needs medical care, and diet cannot treat it.
 
-Katrina Ridout, an Accredited Practising Dietitian & Nutritionist, emphasises that diet plays a significant role in supporting maternal health during pregnancy, especially when managing conditions like preeclampsia.
+Katrina Ridout, an Accredited Practising Dietitian & Nutritionist, helps women eat well in pregnancy. Preeclampsia itself is diagnosed and treated by your medical team.
 
 ## What is Preeclampsia?
 
@@ -21,7 +21,7 @@ Preeclampsia involves a sudden increase in blood pressure, which can lead to com
 
 ## The Role of Diet in Managing Preeclampsia
 
-While there is no single food or diet that can cure preeclampsia, maintaining balanced nutrition can support overall pregnancy health and may help reduce complications. Pregnant women should focus on wholesome, nutrient-rich foods and avoid certain items that can exacerbate symptoms.
+While there is no single food or diet that can cure preeclampsia, eating well supports your overall pregnancy health. Severe headache, changes in your vision, pain under your ribs or sudden swelling need urgent medical care: call your midwife, maternity unit or doctor straight away.
 
 Recipes and lists only go so far. If you would like a plan built around your pregnancy, your appetite and your week, book a free 15-minute call with Kat Ridout, Accredited Practising Dietitian.
 
@@ -29,9 +29,13 @@ Recipes and lists only go so far. If you would like a plan built around your pre
 
 ## Nutritional Focus Areas
 
-#### Balanced Sodium Intake
+#### Salt
 
-Controlling salt intake is often recommended to manage blood pressure. However, completely eliminating sodium is not advised during pregnancy. Katrina Ridout suggests moderation, using natural herbs and spices to enhance flavour instead of excessive salt.
+You do not need a low-salt diet to prevent preeclampsia. The [Australian and New Zealand guideline](https://www.somanz.org/content/uploads/2024/01/Executive-Summary-of-Recommendations-SOMANZ-HIPG-2023.pdf) (SOMANZ, 2023) does not recommend restricting salt for this. Everyday healthy eating is enough unless your doctor tells you otherwise.
+
+#### Calcium
+
+The same guideline strongly recommends a calcium supplement in pregnancy for women who get less than 1 g of calcium a day from food. Dairy, calcium-fortified soy milk, tofu set with calcium and tinned fish with bones are good sources. Ask your dietitian, GP or midwife to check your intake before you start a supplement. Women at high risk are also offered low-dose aspirin, which must be prescribed and started early, so raise it at your first antenatal visit.
 
 #### Rich in Antioxidants and Fibre
 
@@ -43,15 +47,15 @@ Protein supports foetal growth and repair of body tissues. Lean meats, dairy, nu
 
 #### Hydration
 
-Staying well-hydrated is important, as dehydration can worsen blood pressure. Drinking plenty of water throughout the day is encouraged.
+Drink water regularly through the day, unless your medical team has asked you to limit fluids.
 
 ## Dietary Approaches by Katrina Ridout
 
-As a dietitian Brisbane trusts for pregnancy nutrition, Katrina Ridout provides practical guidance on managing diet with preeclampsia:
+Katrina Ridout helps with everyday eating in pregnancy, alongside your medical team:
 
 * Emphasising pregnancy dishes that incorporate fresh vegetables, lean proteins, and wholegrains.
-* Offering nutritious recipes for pregnancy designed to support both mother and baby while keeping blood pressure stable.
-* Advising on things you can’t eat while pregnant, including excessive caffeine, unpasteurised dairy, and processed foods high in salt and sugar.
+* Offering nutritious recipes for pregnancy that suit you and your family.
+* Advising on things you can’t eat while pregnant, including excessive caffeine, unpasteurised dairy.
 
 Katrina also highlights the importance of listening to your body, especially during times of being hormonal when pregnant, which can affect appetite and food preferences. Working with an Accredited Practising Dietitian & Nutritionist can help tailor meal plans that meet both nutritional needs and personal comfort.
 

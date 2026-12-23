@@ -3,7 +3,7 @@ title: "Gestational Diabetes Dietitian"
 seoTitle: "Gestational Diabetes Dietitian Brisbane | Telehealth"
 description: "Gestational diabetes dietitian Kat Ridout, APD, working alongside your obstetric team. Milton, Brisbane, or telehealth anywhere in Australia."
 date: "2025-08-01"
-updated: "2026-11-25"
+updated: "2026-12-23"
 wpId: "464"
 wpUrl: "https://www.katridout.com.au/our-services/pregnancy-nutrition-and-dietetics/gestational-diabetes/"
 parent: "415"
@@ -75,7 +75,7 @@ No referral is needed to book with Kat privately. A Medicare rebate may apply wi
 
 ### How common is gestational diabetes?
 
-Gestational diabetes mellitus (GDM) is relatively common, affecting around 1 in 6 pregnancies in Australia. The likelihood of developing it can vary depending on factors such as age, ethnicity and existing health conditions. Because of this, all women are recommended to be screened for GDM between 24 and 28 weeks of pregnancy. Early detection means it can be managed well, helping to keep both you and your baby healthy.
+Gestational diabetes mellitus (GDM) is relatively common, affecting around 1 in 6 women who gave birth in Australia in 2023 (17%, [Australian Institute of Health and Welfare](https://www.aihw.gov.au/reports/mothers-babies/australias-mothers-babies/contents/antenatal-period/diabetes-during-pregnancy)). The likelihood of developing it can vary depending on factors such as age, ethnicity and existing health conditions. Because of this, all women are recommended to be screened for GDM between 24 and 28 weeks of pregnancy. Early detection means it can be managed well, helping to keep both you and your baby healthy.
 
 ### What are the potential complications of gestational diabetes for both the mother and the baby?
 

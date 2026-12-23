@@ -1,9 +1,9 @@
 ---
 title: "Hormones and Pregnancy"
-seoTitle: "Hormone and Fertility Dietitian Brisbane and Telehealth"
-description: "Understand how nutrition supports hormonal balance during pregnancy. Kat Ridout offers dietetic care for Brisbane mums and mums-to-be."
+seoTitle: "Hormones in Pregnancy: Dietitian Brisbane and Telehealth"
+description: "Nutrition for hormone changes in pregnancy with Kat Ridout, Accredited Practising Dietitian. Milton, Brisbane, or telehealth Australia-wide."
 date: "2025-08-01"
-updated: "2026-10-05"
+updated: "2026-12-23"
 wpId: "476"
 wpUrl: "https://www.katridout.com.au/our-services/pregnancy-nutrition-and-dietetics/hormones-pregnancy/"
 parent: "415"
@@ -12,11 +12,11 @@ parent: "415"
 
 ## Stay well balanced and take care of your body during pregnancy.
 
-Pregnancy nutrition specialist Brisbane
+Katrina Ridout is an Accredited Practising Dietitian (APD) who helps women eat well through the hormone changes of pregnancy, in person in Milton, Brisbane, and by telehealth Australia-wide.
 
 ## Guiding you through the hormonal ups and downs of pregnancy
 
-There are many factors that can influence your ability to conceive and nurture a healthy pregnancy. Your body is most fertile when your hormones are in balance and you are caring for your overall health. Building supportive daily habits around nutrition, movement, sleep and self-care can make a big difference in helping your body feel prepared for pregnancy.
+There are many factors that can influence your ability to conceive and nurture a healthy pregnancy. Building supportive daily habits around nutrition, movement, sleep and self-care can make a big difference in helping your body feel prepared for pregnancy.
 
 I am here to help you find and maintain the right balance throughout your pregnancy journey. Together, we will prepare your mind and body while I guide and support you with up-to-date nutrition and health advice to help you adapt to the many changes pregnancy brings. Even small adjustments to your diet and lifestyle can make a big difference in how well you feel and how smoothly you navigate the ups and downs of pregnancy.
 
@@ -27,12 +27,16 @@ The hormonal changes that come with pregnancy can be surprising.
 - Affect their mood
 - Aid in fetal development
 - Alter how the body reacts to physical activity
-- Create the “pregnancy glow”The two main hormones that increase during pregnancy are estrogen and progesterone.
+- Create the “pregnancy glow”
+
+The two main hormones that increase during pregnancy are estrogen and progesterone.
 Estrogen levels increase during pregnancy to help the uterus and placenta:
 
 - Transfer nutrients
 - Support the baby’s development and maturing
-- Improve the formation of blood vesselsProgesterone levels increase during pregnancy to:
+- Improve the formation of blood vessels
+
+Progesterone levels increase during pregnancy to:
 
 - Aid the laxity of ligaments and joints throughout the body
 - Aid internal structures (such as the uterus) to expand in size
@@ -55,22 +59,24 @@ Rising hCG and oestrogen are linked with morning sickness, which can happen at a
 - Plain, dry or cold foods such as crackers, toast, rice cakes, fruit and yoghurt
 - Ginger in tea, biscuits or lollies
 - Sipping fluids between meals rather than with them
-- Taking your prenatal supplement with food or at night if it makes you queasyIf you cannot keep fluids down, are losing weight or feel dizzy, please see your GP or midwife promptly, as this may be hyperemesis gravidarum and needs medical care.
+- Taking your prenatal supplement with food or at night if it makes you queasy
+
+If you cannot keep fluids down, are losing weight or feel dizzy, please see your GP or midwife promptly, as this may be hyperemesis gravidarum and needs medical care.
 
 ### Heartburn, bloating and constipation
 Progesterone relaxes smooth muscle throughout the body, which slows digestion and loosens the valve at the top of the stomach. Eating smaller meals, staying upright for an hour after eating, limiting very rich or spicy meals at night, and building up fibre slowly alongside plenty of water can all help.
 
 ### Blood glucose, hunger and cravings
-From the second trimester, placental hormones make the body more resistant to insulin so more glucose reaches your baby. For some women this leads to gestational diabetes, which is screened for at 24 to 28 weeks. Pairing carbohydrate foods with protein, choosing wholegrains and spreading carbohydrate across the day help keep energy steadier. Read more in Gestational diabetes: just diagnosed, what now? (/blogs/gestational-diabetes-just-diagnosed-what-now/)
+From the second trimester, placental hormones make the body more resistant to insulin so more glucose reaches your baby. For some women this leads to gestational diabetes, which is screened for at 24 to 28 weeks. Pairing carbohydrate foods with protein, choosing wholegrains and spreading carbohydrate across the day help keep energy steadier. Read more in [Gestational diabetes: just diagnosed, what now?](/blogs/gestational-diabetes-just-diagnosed-what-now/)
 
 ### Thyroid hormones and iodine
 Your thyroid works harder in pregnancy, and your baby relies on your thyroid hormone for brain development. Australian guidelines recommend a daily 150 microgram iodine supplement for women who are pregnant, breastfeeding or trying to conceive. If you have a thyroid condition, check with your doctor before starting iodine.
 
 ### Mood, sleep and energy
-Tiredness and mood changes are common as hormones shift. Low iron, vitamin B12 or vitamin D can add to fatigue, so it is worth checking your blood results. Regular meals, enough protein, omega-3 rich foods such as oily fish (two to three serves a week of low-mercury fish) and good hydration all support steadier energy. See Iron in pregnancy (/blogs/iron-in-pregnancy-tired-before-anaemia/).
+Tiredness and mood changes are common as hormones shift. Low iron, vitamin B12 or vitamin D can add to fatigue, so it is worth checking your blood results. Regular meals, enough protein, omega-3 rich foods such as oily fish (two to three serves a week of low-mercury fish) and good hydration all support steadier energy. See [Iron in pregnancy](/blogs/iron-in-pregnancy-tired-before-anaemia/).
 
 ### How can Katrina Ridout Nutrition help balance my hormones?
-I specialise in identifying the nutrients and strategies your body needs through each stage of pregnancy. Through one-on-one consultations, I will create a personalised nutrition plan and give you practical strategies to help you manage hormonal symptoms and support your wellbeing.
+I help you work out which nutrients and strategies matter at each stage of pregnancy. Through one-on-one consultations, I will create a personalised nutrition plan and give you practical strategies to help you manage hormonal symptoms and support your wellbeing.
 Your consultation includes:
 
 - A 75-minute initial consult reviewing your symptoms, medical history, blood results and current eating
@@ -78,7 +84,9 @@ Your consultation includes:
 - A written nutrition plan and resources within 2 business days
 - Follow-up reviews to adjust the plan as your pregnancy progresses
 - In person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064, or by telehealth anywhere in Australia
-- Medicare rebates for eligible patients on a GP Chronic Condition Management Plan, and most private health extrasNutrition works alongside the care of your GP, obstetrician or midwife, never instead of it.
+- A Medicare rebate may apply with a GP Chronic Condition Management Plan referral, and many private health extras policies cover dietitians
+
+Nutrition works alongside the care of your GP, obstetrician or midwife, never instead of it.
 If you are ready to feel confident and cared for during your pregnancy, I would love to support you on your journey.
 
 ### Not sure where to start?

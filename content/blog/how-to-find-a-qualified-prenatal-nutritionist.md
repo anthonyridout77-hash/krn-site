@@ -1,6 +1,6 @@
 ---
 title: "How do I find a qualified prenatal nutritionist near me?"
-description: "In Australia, look for an Accredited Practising Dietitian (APD) who specialises in pregnancy. How to check credentials, what to ask, and Medicare rebates."
+description: "In Australia, look for an Accredited Practising Dietitian (APD) who works with pregnancy. How to check credentials, what to ask, and Medicare rebates."
 seoTitle: "Find a Qualified Prenatal Nutritionist in Australia"
 date: "2026-09-25"
 updated: "2026-11-16"
@@ -12,7 +12,7 @@ wpId: "4901"
 wpUrl: "https://www.katridout.com.au/blogs/how-to-find-a-qualified-prenatal-nutritionist/"
 ---
 
-**Quick answer:** In Australia, look for an **Accredited Practising Dietitian (APD)** who specialises in pregnancy. “Nutritionist” isn’t a protected title, so anyone can use it. APD is the credential Medicare, the DVA and private health funds recognise. Search the Dietitians Australia “Find an Accredited Practising Dietitian” directory by postcode and filter for pregnancy or women’s health. Telehealth means you can see a specialist anywhere in Australia.
+**Quick answer:** In Australia, look for an **Accredited Practising Dietitian (APD)** who works with pregnancy every week. “Nutritionist” isn’t a protected title, so anyone can use it. APD is the credential Medicare, the DVA and private health funds recognise. Search the Dietitians Australia “Find an Accredited Practising Dietitian” directory by postcode and filter for pregnancy or women’s health. Telehealth means you can see a specialist anywhere in Australia.
 
 *By Katrina Ridout, Accredited Practising Dietitian (APD), Brisbane. Reviewed September 2026.*
 

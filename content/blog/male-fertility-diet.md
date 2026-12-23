@@ -1,8 +1,8 @@
 ---
-title: "Male Fertility Diet: What Men Can Eat to Improve Their Fertility"
+title: "Male Fertility Diet: What Men Can Eat When Trying to Conceive"
 description: "Male fertility and diet: what the evidence says about eating patterns, zinc, CoQ10, omega-3s and lycopene, from Brisbane dietitian Kat Ridout, APD."
 date: "2026-06-16"
-updated: "2026-11-10"
+updated: "2026-12-23"
 categories:
   - "Male Fertility"
 image: "/images/wp/2026/06/male-fertility-couple-cooking.jpg"
@@ -11,7 +11,7 @@ wpId: "4082"
 wpUrl: "https://www.katridout.com.au/blogs/male-fertility-diet/"
 ---
 
-When couples have difficulty conceiving, attention often focuses on the woman. But male factor infertility contributes to approximately 40–50% of all cases — and nutrition plays a significant role in sperm health that’s frequently overlooked.
+When couples have difficulty conceiving, attention often focuses on the woman. But male factor infertility contributes to approximately 40–50% of all cases — and men’s nutrition is often left out of the conversation.
 
 As a fertility dietitian, I work with both partners. Here’s what the research says about how diet affects male fertility — and what men can do about it.
 
@@ -24,7 +24,7 @@ Sperm take approximately 72–90 days to develop (spermatogenesis). During this 
 * **Sperm morphology** — the shape and structure of sperm
 * **DNA fragmentation** — the integrity of the genetic material sperm carry
 
-High sperm DNA fragmentation in particular is associated with reduced fertilisation rates, lower embryo quality, and higher miscarriage rates — even when other semen parameters appear normal. Antioxidant nutrition is one of the most evidence-supported strategies for reducing DNA fragmentation.
+High sperm DNA fragmentation in particular is associated with reduced fertilisation rates, lower embryo quality, and higher miscarriage rates — even when other semen parameters appear normal. Fruit, vegetables, nuts and legumes supply antioxidants. Supplements are less certain: a 2022 [Cochrane review](https://www.cochrane.org/evidence/CD007411_antioxidants-male-subfertility) of antioxidants for men with subfertility found the evidence inconclusive, with very low certainty for live birth.
 
 ![Plates of fresh fruit and nuts on a table](/images/wp/2026/07/krn-male-fertility-diet-body1-v2.jpg)
 
@@ -36,16 +36,16 @@ Sperm are exceptionally vulnerable to oxidative stress. Unlike most cells, matur
 
 Key antioxidants for male fertility:
 
-* **Zinc** — Essential for testosterone production, sperm maturation, and DNA synthesis. Australia’s most commonly under-consumed fertility mineral in men. Found in oysters, red meat, pumpkin seeds, and legumes.
+* **Zinc** — Essential for testosterone production, sperm maturation, and DNA synthesis. Found in oysters, red meat, pumpkin seeds, and legumes.
 * **Selenium** — Required for a specific antioxidant enzyme (GPx5) that protects sperm during epididymal transit. Found in Brazil nuts (just 2 per day provides adequate selenium), fish, and eggs.
-* **Vitamin C** — Water-soluble antioxidant abundant in seminal fluid. Shown to reduce DNA fragmentation in multiple studies. Found in citrus, capsicum, broccoli, and kiwi.
+* **Vitamin C** — Water-soluble antioxidant abundant in seminal fluid. Found in citrus, capsicum, broccoli, and kiwi.
 * **Vitamin E** — Fat-soluble antioxidant that protects sperm cell membranes. Often works synergistically with vitamin C. Found in nuts, seeds, and avocado.
-* **Lycopene** — The carotenoid that gives tomatoes their red colour; consistently associated with improved sperm concentration and motility. Best absorbed from cooked tomatoes with a fat source (e.g. tomato paste in olive oil).
-* **Coenzyme Q10 (CoQ10)** — Mitochondrial antioxidant essential for sperm motility (flagellar energy production). Multiple RCTs show improvements in motility and concentration with 200–300mg/day supplementation.
+* **Lycopene** — The carotenoid that gives tomatoes their red colour. Best absorbed from cooked tomatoes with a fat source (e.g. tomato paste in olive oil).
+* **Coenzyme Q10 (CoQ10)** — Studied in small trials for sperm movement, without clear evidence that it leads to more pregnancies.
 
 ## Omega-3 Fatty Acids and Sperm Structure
 
-DHA (docosahexaenoic acid) is the dominant fatty acid in the sperm head, where it’s essential for membrane fluidity and the acrosome reaction (required for egg penetration). Men with poor sperm morphology tend to have lower DHA levels. Regular consumption of oily fish (salmon, sardines, mackerel) or a quality fish oil supplement (1–2g DHA+EPA daily) is recommended.
+DHA (docosahexaenoic acid) is the dominant fatty acid in the sperm head, where it’s essential for membrane fluidity and the acrosome reaction (required for egg penetration). Men with poor sperm morphology tend to have lower DHA levels. Regular consumption of oily fish (salmon, sardines, mackerel) is a good habit.
 
 ## Foods and Habits That Harm Sperm Quality
 
@@ -54,7 +54,6 @@ Just as important as what to eat is what to reduce or avoid:
 * **Ultra-processed foods** — High in trans fats and refined carbohydrates, associated with lower sperm concentration and motility
 * **Processed meats** — Bacon, salami, and deli meats are associated with reduced sperm morphology in multiple studies
 * **Alcohol** — Even moderate intake (>7 standard drinks/week) is associated with reduced testosterone and sperm parameters
-* **Excessive soy** — High isoflavone intake may have mild oestrogenic effects; occasional consumption is fine but daily large quantities aren’t ideal while trying to conceive
 * **Heat** — Scrotal temperature is critical for spermatogenesis; hot tubs, saunas, and tight underwear are associated with reduced sperm production
 
 ## The Male Fertility Diet: A Practical Summary
@@ -71,9 +70,9 @@ This is essentially a Mediterranean-style eating pattern — the same pattern sh
 
 ## Should Men Take Fertility Supplements?
 
-The short answer is yes — but the right ones, at the right doses, for long enough to have effect. Generic multivitamins are rarely sufficient. A fertility dietitian can assess your diet, review any relevant semen analysis results, and recommend a targeted supplement stack based on where your gaps are.
+Not automatically. The 2022 Cochrane review advises couples that the current evidence on antioxidant supplements is inconclusive. Food comes first.
 
-Common evidence-based supplements for male fertility include CoQ10, zinc, selenium, vitamin E, vitamin C, omega-3s, and folate. Most require at least 90 days of consistent use before showing measurable improvement in semen parameters.
+If you are already taking supplements, bring the list with you. Kat can go through it with you, your semen analysis results and your diet, alongside your GP or fertility specialist.
 
 ![Couple sharing a healthy meal together at home](/images/wp/2026/07/krn-male-fertility-diet-body2-v2.jpg)
 
@@ -81,7 +80,7 @@ Fertility is a team effort, and food is one of the kindest places to start toget
 
 ## When to See a Fertility Dietitian
 
-If you’ve received a semen analysis showing any abnormality — low count, poor motility, high DNA fragmentation, or abnormal morphology — a fertility dietitian can help you understand the nutritional factors that may be contributing and develop a targeted plan. Nutrition alone won’t overcome severe male factor infertility, but in many cases of mild-to-moderate impairment, it makes a clinically meaningful difference to outcomes.
+If you’ve received a semen analysis showing any abnormality — low count, poor motility, high DNA fragmentation, or abnormal morphology — a fertility dietitian can help you understand the nutritional factors that may be contributing and develop a targeted plan. Nutrition sits alongside medical care and cannot promise a result, so see your GP or fertility specialist about any abnormal result.
 
 Katrina Ridout is an Accredited Practising Dietitian based in Brisbane offering in-person consultations and telehealth appointments across Australia. She works with both individual patients and couples navigating fertility challenges.
 

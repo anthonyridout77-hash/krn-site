@@ -15,13 +15,13 @@ wpUrl: "https://www.katridout.com.au/our-services/nutrition-for-fertility/"
 I’m Katrina Ridout, an Accredited Practising Dietitian (APD) and fertility dietitian in Milton, Brisbane. I see women, men and couples who are planning a pregnancy, in person at Milton Village Medical and by telehealth Australia-wide.
 Whether you are trying naturally, preparing for treatment, or starting again after loss, I can help with eating patterns, supplements and the practical side. The plan is personalised to you, and I work alongside your GP, obstetrician, fertility specialist and other health professionals.
 
-### Nutrition expertise backed by evidence-based research
+### Nutrition advice based on evidence
 The nutritional support I provide is grounded in the latest clinical research, so you can feel confident you’re receiving advice you can trust. Alongside personalised guidance, I offer fertility meal plans, recipes, education and practical strategies to help you prepare for pregnancy.
-If you are underweight or living with an underlying health condition that may impact fertility, such as [PMOS (PCOS)](/our-services/prenatal-nutrition-and-dietetics/polycystic-ovary-syndrome/), [endometriosis](/our-services/prenatal-nutrition-and-dietetics/endometriosis/), adenomyosis, or autoimmune conditions like Coeliac or Crohn’s disease, I can help you manage your symptoms and prepare your body, eggs and sperm for conception. This can make a significant difference whether you are trying to conceive naturally or with the help of [IVF](/our-services/prenatal-nutrition-and-dietetics/ivf-nutrition/).
+If you are underweight or living with an underlying health condition that may impact fertility, such as [PMOS (PCOS)](/our-services/prenatal-nutrition-and-dietetics/polycystic-ovary-syndrome/), [endometriosis](/our-services/prenatal-nutrition-and-dietetics/endometriosis/), adenomyosis, or autoimmune conditions like Coeliac or Crohn’s disease, I can help with the nutrition side of your symptoms and with preparing for pregnancy. This applies whether you are trying to conceive naturally or with the help of [IVF](/our-services/prenatal-nutrition-and-dietetics/ivf-nutrition/).
 
 ### The fertility solution that’s tailored for you
 Every person and every couple is unique; shaped by different bodies, diets, medical histories, genetics, lifestyles and preferences. That’s why I provide personalised nutrition advice that is tailored specifically to you, built around your history, your bloods and your week.
-With more than 20 years of experience in both private practice and high-level research in fertility, pregnancy and early life nutrition, I specialise in helping women and couples optimise their nutrition to support conception and a healthy pregnancy. I also have extensive experience supporting those managing health conditions such as PMOS, endometriosis, diabetes, IBD, autoimmune conditions, disordered eating, rare genetic conditions, as well as challenges with egg and sperm quality, thin uterine lining and recurrent miscarriage.
+With more than 20 years of experience in both private practice and high-level research in fertility, pregnancy and early life nutrition, I help women and couples prepare for pregnancy with practical nutrition. I also have extensive experience supporting those managing health conditions such as PMOS, endometriosis, diabetes, IBD, autoimmune conditions, disordered eating, rare genetic conditions, as well as challenges with egg and sperm quality, thin uterine lining and recurrent miscarriage.
 There are a number of nutrients that matter before conception. Getting the right supplements started early, then building the eating pattern around them, is the core of the plan.
 If you’d like to learn more about how fertility nutrition can support you, I’d love to guide you. To start, book a free 15-minute call with the link below or the button at the top of this page, or phone 1300 640 104.
 
@@ -73,49 +73,47 @@ Yes to both. Kat works with women, men and couples, so you can attend on your ow
 
 ### Does caffeine affect fertility?
 
-High caffeine intake may affect hormone balance and reduce the chances of conception. Moderate consumption, however, is generally considered safe. Limiting caffeine to moderate levels while trying to conceive, and focusing instead on nutrient-rich foods, can help support fertility and healthy hormone levels.
+The evidence is mixed. A moderate intake of about 200 mg a day or less is a sensible limit while you are trying, and it matches the advice for pregnancy, so there is nothing to change once you conceive.
 
-### What is the best fertility diet?
+### Is there a fertility diet I should follow?
 
-A healthy, balanced diet can make a big difference to fertility for both men and women. Choosing mostly whole and minimally processed foods, plenty of plant-based options, healthy fats, lean proteins, iron-rich foods and low-glycaemic index carbohydrates can all support reproductive health.
+There is no single fertility diet. A Mediterranean-style pattern is a good starting point for both partners. Choosing mostly whole and minimally processed foods, plenty of plant-based options, healthy fats, lean proteins, iron-rich foods and low-glycaemic index carbohydrates can all support reproductive health.
 
-It’s also important to limit or avoid things that may reduce fertility, such as trans fats, excess caffeine, alcohol and smoking.
+Not smoking, avoiding alcohol and keeping caffeine moderate are worth doing too.
 
 Because every person’s needs are different, working with a healthcare provider or Accredited Practising Dietitian can help you create a personalised nutrition plan that supports your body and your fertility goals.
 
 ### What role does iron play in fertility?
 
-Iron is essential for ovulation and carrying oxygen to reproductive organs. Deficiency can disrupt cycles and increase the risk of infertility. Katrina Ridout, Accredited Practising Dietitian & Nutritionist in Brisbane, highlights that ensuring adequate iron intake from foods like lean meats, legumes, and leafy greens supports fertility and prepares the body for a healthy pregnancy.
+Your body needs iron to make red blood cells and carry oxygen. Low iron is common, especially with heavy periods, and is worth treating before pregnancy because your needs rise once you are pregnant. Your GP can check your levels. Lean red meat, legumes, tofu, eggs and iron-fortified cereals are good sources.
 
 ### How does vitamin D impact fertility?
 
-Vitamin D supports reproductive health by influencing hormone regulation and egg quality. Low levels may be linked to reduced fertility and complications during pregnancy.
+Some studies have linked low vitamin D with fertility outcomes, but it is not clear that taking extra helps if your level is adequate. Your GP can advise whether testing makes sense for you, for example if you get little sun or have darker skin.
 
 ### How do I plan balanced meals for fertility?
 
 Balanced meals should include lean protein, high-fibre whole grains, colourful vegetables, fruit, and healthy fats like avocado or nuts. Spacing meals regularly helps maintain steady blood sugar and hormone balance. Katrina Ridout works with couples and individuals to design practical, nutrient-rich meal plans that fit daily routines, ensuring all essential nutrients are covered to support fertility and overall wellbeing.
 
-### What are some foods that increase fertility?
+### Are there foods that increase fertility?
 
-A healthy, balanced diet is part of preparing for pregnancy for both men and women. Eating a wide variety of fruits and vegetables, wholegrains, lean proteins, healthy fats, iron-rich foods and low-glycaemic index carbohydrates can help reduce inflammation, support hormone balance and promote healthy egg and sperm production.
+A healthy, balanced diet is part of preparing for pregnancy for both men and women. Eating a wide variety of fruits and vegetables, wholegrains, lean proteins, healthy fats, iron-rich foods and low-glycaemic index carbohydrates covers the nutrients that matter before conception. No single food has been shown to increase fertility.
 
 Rather than relying on single “fertility foods,” the goal is to eat a variety of nutrient-dense foods that work together to support your reproductive health. If you are finding it difficult to conceive, working with a healthcare provider or Accredited Practising Dietitian can help you develop a personalised plan for your situation.
 
 ### How does folate (folic acid) impact fertility?
 
-Folate (or folic acid) is one of the most important nutrients for fertility. It supports DNA synthesis and cell division, which are vital for the development of healthy eggs and sperm. Adequate folate levels also help regulate hormones, support regular ovulation, contribute to sperm health and may reduce the risk of miscarriage. Once pregnancy occurs, folate plays a key role in preventing neural tube defects in early development.
+Folic acid matters most for your baby rather than for falling pregnant. Taken before and in early pregnancy, it lowers the risk of neural tube defects such as spina bifida, which is why RANZCOG advises starting at least four weeks before you try.
 
-Folate is found naturally in foods such as leafy greens, legumes and fortified cereals, but supplementation is usually recommended for women trying to conceive to ensure optimal levels. Working with a healthcare provider, such as Kat Ridout, can help you determine the right dosage to best support your reproductive health and fertility journey.
+Folate is found naturally in foods such as leafy greens, legumes and fortified cereals, but supplementation is recommended for women trying to conceive. Working with a healthcare provider, such as Kat Ridout, can help you determine the right dosage to best support your reproductive health and fertility journey.
 
-### How much does obesity affect female fertility?
+### Does my weight affect my fertility?
 
-Carrying excess weight can have an impact on female fertility. It may lead to hormonal imbalances, affect egg quality, reduce the body’s response to fertility treatments, and increase the risk of pregnancy complications. These factors can make it harder to conceive, but there is good news — where weight is a factor, gradual change through healthy eating and regular movement can help, and it is offered, never assumed.
-
-Working with a healthcare provider or a Accredited Practising Dietitian can help you create a safe, personalised plan that suits you.
+It can, at both ends of the range, and so can many things that have nothing to do with weight. If weight is something you or your clinic want to work on, Kat can help you do that gradually and without strict dieting. If it is not, she works with you on eating well for pregnancy without a weight goal. It is offered, never assumed.
 
 ### What are the most important nutrients for fertility?
 
-Key nutrients include folate, zinc, iron, omega-3 fatty acids, vitamin D, and antioxidants. These support hormone regulation, egg quality, and sperm function. For example, folate reduces the risk of early pregnancy complications, while zinc helps sperm production. Katrina Ridout highlights the importance of meeting these needs through balanced meals or supplements where necessary, helping both women and men prepare their bodies for conception.
+Key nutrients include folate, zinc, iron, omega-3 fatty acids, vitamin D, and antioxidants. These are part of a varied diet for both partners. For example, folic acid lowers the risk of neural tube defects. Katrina Ridout highlights the importance of meeting these needs through balanced meals or supplements where necessary, helping both women and men prepare their bodies for conception.
 
 ### How does nutrition affect fertility in women and men?
 
@@ -123,27 +121,18 @@ Nutrition plays a key role in hormone balance, egg and sperm quality, and overal
 
 ### Is there a connection between gut health and fertility?
 
-Yes, gut health can play an important role in fertility. A healthy gut microbiome helps regulate hormones, support nutrient absorption and reduce inflammation — all of which are important for reproductive health. Poor gut health, on the other hand, can contribute to imbalances that affect ovulation, egg and sperm quality, and even the ability of an embryo to implant.
-
-Looking after your gut through a balanced diet rich in fibre, probiotics, prebiotics and whole foods can help support both fertility and overall wellbeing. If you’re trying to conceive, working with a dietitian can give you personalised strategies for your gut health and overall nutrition.
+Researchers are studying this, but it is early days and there is no gut test or probiotic proven to help you conceive. Eating enough fibre and a variety of plant foods is good for your gut and your general health. There is more in [Gut health and fertility](/blogs/gut-health-fertility-nutrition/).
 
 ### Are there specific foods to avoid when trying to conceive?
 
-Yes, certain foods should be avoided or limited when trying to conceive to support optimal fertility and reproductive health:
+Only a few things matter for most people:
 
-Saturated Fats: Found in many processed and fried foods, saturated fats can disrupt hormone levels and negatively impact fertility. Opt for healthier fats, such as those found in avocados, nuts, and olive oil.
+- Alcohol: the NHMRC advises women who are planning a pregnancy not to drink.
 
-Excessive Sugar: High sugar intake can lead to insulin resistance and hormonal imbalances, affecting ovulation and sperm health. Limit sugary snacks and beverages, and focus on whole, unprocessed foods.
+- Fish higher in mercury: limit shark (flake), swordfish and marlin, and choose fish such as salmon, sardines and trout instead. See [Food Standards Australia New Zealand](https://www.foodstandards.gov.au/consumer/chemicals/mercury) for how often.
 
-High-Mercury Fish: Fish such as sharks, swordfish, and king mackerel contain high levels of mercury, which can affect foetal development and overall fertility. Opt for lower-mercury options like salmon, sardines, and trout.
+- Caffeine: keep to about 200 mg a day or less.
 
-Excessive Caffeine: High caffeine consumption can negatively impact fertility by affecting hormone levels and ovulation. Limit intake to under 200mg per day.
+- Highly processed foods: enjoy them occasionally rather than every day, so there is room for vegetables, wholegrains, legumes, fish, nuts and olive oil.
 
-Alcohol: Excessive alcohol consumption can interfere with hormone balance, ovulation, and sperm quality. It is advisable to reduce or eliminate alcohol intake when trying to conceive.
-
-Processed Meats: Linked to reduced sperm quality and potential negative effects on overall fertility, it’s best to limit processed meats such as bacon, sausages, and deli meats.
-
-Artificial Sweeteners: Some studies suggest that artificial sweeteners may affect hormone levels and fertility, so consider reducing their use and opting for natural sweeteners in moderation.
-
-Focusing on a balanced diet rich in fruits, vegetables, whole grains, lean proteins, and healthy fats can help support fertility and overall health.
-
+You do not need to cut out sugar, sweeteners or whole food groups to prepare for pregnancy. If a long list of rules is making eating stressful, bring it to your free call and Kat can help you work out what is worth keeping.

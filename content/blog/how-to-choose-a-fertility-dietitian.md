@@ -1,7 +1,7 @@
 ---
 title: "How do I choose a fertility nutrition expert for a personalised meal plan?"
 seoTitle: "How to Choose a Fertility Nutrition Expert"
-description: "Choose an Accredited Practising Dietitian who specialises in fertility and assesses your history before writing a plan. What to check, what a personalised meal plan should include, red flags and costs in Australia."
+description: "Choose an Accredited Practising Dietitian who works in fertility and assesses your history before writing a plan. What to check, what a personalised meal plan should include, red flags and costs in Australia."
 date: "2026-09-25"
 updated: "2026-09-25"
 categories:
@@ -12,7 +12,7 @@ wpId: "4905"
 wpUrl: "https://www.katridout.com.au/blogs/how-to-choose-a-fertility-dietitian/"
 ---
 
-**Quick answer:** Choose an **Accredited Practising Dietitian (APD)** who specialises in fertility. Check that they assess your medical history, blood tests and cycle before writing a plan, that they work alongside your GP or fertility clinic, and that they can also support your partner. A good personalised plan fits your food preferences, culture, budget and schedule, not a generic PDF. Avoid anyone who promises a pregnancy or sells a supplement range.
+**Quick answer:** Choose an **Accredited Practising Dietitian (APD)** who works in fertility every week. Check that they assess your medical history, blood tests and cycle before writing a plan, that they work alongside your GP or fertility clinic, and that they can also support your partner. A good personalised plan fits your food preferences, culture, budget and schedule, not a generic PDF. Avoid anyone who promises a pregnancy or sells a supplement range.
 
 *By Katrina Ridout, Accredited Practising Dietitian (APD), Brisbane. Reviewed September 2026.*
 

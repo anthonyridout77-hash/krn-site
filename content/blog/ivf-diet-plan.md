@@ -2,7 +2,7 @@
 title: "IVF Diet Plan: What to Eat Before, During, and After Your Cycle"
 description: "What to eat before, during and after an IVF cycle, and what the evidence says about supplements, from Brisbane fertility dietitian Kat Ridout, APD."
 date: "2026-06-16"
-updated: "2026-10-04"
+updated: "2026-12-23"
 categories:
   - "Fertility & IVF"
 image: "/images/wp/2026/06/ivf-diet-pregnant-vegetable-salad.jpg"
@@ -11,13 +11,13 @@ wpId: "4087"
 wpUrl: "https://www.katridout.com.au/blogs/ivf-diet-plan/"
 ---
 
-Starting IVF is one of the most significant decisions a person can make. Most women preparing for IVF focus intensely on what their clinic recommends — which injections to take, when to have scans, what the protocol looks like. Nutrition is often an afterthought. But the evidence is clear: **what you eat in the 90 days before egg retrieval, and throughout your cycle, meaningfully influences the outcome.**
+Starting IVF is one of the most significant decisions a person can make. Most women preparing for IVF focus intensely on what their clinic recommends — which injections to take, when to have scans, what the protocol looks like. Nutrition is often an afterthought. **Eating well before and during your cycle supports your general health and prepares you for pregnancy, although no diet or supplement can promise a result.**
 
 This guide covers the nutritional priorities at each phase of an IVF cycle, based on current evidence and clinical experience as a [fertility dietitian](/our-services/nutrition-for-fertility/).
 
 ## The Foundation: What to Eat Before You Start IVF
 
-The 90 days before egg retrieval is the most critical nutritional window. This is the period during which the eggs that will be retrieved are developing (folliculogenesis), and the nutritional environment they develop in directly affects their quality.
+The three months or so before egg retrieval, while your eggs are maturing, is a practical time to get your eating and supplements in order.
 
 The **Mediterranean dietary pattern** is the most consistently evidence-supported eating style for IVF outcomes. Some observational research suggests that closely following a Mediterranean-style eating pattern may be associated with somewhat better IVF outcomes, such as clinical pregnancy and live birth rates, though the evidence in this area is still mixed and continues to develop. This pattern emphasises:
 
@@ -33,31 +33,31 @@ The **Mediterranean dietary pattern** is the most consistently evidence-supporte
 
 Building your plate from a variety of wholefoods covers many of the nutrients that matter during IVF.
 
-## Key Nutrients for IVF Success
+## Key Nutrients During IVF
 
-### Folate / Methylfolate
+### Folic acid
 
-Essential for DNA synthesis and cell division — both core processes in egg maturation and embryo development. Most IVF clinics recommend folate supplementation, but women with MTHFR gene variants should take methylfolate (5-MTHF) rather than folic acid. Start at least 3 months before egg retrieval. Food sources: dark leafy greens, legumes, avocado, eggs.
+Take a daily folic acid supplement of 0.4 to 0.8 mg for at least four weeks before you could become pregnant and for the first 12 weeks of pregnancy, as RANZCOG advises. It lowers the risk of neural tube defects. Some women need a higher dose prescribed by their doctor. Having an MTHFR gene variant is not a reason to avoid folic acid: the [CDC](https://www.cdc.gov/folic-acid/data-research/mthfr/index.html) says people with these variants can process it, and it is the only form of folate shown to help prevent neural tube defects. Food sources: dark leafy greens, legumes, avocado, eggs.
 
 ### CoQ10 (Coenzyme Q10)
 
-Mitochondrial antioxidant that supports cellular energy production in developing eggs. Multiple RCTs show CoQ10 supplementation (200–600mg/day) improves egg quality, fertilisation rates, and embryo quality in IVF — particularly in women over 35 and those with diminished ovarian reserve. Start supplementing at least 90 days before retrieval.
+CoQ10 is an antioxidant sold widely to women having IVF. Some small trials look promising, but a 2020 Cochrane review of antioxidants for women with subfertility rated the evidence low to very low quality. There is no Australian guideline dose, so talk to your clinic before taking it.
 
 ### Omega-3 Fatty Acids (DHA + EPA)
 
-DHA is a structural component of the egg cell membrane and is essential for the acrosome reaction during fertilisation. Higher DHA levels in follicular fluid are associated with better egg quality and embryo development. Aim for oily fish 2–3 times per week plus a fish oil supplement providing at least 1g DHA+EPA daily.
+Omega-3 fats are part of a Mediterranean-style pattern and matter in pregnancy too. Aim for low-mercury oily fish, such as salmon or sardines, two or three times a week. If you do not eat fish, ask your dietitian or clinic whether a supplement makes sense.
 
 ### Vitamin D
 
-Women with sufficient vitamin D levels (>75 nmol/L) have significantly higher clinical pregnancy rates in IVF than deficient women. Vitamin D receptors are expressed in ovarian cells, where they regulate follicular development and progesterone production. Have your levels tested — most women need more than the standard 1000 IU/day to achieve optimal levels.
+Some studies link low vitamin D with IVF outcomes, but it is not clear that supplements change the result if your level is adequate. Your clinic or GP can advise whether testing makes sense for you, for example if you get little sun, cover most of your skin or have darker skin, and what dose to take if you are low.
 
 ### Iron
 
-Adequate iron stores are essential for ovulation and early embryo development. IVF stimulation and egg retrieval place additional iron demands on the body. Have ferritin checked before starting — a ferritin below 30 μg/L warrants treatment before proceeding with IVF.
+Your iron needs rise in pregnancy, so it helps to start with good stores. Ask your GP or clinic whether your iron has been checked recently. If it is low, they will advise on treatment, and Kat can help you get more from food.
 
 ### Zinc and Selenium
 
-Zinc is critical for egg maturation and fertilisation; selenium is part of the antioxidant system protecting follicular fluid. Both are commonly suboptimal in Australian women. Found in oysters, red meat, Brazil nuts, and eggs.
+Most people can meet their needs from food. Good sources include red meat, seafood, eggs, legumes, nuts and seeds.
 
 If you are trying to conceive and want advice that fits your own situation, book a free 15-minute call with Kat Ridout, Accredited Practising Dietitian. Brisbane based, telehealth Australia-wide.
 
@@ -69,17 +69,17 @@ If you are preparing for a cycle, see how [IVF nutrition support with Kat](/our-
 
 During the stimulation phase (typically 10–14 days of injections), your ovaries are working hard to develop multiple follicles simultaneously. Priorities during this phase:
 
-* **Hydration** — critical for follicular development and to reduce risk of ovarian hyperstimulation syndrome (OHSS). Aim for 2–2.5L of water or clear fluids daily. If you’re at higher OHSS risk (women with PMOS (PCOS), high antral follicle count), your clinic may recommend electrolyte drinks.
-* **Adequate protein** — supports follicle development and helps maintain fluid balance. Aim for at least 1.2–1.5g per kg body weight daily. Include protein at every meal.
-* **Continue antioxidant foods** — colourful vegetables, berries, olive oil, oily fish. These continue to protect developing eggs from oxidative damage right up until retrieval.
-* **Avoid alcohol completely** — even moderate intake during stimulation has been associated with poorer egg quality and lower live birth rates.
+* **Hydration** — drink regularly through the day. If you’re at higher risk of ovarian hyperstimulation syndrome (OHSS) (women with PMOS (PCOS), high antral follicle count), follow your clinic’s advice on fluids.
+* **Protein at each meal** — for example eggs, fish, chicken, lean meat, tofu, legumes or yoghurt.
+* **Continue antioxidant foods** — colourful vegetables, berries, olive oil, oily fish.
+* **Avoid alcohol** — the NHMRC advises women who are planning a pregnancy not to drink.
 
 ## Nutrition Around Egg Retrieval
 
 You’ll typically fast from midnight before retrieval. Afterward, focus on:
 
 * **Protein and iron-rich foods** to support recovery
-* **High-sodium foods and electrolyte drinks** if at OHSS risk (to maintain fluid balance)
+* **Fluids as your clinic advises**, and call them straight away if you have bad bloating, pain, vomiting, breathlessness or pass little urine, as these can be signs of OHSS
 * **Anti-inflammatory foods** — ginger, turmeric, berries, leafy greens
 * **Avoid intense exercise and alcohol** in the recovery days
 
@@ -88,10 +88,9 @@ You’ll typically fast from midnight before retrieval. Afterward, focus on:
 The research on specific foods for implantation is less robust than for egg quality, but the following principles apply:
 
 * **Continue the Mediterranean pattern** — no need to change dramatically from what you’ve been doing
-* **Adequate protein** supports the hormonal environment needed for implantation
-* **Limit ultra-processed foods** — high processed food intake is associated with systemic inflammation that may impair implantation
-* **Selenium and zinc** — continue supplementing to support early embryo development
-* **Omega-3s** — continue; DHA in particular supports early embryonic development
+* **Protein at each meal**, as before
+* **Keep ultra-processed foods to occasional**
+* **Folic acid and iodine** — keep taking them
 * **Avoid raw or undercooked meat, raw fish, unpasteurised dairy** — standard food safety applies from transfer onward
 
 ## What About Pineapple Core After Transfer?
@@ -104,9 +103,9 @@ Telehealth appointments make it easy to get support wherever you are in Australi
 
 ## Starting IVF: When Should You See a Dietitian?
 
-Ideally 3–6 months before your first retrieval, so there’s time to address any nutritional deficiencies and optimise egg quality before the cycle begins. If your first cycle is imminent, a dietitian can still provide meaningful support for nutrition during stimulation, retrieval recovery, and the transfer phase.
+Ideally 3–6 months before your first retrieval, so there’s time to address any low iron or other gaps before the cycle begins. If your first cycle is imminent, a dietitian can still provide meaningful support for nutrition during stimulation, retrieval recovery, and the transfer phase.
 
-Katrina Ridout is an Accredited Practising Dietitian in Brisbane specialising in IVF nutrition support. She offers in-person consultations in Brisbane and telehealth appointments across Australia — including support during active IVF cycles.
+Katrina Ridout is an Accredited Practising Dietitian in Brisbane who supports women and couples through IVF. She offers in-person consultations in Brisbane and telehealth appointments across Australia — including support during active IVF cycles.
 
 [Book a consultation](/contact-us/) to develop your personalised IVF nutrition plan.
 

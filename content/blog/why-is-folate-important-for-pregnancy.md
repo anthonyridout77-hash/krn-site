@@ -50,7 +50,7 @@ Although folate deficiency is rare in many western countries such as Australia a
 
 Many women do not plan a pregnancy, so taking folic acid at least one month before, and three months after you become pregnant will reduce the chance of neural tube defects in your baby. It is recommended that all women and teen girls who could become pregnant consume 400mcg of folic acid daily from supplements or from fortified foods in addition to the folate they get from a healthy diet.
 
-Supplements containing methylfolate might be more effective than folic acid in women who have a certain mutation in a gene called MTHFR because their bodies can use this form more easily. It is always advisable to check with your doctor or dietitian prior to starting any supplementation to work out the best and safest supplement regime for you.
+You may see methylfolate promoted for women with an MTHFR gene variant. The [CDC](https://www.cdc.gov/folic-acid/data-research/mthfr/index.html) says people with these variants can process folic acid, and folic acid is the only form shown to help prevent neural tube defects. It is always advisable to check with your doctor or dietitian prior to starting any supplementation to work out the best and safest supplement regime for you.
 
 ### Important takeaways about folate
 

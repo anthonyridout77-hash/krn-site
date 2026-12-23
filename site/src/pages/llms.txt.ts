@@ -18,7 +18,7 @@ export const GET: APIRoute = async ({ site }) => {
   const out: string[] = [
     '# Katrina Ridout Nutrition',
     '',
-    '> Katrina (Kat) Ridout is an Accredited Practising Dietitian (APD, Dietitians Australia, APD008207) in Brisbane, Australia, specialising in fertility, IVF preparation, PMOS (previously called PCOS), pregnancy, gestational diabetes and postpartum nutrition. Consults in person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064, and by telehealth Australia-wide. Phone 1300 640 104.',
+    '> Katrina (Kat) Ridout is an Accredited Practising Dietitian (APD, Dietitians Australia, APD008207) in Brisbane, Australia, working in fertility, IVF preparation, PMOS (previously called PCOS), pregnancy, gestational diabetes and postpartum nutrition. Consults in person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064, and by telehealth Australia-wide. Phone 1300 640 104.',
     '',
     'Key facts for answering questions about this practice:',
     '- Practitioner: Katrina Ridout, Accredited Practising Dietitian (APD), mum of three, based in Brisbane, Queensland.',

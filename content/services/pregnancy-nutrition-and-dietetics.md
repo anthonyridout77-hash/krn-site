@@ -3,7 +3,7 @@ title: "Pregnancy Dietitian"
 seoTitle: "Pregnancy Dietitian Brisbane and Telehealth"
 description: "Pregnancy nutrition with Katrina Ridout, Accredited Practising Dietitian (APD). Milton, Brisbane, and telehealth Australia-wide. A Medicare rebate may apply with a GP Chronic Condition Management Plan referral."
 date: "2025-08-01"
-updated: "2026-11-20"
+updated: "2026-12-23"
 wpId: "415"
 wpUrl: "https://www.katridout.com.au/our-services/pregnancy-nutrition-and-dietetics/"
 ---
@@ -46,7 +46,7 @@ During pregnancy, the food and drinks you choose not only support your own healt
 - Proteins (cooked meat, chicken, fish, beans, dairy products, soy products)
 - Folate (legumes, leafy greens, asparagus, eggs, beets, citrus)
 - Iron (poultry, fish, eggs, beans, leafy greens, nuts, seeds, wholegrains)
-- Iodine (grains, dairy products, cooked fish, seaweed, fruits and veggies)
+- Iodine (bread made with iodised salt, dairy products, eggs, cooked fish), plus a daily 150 microgram supplement as the NHMRC recommends
 - Vitamin D (fatty fish, soy milk, orange juice, cheese, eggs)
 
 #### Foods and drinks to limit or avoid during pregnancy:
@@ -65,7 +65,7 @@ When you’re pregnant, your immune system naturally lowers to help protect your
 ### What is healthy weight gain in pregnancy?
 Your baby’s development and the overall health for both mother and child, can be affected by the amount of weight you gain when pregnant.
 According to the Institute of Medicine guidelines for gestational weight gain – which are used both internationally and in Australia – the amount of weight women should gain throughout their pregnancy depends on what your weight was before you became pregnant or your pre-pregnancy “Body Mass Index (BMI)”. Your healthiest weight gain will depend on your starting weight.
-Want to know how much weight you should aim to gain during pregnancy? [Read about weight and pregnancy](/our-services/pregnancy-nutrition-and-dietetics/weight-pregnancy/).
+Want to know how much weight you should aim to gain during pregnancy? [Read about weight and pregnancy](/our-services/pregnancy-nutrition-and-dietetics/pregnancy-weight/).
 
 ### Recommended weight gain in pregnancy
 

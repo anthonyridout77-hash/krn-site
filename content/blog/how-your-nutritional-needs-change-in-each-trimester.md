@@ -1,6 +1,6 @@
 ---
 title: "How Your Nutritional Needs Change in Each Trimester"
-description: "Learn how your nutrition needs evolve each trimester with expert advice from Katrina Ridout, accredited pregnancy nutritionist in Brisbane."
+description: "How your nutrition needs change in each trimester, from Katrina Ridout, Accredited Practising Dietitian, Brisbane."
 date: "2025-11-11"
 updated: "2026-10-04"
 categories:

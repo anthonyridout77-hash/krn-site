@@ -1,15 +1,16 @@
 ---
 title: "Specialty Diets During Pregnancy"
-description: "Expert support for vegetarian, vegan, or allergy-specific diets in pregnancy. Kat Ridout provides tailored nutrition plans for Brisbane mums."
+seoTitle: "Special Diets in Pregnancy: Dietitian Brisbane and Telehealth"
+description: "Vegetarian, vegan, gluten-free or allergy diets in pregnancy with Kat Ridout, APD. Milton, Brisbane, or telehealth Australia-wide."
 date: "2025-08-01"
-updated: "2026-10-05"
+updated: "2026-12-23"
 wpId: "499"
 wpUrl: "https://www.katridout.com.au/our-services/pregnancy-nutrition-and-dietetics/specialty-diets-during-pregnancy/"
 parent: "415"
 ---
 
 
-## Specialty Diets During Pregnancy
+Katrina Ridout is an Accredited Practising Dietitian (APD) who helps women on vegetarian, vegan, gluten-free, allergy and other special diets through pregnancy, in person in Milton, Brisbane, and by telehealth Australia-wide.
 
 What you eat in the months before and during pregnancy has a lasting impact on your baby’s growth and development, as well as your own health. If you have specific dietary needs, balancing your nutrition becomes even more important to support a healthy pregnancy and give your baby the best start in life.
 Eating a healthy, balanced diet is one of the best ways to optimise your baby’s development, but this can feel more challenging if you follow a speciality diet. Pregnancy is such an exciting time, but it can also feel overwhelming. Many mums worry about making the “right” choices and feel the weight of responsibility for their growing baby. That’s completely natural — and you don’t have to figure it out alone.
@@ -22,8 +23,7 @@ It’s about nourishment, not quantity. I can help you make it simple and practi
 
 ### How much energy do pregnant women need each day?
 Every woman’s energy needs in pregnancy are different. They depend on things like your activity level, stage of pregnancy, body composition and pre-pregnancy BMI.
-As a general guide, if you were at a healthy BMI before becoming pregnant, you’ll need somewhere between 9,200 kJ (2,200 calories) and 12,130 kJ (2,900 calories) each day while expecting.
-You don’t need any extra calories in the first trimester. In the second and third trimesters, you only need around an extra 1,250 kJ (300 calories) per day — roughly the same as adding a banana and a small tub of yoghurt.
+You don’t need extra energy in the first trimester. Australian nutrient reference values allow around 1,400 kJ extra a day in the second trimester and around 1,900 kJ extra a day in the third, which is roughly one or two extra nourishing snacks a day.
 
 ### What key nutrients do I need?
 When you are growing a baby, your body is working harder than ever and has increased nutritional needs. Eating well during pregnancy is essential, not only for your own health but also for your baby’s growth and development.
@@ -31,7 +31,7 @@ Some of the key nutrients to focus on include protein, folate, iron, iodine, vit
 
 #### Protein
 Protein is essential during pregnancy as it supports the growth of your baby’s tissues, vital organs and brain. It also helps your own body by supporting the healthy growth of breast and uterine tissue and by contributing to the increase in blood supply needed during pregnancy.
-Most pregnant women need around 75 to 100 grams of protein per day. This is about 2 to 3 servings of protein-rich foods. One serving is roughly the size of your palm (around 85 g).
+The Australian recommended intake is 60 g of protein a day in the second and third trimesters. Protein at each meal usually covers it.
 Good sources of protein include fully cooked fish or seafood, chicken, lean beef, lamb, pork, tofu, legumes and nuts.
 
 #### Folate
@@ -49,7 +49,7 @@ Iron from animal foods (such as lean red meat, chicken and fish) is absorbed eas
 #### Iodine
 Iodine is a key nutrient for your baby’s brain development. It helps your body produce thyroid hormones, which are essential for growth and development during pregnancy. If you don’t get enough iodine, it can increase your baby’s risk of developmental delays and thyroid problems.
 Marine foods and iodised salt are good sources, but it’s important not to increase your salt intake just to boost iodine levels. In Australia, most bread-making flours — including those used for gluten-free breads — are now fortified with iodine (with the exception of organic and some yeast-free breads).
-Other good food sources include seafood, seaweed, eggs, meat, dairy products and most commercially sold breads. Along with including iodine-rich foods in your diet, it is recommended that women planning a pregnancy, during pregnancy and while breastfeeding take a daily pregnancy multivitamin that contains 150 mcg of iodine.
+Other good food sources include seafood, eggs, meat, dairy products and most commercially sold breads. Along with including iodine-rich foods in your diet, it is recommended that women planning a pregnancy, during pregnancy and while breastfeeding take a daily pregnancy multivitamin that contains 150 mcg of iodine.
 
 #### Vitamin D
 Vitamin D is important for both your health and your baby’s development during pregnancy. It helps your baby’s bones and teeth form properly, while also supporting your own muscle strength and overall wellbeing. Low levels of vitamin D in pregnancy can sometimes cause muscle weakness and pain.
@@ -58,7 +58,9 @@ You may be more at risk of vitamin D deficiency if you:
 
 - Have darker skin
 - Cover most of your body with clothing
-- Spend most of your time indoorsIf you fall into one of these groups, it’s a good idea to speak with your GP. They can arrange a blood test to check your vitamin D levels and recommend a supplement if needed during pregnancy and breastfeeding.
+- Spend most of your time indoors
+
+If you fall into one of these groups, it’s a good idea to speak with your GP. They can arrange a blood test to check your vitamin D levels and recommend a supplement if needed during pregnancy and breastfeeding.
 
 #### Calcium
 Calcium plays an important role in pregnancy by helping to regulate fluids in your body and supporting the growth of your baby’s bones and teeth. During the third trimester, your baby’s need for calcium increases as their bones strengthen and develop. Amazingly, your body adapts by absorbing calcium more efficiently during pregnancy, which means your daily requirements don’t actually increase.
@@ -66,7 +68,7 @@ The recommended daily intake (RDI) for women remains the same during pregnancy a
 To meet your calcium needs, include foods such as milk, cheese, yoghurt, or calcium-fortified soy milk in your diet. These are excellent and reliable sources to help you and your baby stay healthy.
 
 #### Vitamin B6
-During pregnancy, your blood volume increases, which is why your body needs more vitamin B6. Low levels of this vitamin have been linked with complications such as pre-eclampsia, high blood pressure, severe nausea and vomiting, and it may also play a role in your baby’s brain development.
+During pregnancy, your blood volume increases, which is why your body needs more vitamin B6. It is involved in many body processes, and doctors sometimes suggest it for pregnancy nausea.
 The good news is that vitamin B6 is easy to get from a healthy, balanced diet. It is found in foods like fortified breakfast cereals, vegetables, fruits and meats — so most women can meet their needs without difficulty.
 
 ### Helping you with your special diet for pregnancy
@@ -74,8 +76,8 @@ No matter what type of speciality diet you follow, it’s still possible to get 
 I’m Katrina Ridout, an Accredited Practising Dietitian (APD) based in Brisbane. I can help you feel confident that your diet is supporting both you and your baby — before, during and after pregnancy.
 
 ### Pregnancy dietitian in Brisbane and by telehealth
-Katrina Ridout offers a range of nutritionist services in Brisbane, and virtually. Find out more about Kat’s range of services today (/our-services/dietitian/).
-To book an appointment with Kat Ridout, please call 1300 640 104 or get in touch on our website (/contact-us/).
+Katrina Ridout offers a range of nutritionist services in Brisbane, and virtually. Find out more about Kat’s [range of services](/our-services/).
+To book an appointment with Kat Ridout, please call 1300 640 104 or [get in touch](/contact-us/).
 
 ### Not sure where to start?
 Book a free 15-minute call with Kat and bring your concerns. She will listen, ask a few questions and explain how she could help, including what working together and an individualised plan could involve. You do not need to have it all worked out first. No preparation and no obligation.
@@ -87,15 +89,15 @@ Book a free 15-minute call with Kat and bring your concerns. She will listen, as
 
 Proper nutrition is crucial during pregnancy because it provides the necessary nutrients to support the growth and development of the fetus, as well as maintain the health of the mother. Here are some reasons why proper nutrition is important during pregnancy:
 
-● Fetal growth and development: The fetus requires a wide range of nutrients, such as protein, carbohydrates, healthy fats, vitamins, and minerals, for proper growth and development. Adequate nutrition during pregnancy helps ensure that the fetus receives these essential nutrients.
+- Fetal growth and development: The fetus requires a wide range of nutrients, such as protein, carbohydrates, healthy fats, vitamins, and minerals, for proper growth and development. Adequate nutrition during pregnancy helps ensure that the fetus receives these essential nutrients.
 
-● Reduced risk of birth defects: Certain nutrients, such as folic acid, iron, and calcium, are particularly important during pregnancy for reducing the risk of birth defects.
+- Reduced risk of birth defects: Certain nutrients, such as folic acid, taken before and early in pregnancy, lower the risk of some birth defects.
 
-● Maintaining maternal health: Pregnancy can put a strain on the mother’s body, and proper nutrition can help maintain the mother’s health and prevent complications such as anemia, gestational diabetes, and pre-eclampsia.
+- Maintaining maternal health: Pregnancy can put a strain on the mother’s body, and proper nutrition can help maintain the mother’s health, including iron levels.
 
-● Postnatal recovery: Adequate nutrition during pregnancy can also help with postnatal recovery by ensuring the mother has the necessary nutrients to heal and produce breast milk.
+- Postnatal recovery: Adequate nutrition during pregnancy can also help with postnatal recovery by ensuring the mother has the necessary nutrients to heal and produce breast milk.
 
-● Long-term health outcomes: Proper nutrition during pregnancy may also have long-term health outcomes for the child, such as reduced risk of chronic diseases such as obesity, type 2 diabetes, and hypertension.
+- Long-term health outcomes: Proper nutrition during pregnancy may also have long-term health outcomes for the child, such as reduced risk of chronic diseases such as obesity, type 2 diabetes, and hypertension.
 
 It’s important to work with a healthcare provider or Accredited Practising Dietitian to develop a personalised nutrition plan during pregnancy to ensure adequate nutrient intake for both the mother and the fetus.
 
@@ -113,7 +115,7 @@ Pregnant vegans need to ensure adequate intake of protein, vitamin B12, iron, om
 
 ### As a vegan, which foods should be avoided during pregnancy?
 
-As a vegan, there are no meat and dairy products to avoid during pregnancy. However, it’s still important to avoid certain foods such as certain fish, raw or undercooked eggs, unpasteurised juice, and certain herbal teas. Pregnant vegans should also ensure adequate nutrient intake through a well-planned, balanced vegan diet and consider supplementation as needed. It’s recommended to work with a healthcare provider or Accredited Practising Dietitian to develop a personalised nutrition plan.
+As a vegan, there are no meat and dairy products to avoid during pregnancy. However, it’s still important to follow pregnancy food safety advice, for example with pre-prepared salads, raw sprouts, unpasteurised juice and rockmelon. Pregnant vegans should also ensure adequate nutrient intake through a well-planned, balanced vegan diet and consider supplementation as needed. It’s recommended to work with a healthcare provider or Accredited Practising Dietitian to develop a personalised nutrition plan.
 
 ### Is being vegan bad for pregnancy?
 
@@ -155,7 +157,7 @@ During pregnancy, essential protein sources include lean meats like chicken and 
 
 ### How important is vitamin D during pregnancy?
 
-Vitamin D is highly important during pregnancy due to its role in promoting the development of the baby’s bones and teeth, supporting the immune system, potentially preventing complications like preeclampsia and gestational diabetes, regulating gene expression for organ formation, influencing maternal mental health, and reducing the risk of infections. However, maintaining a balanced intake is crucial, and consulting a healthcare professional for guidance on supplementation and appropriate levels is recommended.
+Vitamin D is highly important during pregnancy due to its role in promoting the development of the baby’s bones and teeth, and its part in your own bone and muscle health. If you get little sun, cover most of your skin or have darker skin, ask your GP or midwife whether you need a test or a supplement.
 
 ### How can fibre be added to your diet during pregnancy?
 

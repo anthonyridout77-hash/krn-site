@@ -10,7 +10,7 @@ wpId: "3333"
 wpUrl: "https://www.katridout.com.au/blogs/navigating-pregnancy-with-pcos-a-nutritional-guide-by-katrina-ridout/"
 ---
 
-Pregnancy is a joyous journey, but for women with PMOS (previously called PCOS, or polycystic ovary syndrome), it can come with unique challenges. PMOS, a hormonal disorder affecting about 1 in 10 women of childbearing age, can impact fertility and increase the risk of complications during pregnancy. However, with the right approach to nutrition and lifestyle, women with PMOS can improve their chances of a healthy pregnancy and baby.
+Pregnancy is a joyous journey, but for women with PMOS (previously called PCOS, or polycystic ovary syndrome), it can come with unique challenges. PMOS, a hormonal disorder affecting about 1 in 10 women of childbearing age, can impact fertility and increase the risk of complications during pregnancy. However, with the right approach to nutrition and lifestyle, women with PMOS can prepare well for a healthy pregnancy and baby.
 
 Katrina Ridout is an Accredited Practising Dietitian (APD) who works with women with PMOS through pregnancy. She has more than 20 years of experience as a dietitian.
 
@@ -25,7 +25,7 @@ Nutrition plays a crucial role in managing PMOS symptoms and supporting overall 
 7. **Stay Hydrated:** Drink plenty of water throughout the day to stay hydrated and support healthy digestion and circulation.
 8. **Regular Physical Activity:** Incorporate regular physical activity into your routine, as it can help manage weight, reduce insulin resistance, and improve overall health.
 9. **Stress Management:** Practice stress-reducing techniques such as yoga, meditation, or deep breathing exercises to help manage stress, which can worsen PMOS symptoms.
-10. **Consult with a Dietitian:** Consider consulting with a dietitian who specialises in PMOS and pregnancy, like Katrina Ridout. They can provide personalised nutrition advice and support based on your specific needs and health goals.
+10. **Consult with a Dietitian:** Consider consulting with an Accredited Practising Dietitian who works with PMOS and pregnancy, like Katrina Ridout. They can provide personalised nutrition advice and support based on your specific needs and health goals.
 
 Remember, every woman’s experience with PMOS is unique, so it’s essential to listen to your body and work closely with your healthcare team, including a qualified dietitian like Katrina Ridout, so your nutrition plan suits you and your pregnancy. With the right approach to nutrition and lifestyle, women with PMOS can navigate pregnancy with confidence and embrace the journey to motherhood.
 

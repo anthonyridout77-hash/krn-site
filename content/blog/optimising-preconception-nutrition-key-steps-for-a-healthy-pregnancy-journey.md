@@ -10,7 +10,7 @@ wpId: "3352"
 wpUrl: "https://www.katridout.com.au/blogs/optimising-preconception-nutrition-key-steps-for-a-healthy-pregnancy-journey/"
 ---
 
-Preparing for pregnancy involves more than just timing and planning—it also includes optimising your health through proper nutrition. Katrina Ridout, an expert in fertility nutrition, emphasises the importance of tailored nutritional strategies to support individuals and couples on their journey to parenthood.
+Preparing for pregnancy involves more than just timing and planning—it also includes optimising your health through proper nutrition. Katrina Ridout, an Accredited Practising Dietitian, emphasises the importance of tailored nutritional strategies to support individuals and couples on their journey to parenthood.
 
 ## The Foundation of Preconception Nutrition
 
@@ -48,11 +48,11 @@ Optimising preconception nutrition isn’t just for women—men’s health also 
 
 A structured plan from a fertility dietitian turns good intentions into daily habits.
 
-## Consulting with a Fertility Nutrition Specialist
+## Working with an Accredited Practising Dietitian
 
-Every individual’s journey to parenthood is unique, and personalised guidance from a fertility nutrition specialist like Katrina Ridout can make a substantial difference. “Through comprehensive assessments and personalised nutrition plans, I help clients optimise their fertility potential,” Katrina explains. “From managing health conditions to enhancing overall reproductive health, my goal is to support individuals and couples in achieving their dream of parenthood.”
+Every individual’s journey to parenthood is unique, and personalised guidance from an Accredited Practising Dietitian like Katrina Ridout can make a substantial difference. “Through comprehensive assessments and personalised nutrition plans, I help clients optimise their fertility potential,” Katrina explains. “From managing health conditions to enhancing overall reproductive health, my goal is to support individuals and couples in achieving their dream of parenthood.”
 
-Optimising preconception nutrition sets a solid foundation for a healthy pregnancy. By focusing on nutrient-rich foods, hormonal balance, managing weight, and addressing specific health conditions, individuals can significantly improve their fertility outcomes. Katrina Ridout’s expertise in fertility nutrition offers tailored strategies to support each person’s unique journey towards parenthood. Whether you’re just starting to plan or actively trying to conceive, investing in your preconception health through nutrition can make a world of difference in your pregnancy journey.
+Optimising preconception nutrition sets a solid foundation for a healthy pregnancy. By focusing on nutrient-rich foods, hormonal balance, managing weight, and addressing specific health conditions, you can go into pregnancy well nourished. No diet can promise a pregnancy, and Kat works alongside your GP or fertility specialist.
 
 For more information on optimising your preconception nutrition or to schedule a consultation with Katrina Ridout, contact her office today.
 

@@ -13,7 +13,7 @@ wpUrl: "https://www.katridout.com.au/blogs/what-does-a-fertility-dietitian-do/"
 
 If you’re trying to conceive — naturally or through IVF — you’ve probably heard that nutrition matters. But what does a **fertility dietitian** actually do, and how is seeing one different from just eating well or following generic advice online?
 
-As an Accredited Practising Dietitian (APD) specialising in fertility nutrition, I’m often the first port of call for women and couples who feel like they’re doing everything right but still not getting results. Here’s what working with a [fertility dietitian](/our-services/nutrition-for-fertility/) actually looks like.
+As an Accredited Practising Dietitian (APD) working in fertility nutrition, I’m often the first port of call for women and couples who feel like they’re doing everything right but still not getting results. Here’s what working with a [fertility dietitian](/our-services/nutrition-for-fertility/) actually looks like.
 
 ## What Is a Fertility Dietitian?
 
@@ -75,7 +75,7 @@ A quick phone call is all it takes to find out whether we are a good fit.
 
 ## Ready to Get Started?
 
-Katrina Ridout is an Accredited Practising Dietitian based in Brisbane, specialising in fertility, IVF, PMOS, endometriosis, and pregnancy nutrition. She offers in-person consultations in Brisbane and telehealth appointments across Australia.
+Katrina Ridout is an Accredited Practising Dietitian based in Brisbane, who works in fertility, IVF, PMOS, endometriosis, and pregnancy nutrition. She offers in-person consultations in Brisbane and telehealth appointments across Australia.
 
 [Book a consultation](/contact-us/) to find out how fertility nutrition support could help you on your conception journey.
 

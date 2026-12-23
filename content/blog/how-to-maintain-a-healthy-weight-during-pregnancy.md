@@ -2,7 +2,7 @@
 title: "How to maintain a healthy weight during pregnancy"
 description: "How to maintain a healthy weight during pregnancy, from Katrina Ridout, Accredited Practising Dietitian, Brisbane."
 date: "2022-07-08"
-updated: "2026-07-28"
+updated: "2026-12-23"
 categories:
   - "Pregnancy"
 wpId: "2435"
@@ -21,13 +21,13 @@ There are a few factors that can influence how much weight you gain during your 
 
 One of the best ways to stay on track with your pregnancy weight is to get continual feedback from your dietitian, doctor, or midwife. They will be able to help you see if you are on the right track or if you need extra support when it comes to managing your weight gain.
 
-You can also chat to your dietitian about how to monitor your weight with the use of a pregnancy weight tracker. You can then jump on the scale every week or two at home and plot your progress on the chart they provided.
+You do not need to weigh yourself at home. Your midwife or doctor can check your weight at appointments if you are happy for them to. If being weighed is stressful, or you have had a difficult relationship with food, tell them so they can support you.
 
 ### How can you manage your weight during pregnancy?
 
 If you find that you are not gaining enough weight during your pregnancy, try to make sure that you have three meals a day, as well as snacks in between. If you are concerned, chat to your dietitian, doctor, or midwife about ways in which you can increase your weight gain.
 
-If, however, you are gaining too much weight, you should look more closely at what you are eating, as well as your portion sizes. Ask yourself if you are eating for two, and whether you are engaging in regular exercise every day.
+If you are gaining more than expected, pregnancy is not the time to diet. Talk to your dietitian, doctor or midwife, who can look at the whole picture, including nausea, tiredness, fluid and how you are feeling.
 
 In order to manage your weight during pregnancy, it is advisable that you eat regular meals with a good variety of foods from the five food groups. Limit your intake of foods and drinks that are high in saturated fat, added sugars, and added salt — these include cakes, biscuits, and sugary drinks.
 

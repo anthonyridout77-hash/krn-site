@@ -55,4 +55,4 @@ Writing down how you eat and feel each week often reveals patterns worth explori
 
 Every person’s body is unique, and dietary needs vary depending on age, health status, and fertility goals. Consulting a professional ensures your plan is safe and effective. That’s where guidance from Katrina Ridout, Accredited Practising Dietitian & Nutritionist in Brisbane, becomes valuable. She provides evidence-based advice that considers both fertility and overall wellbeing.
 
-Diet can play a powerful role in supporting ovulation and balancing reproductive hormones. By making thoughtful food choices and seeking personalised guidance, you can improve your chances of healthy conception and pregnancy. Whether you’re preparing for fertility treatment or aiming to support your natural cycle, nutrition remains one of the most effective tools at your disposal.
+Diet can play a powerful role in supporting ovulation and balancing reproductive hormones. By making thoughtful food choices and seeking personalised guidance, you can prepare well for pregnancy. No eating pattern can promise a result, and nutrition works alongside the care of your GP or fertility specialist.

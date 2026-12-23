@@ -1,16 +1,15 @@
 ---
-title: "Post Pregnancy Bubs"
-description: "Support your baby’s growth and development with expert paediatric nutrition advice. Kat Ridout helps Brisbane parents nurture healthy eating habits."
+title: "Baby and Child Nutrition"
+seoTitle: "Paediatric Dietitian Brisbane and Telehealth"
+description: "Baby and child nutrition with Kat Ridout, Accredited Practising Dietitian. Milton, Brisbane, or telehealth Australia-wide."
 date: "2025-08-01"
-updated: "2026-10-05"
+updated: "2026-12-23"
 wpId: "355"
 wpUrl: "https://www.katridout.com.au/our-services/paediatric-nutrition-and-dietetics/"
 ---
 
 
-## Post Pregnancy Bubs
-
-Dietitian Brisbane
+Katrina Ridout is an Accredited Practising Dietitian (APD) who helps parents with feeding and nutrition for babies and children, in person in Milton, Brisbane, and by telehealth Australia-wide. She works alongside your GP, paediatrician or child health nurse.
 
 ## Start your baby’s healthy journey today with the right nutrition
 
@@ -18,14 +17,15 @@ You’ve had your baby, and now begins the next big chapter — making sure your
 It’s not always easy, and the journey can feel like a rollercoaster at times. That’s why getting the right support early on can make such a difference. With professional guidance, you can feel confident that your baby is receiving the nourishment they need to reach their full potential.
 
 ### How can Katrina Ridout Nutrition help?
-Through her thorough nutritional assessment, Katrina provides you with the most up-to-date expert advice to help you overcome and manage childhood nutrition related issues such as:
+Through her thorough nutritional assessment, Katrina gives you current, practical advice on common childhood nutrition concerns, such as:
 
-- Childhood overweight and obesity
 - Inadequate growth and nutrition
 - Reflux/Colic
 - Food allergies and intolerances
 - Metabolic conditions
-- Infant milestones (introducing solids, fussy eating)I can create tailored eating plans and strategies for your baby, track their progress, and provide you with practical tools to ensure they are nourished in the best way possible.
+- Infant milestones (introducing solids, fussy eating)
+
+I can create tailored eating plans and strategies for your baby, track their progress, and provide you with practical tools to ensure they are nourished in the best way possible.
 Reach out today to give your little one the healthiest start and set them up for a lifetime of wellbeing.
 
 ### Not sure where to start?
@@ -102,7 +102,7 @@ Proper nutrition plays a crucial role in supporting a baby’s brain development
 
 - Greek yoghurt: Greek yoghurt is a good source of protein and calcium. It also contains beneficial bacteria that support gut health, which has a connection to brain health.
 
-- Nuts and seeds: Nuts and seeds, such as walnuts, almonds, chia seeds, and flaxseeds, contain omega-3 fatty acids, vitamin E, and other nutrients that promote brain development and function.
+- Nuts and seeds: Smooth nut and seed pastes (never whole nuts, which are a choking risk for young children) contain omega-3 fatty acids, vitamin E, and other nutrients that promote brain development and function.
 
 - Avocados: Avocados are rich in healthy fats, vitamin E, and other nutrients that support brain development. They are also easily mashed and can be a good first food for babies.
 

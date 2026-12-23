@@ -3,7 +3,7 @@ title: "IVF Dietitian"
 seoTitle: "IVF Dietitian Brisbane and Telehealth Australia-wide"
 description: "IVF nutrition support with Kat Ridout, Accredited Practising Dietitian, alongside your fertility clinic. Milton, Brisbane, or telehealth Australia-wide."
 date: "2025-08-01"
-updated: "2026-11-23"
+updated: "2026-12-23"
 wpId: "383"
 wpUrl: "https://www.katridout.com.au/our-services/prenatal-nutrition-and-dietetics/ivf-nutrition/"
 parent: "366"
@@ -35,30 +35,28 @@ For those looking to conceive, it is important to:
 - Eat a variety of leafy greens and colourful vegetables
 - Include a source of protein with every meal
 - Stay well hydrated by drinking plenty of water
-- Limit caffeine and avoid alcohol where possible
+- Avoid alcohol and limit caffeine
 - Take a daily prenatal multivitamin supplement
 - Manage any existing dietary or medical conditions with professional guidance
-### Foods and drinks to avoid during IVF
+### Foods and drinks to limit during IVF
 To give your body the best support during IVF, try to limit or avoid:
 
 - Caffeine
 - Alcohol
 - Highly processed foods
-- Trans fats (often found in fried or packaged foods)
-- Excess added sugars
 
 For personalised support, work with a dietitian who has experience in fertility and IVF nutrition. Kat Ridout can help you create a nutrition plan tailored to your needs and fertility journey.
 
 ### Nutrition around your IVF cycle
 If you are preparing for IVF, it is natural to want to do everything you can. One powerful way to do this is by working with a fertility dietitian who understands assisted reproductive technologies.
-Katrina Ridout is an Accredited Practising Dietitian specialising in fertility and pregnancy nutrition. She provides personalised [fertility nutrition](/our-services/nutrition-for-fertility/) services to support both women and men before and during IVF.
+Katrina Ridout is an Accredited Practising Dietitian who works in fertility and pregnancy nutrition. She provides personalised [fertility nutrition](/our-services/nutrition-for-fertility/) services to support both women and men before and during IVF.
 
 ### What to expect when working with an IVF & fertility nutritionist
 When you work with me, I’ll carefully assess your current diet and help you make realistic changes to ensure your body is getting the nutrients it needs through your IVF cycle. Beyond food choices, I’ll be there to offer encouragement, guidance and reassurance throughout the process, taking the time to understand your unique situation and goals.
 Together, we’ll create an IVF-friendly nutrition plan built around your cycle, your clinic's requirements and your week.
 
 ### IVF nutritionist in Brisbane
-With more than 20 years of experience, Kat Ridout brings both expertise and compassion to her role as a fertility dietitian. She uses evidence-based strategies to design tailored nutrition plans that give you and your baby the healthiest possible start.
+With more than 20 years of experience, Kat Ridout works with women and couples before, during and between cycles, with a plan built around your history, your clinic's advice and your week.
 Find out more about how Kat Ridout can help you by [contacting Kat today](/contact-us/). 
 
 ### Not sure where to start?
@@ -103,7 +101,7 @@ Yes to both. Kat works with women, men and couples, so you can attend on your ow
 
 Yes. Folic acid is an essential nutrient during IVF and early pregnancy. It supports healthy cell division and helps with the development of the neural tube, reducing the risk of birth defects such as spina bifida.
 
-Katrina Ridout, an Accredited Practising Dietitian specialising in fertility and pregnancy, recommends that women begin taking folic acid supplements before and during IVF treatment to prepare the body for a healthy pregnancy.
+Katrina Ridout, an Accredited Practising Dietitian, recommends that women begin taking folic acid supplements before and during IVF treatment to prepare the body for a healthy pregnancy.
 
 In addition to supplements, eating foods rich in folate — such as leafy greens, legumes and fortified grains — can further support fertility and early fetal development.
 
@@ -127,33 +125,25 @@ Because every woman’s body and fertility journey is unique, personalised advic
 
 ### What foods should be avoided during IVF?
 
-During IVF, it is best to limit or avoid foods and drinks that may interfere with hormone balance or increase inflammation. These include:
+There is no special IVF exclusion list. Following pregnancy food safety advice from the start of treatment is a sensible habit, and the main things to avoid or limit are:
 
-- Highly processed foods with added sugars or unhealthy fats
+- Alcohol: the NHMRC advises women who are planning a pregnancy not to drink
 
-- Excess caffeine and alcohol
+- Fish higher in mercury, such as shark (flake), swordfish and marlin: see [Food Standards Australia New Zealand](https://www.foodstandards.gov.au/consumer/chemicals/mercury) for how often
 
-- Soy products high in phytoestrogens
+- Foods with a higher listeria risk, such as soft cheeses, deli meats, pre-prepared salads and unpasteurised dairy
 
-- Fish high in mercury (such as swordfish or king mackerel)
+- Large amounts of caffeine: keep to about 200 mg a day or less
 
-- Unpasteurised dairy products
-
-- Unwashed fruits and vegetables
-
-- Excessive red meat and high-sodium foods
-
-- Artificial sweeteners
-
-Every woman’s nutritional needs are different, so personalised advice is important. Working with a fertility dietitian like Katrina Ridout can help you create a safe, balanced and supportive nutrition plan for your IVF journey.
+Soy foods such as tofu, tempeh and soy milk can stay in your diet. You do not need to cut out whole food groups unless there is a medical reason, and your clinic's own instructions always come first.
 
 ### Should I include healthy fats in my IVF diet?
 
 Yes. Healthy fats are an important part of an IVF-friendly diet. They are part of a balanced eating pattern before and during treatment.
 
-Good sources of healthy fats include avocados, olive oil, nuts, seeds and oily fish. Omega-3 fatty acids, found in foods like salmon, chia seeds and flaxseeds, are especially beneficial as they help reduce inflammation and support the reproductive system.
+Good sources of healthy fats include avocados, olive oil, nuts, seeds and oily fish. Omega-3 fatty acids, found in foods like salmon, chia seeds and flaxseeds, are part of a Mediterranean-style eating pattern.
 
-Katrina Ridout, an Accredited Practising Dietitian specialising in fertility and pregnancy, encourages women to include these nourishing fats as part of a balanced diet to give their bodies the best foundation during IVF.
+Katrina Ridout, an Accredited Practising Dietitian, encourages women to include these nourishing fats as part of a balanced diet to give their bodies the best foundation during IVF.
 
 ### What foods best complement an IVF treatment?
 
@@ -177,7 +167,7 @@ For tailored support, working with a fertility dietitian like Katrina Ridout can
 
 ### Are there specific foods to focus on during IVF?
 
-Yes. Certain foods can help support reproductive health during IVF by providing key nutrients as part of an overall balanced pattern; no single food changes IVF results. Katrina Ridout, an Accredited Practising Dietitian specialising in fertility and pregnancy, emphasises that these foods are most effective when part of a balanced lifestyle that also includes hydration, stress management and healthy daily habits.
+Yes. Certain foods can help support reproductive health during IVF by providing key nutrients as part of an overall balanced pattern; no single food changes IVF results. Katrina Ridout, an Accredited Practising Dietitian, emphasises that these foods are most effective when part of a balanced lifestyle that also includes hydration, stress management and healthy daily habits.
 
 Some fertility-supportive foods include:
 
