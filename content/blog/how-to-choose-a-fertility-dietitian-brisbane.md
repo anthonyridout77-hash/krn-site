@@ -2,7 +2,7 @@
 title: "How to Choose a Fertility Dietitian in Brisbane"
 description: "How to choose a fertility dietitian in Brisbane: check the APD credential, fertility experience and how they work with your clinic."
 date: "2026-10-22"
-updated: "2026-10-22"
+updated: "2026-12-23"
 categories:
   - "Fertility & IVF"
 image: "/images/wp/2026/07/krn-what-does-a-fertility-dietitian-do-body1.jpg"
@@ -45,7 +45,7 @@ wpUrl: "https://www.katridout.com.au/blogs/how-to-choose-a-fertility-dietitian-b
 <p>To ask your GP, book an appointment and explain that you would like to discuss whether you are eligible for a Chronic Condition Management Plan that includes a dietitian. Your GP will assess your situation and, if appropriate, prepare the plan.</p>
 <h2 id="how-kat-works-with-you">How I work with you, in Milton or by telehealth</h2>
 <p>I&#39;m Kat, an Accredited Practising Dietitian, and I see women in person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064, and by telehealth Australia-wide. Telehealth works really well for fertility nutrition. We see and hear each other, but you can leave your ugg boots on.</p>
-<p>Before we meet, arm me with as much information as you want to arm me with: recent bloods, photos of your supplement bottles and a jotted typical day. No stress if you don&#39;t have it all. In our first consult I look over everything, we talk about what you already do well, and then we pick out two or three nutrition gaps and some simple little switches. You get a written plan with plenty of snack pairing ideas, and if it&#39;s not working, we tweak it.</p>
+<p>Before we meet, arm me with as much information as you want to arm me with: recent bloods, photos of your supplement bottles and a jotted typical day. No stress if you don&#39;t have it all. Our first consult is 75 minutes. I look over everything, we talk about what you already do well, and then we pick out two or three nutrition gaps and some simple little switches. You get a written plan within 2 business days, with plenty of snack pairing ideas, and if it&#39;s not working, we tweak it.</p>
 <p>I always work alongside your fertility specialist and GP. Be guided by them on your medical care, and I&#39;ll keep them in the loop so we can put our heads together on a plan that works for you. This is general information, not individual advice, so your plan is built around you once we meet.</p>
 <h2 id="how-long-before-trying-to-conceive-should-i-see-a-fertility-dietitian">How long before trying to conceive should I see a fertility dietitian?</h2>
 <p>The months before a cycle are the most useful window, and it is the one people most often skip. It takes around three months for eggs to mature, so this is when changes have time to become habits.</p>

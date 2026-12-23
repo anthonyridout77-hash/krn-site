@@ -88,6 +88,8 @@
 
 # Merged articles (17 Dec 2026)
 /blogs/the-connection-between-gut-health-and-fertility/ /blogs/gut-health-fertility-nutrition/ 301
+# Freshness merge 23 Dec 2026: two Brisbane fertility dietitian articles folded into one (Search Console export 22 Dec)
+/blogs/fertility-dietitian-brisbane/ /blogs/how-to-choose-a-fertility-dietitian-brisbane/ 301
 /wp-content/uploads/* /images/wp/:splat 301
 
 # Added 6 Nov 2026: remaining old URLs found in content
