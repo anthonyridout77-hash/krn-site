@@ -1,7 +1,7 @@
 ---
 title: "Gestational Diabetes Dietitian"
-seoTitle: "Gestational Diabetes Dietitian Brisbane and Telehealth"
-description: "Gestational diabetes dietitian Kat Ridout, Accredited Practising Dietitian, working alongside your obstetric team. In person in Milton, Brisbane, or by telehealth anywhere in Australia."
+seoTitle: "Gestational Diabetes Dietitian Brisbane | Telehealth"
+description: "Gestational diabetes dietitian Kat Ridout, APD, working alongside your obstetric team. Milton, Brisbane, or telehealth anywhere in Australia."
 date: "2025-08-01"
 updated: "2026-11-25"
 wpId: "464"

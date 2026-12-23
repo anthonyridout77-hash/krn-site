@@ -10,7 +10,7 @@ image: "/images/wp/2026/09/krn-postpartum-dietitian-brisbane-hero.jpg"
 imageAlt: "A woman sitting at a wooden table eating a bowl of breakfast with a cup of coffee beside her in a bright home kitchen"
 ---
 
-Quick answer: Katrina Ridout Nutrition helps with postpartum and breastfeeding nutrition by telehealth video anywhere in Australia, and in person in Milton, Brisbane. I am an Accredited Practising Dietitian, and you can see me from your couch with your baby in your arms. You can read more about my [postpartum and breastfeeding service](/our-services/postnatal-nutrition/).
+Quick answer: Katrina Ridout Nutrition helps with postpartum and breastfeeding nutrition by telehealth anywhere in Australia, and in person in Milton, Brisbane. I am an Accredited Practising Dietitian, and you can see me from your couch with your baby in your arms. You can read more about my [postpartum and breastfeeding service](/our-services/postnatal-nutrition/).
 
 *By Katrina Ridout, Accredited Practising Dietitian (APD), Brisbane. Reviewed November 2026.*
 
@@ -18,7 +18,7 @@ Quick answer: Katrina Ridout Nutrition helps with postpartum and breastfeeding n
 
 Getting out of the house with a newborn is a project. There is the feed, the nappy, the car seat, the second nappy. By the time you arrive, you have forgotten half your questions.
 
-Telehealth takes all of that away. You join a video call from wherever you are. If your baby needs a feed halfway through, you feed. If they need settling, we pause. I am a mum of three, so none of that bothers me at all.
+Telehealth takes all of that away. You join from wherever you are. If your baby needs a feed halfway through, you feed. If they need settling, we pause. I am a mum of three, so none of that bothers me at all.
 
 Nutrition after birth is mostly about conversation and planning. I do not need to examine you to help with what you eat. I need your story, your bloods if you have them, and an honest picture of what a day looks like right now. That works just as well on a screen. If you are in the first weeks, my guide on [what to eat after birth when you have no time to cook](/blogs/what-to-eat-after-birth-no-time-to-cook/) is a good place to start.
 
@@ -47,7 +47,7 @@ Every woman is different, but these are the things I see most often.
 
 ## How I work with you by telehealth or in person
 
-I am based in Brisbane and see clients in person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064. Women everywhere else in Australia see me by telehealth video. Babies are always welcome, on screen or in the room.
+I am based in Brisbane and see clients in person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064. Women everywhere else in Australia see me by telehealth. Babies are always welcome, on screen or in the room.
 
 Your first consult is 75 minutes. We talk through your birth, your feeding, your health history, your bloods and your usual day. Within 2 business days you receive a written plan and an individualised supplement plan. Follow-ups are there to adjust things as your baby grows and your routine changes.
 
@@ -85,7 +85,7 @@ There is no wrong time. Some women book in the first few weeks. Others wait unti
 
 ### Can a Brisbane dietitian help me if I live in another state?
 
-Yes. I see women across Australia by telehealth video. We cover the same ground as an in-person consult, and your medical care stays with your local team.
+Yes. I see women across Australia by telehealth. We cover the same ground as an in-person consult, and your medical care stays with your local team.
 
 ### Can I have my baby with me during the appointment?
 

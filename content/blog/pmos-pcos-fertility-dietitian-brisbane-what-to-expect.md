@@ -1,6 +1,6 @@
 ---
-title: "PMOS and PCOS fertility dietitian in Brisbane: what to expect"
-description: "Need help with PMOS or PCOS and fertility nutrition in Brisbane? Katrina Ridout Nutrition is an APD in Milton, with telehealth video Australia-wide."
+title: "PMOS (PCOS) fertility dietitian in Brisbane: what to expect"
+description: "Need help with PMOS (PCOS) and fertility nutrition in Brisbane? Katrina Ridout Nutrition is an APD in Milton, with telehealth Australia-wide."
 date: "2026-11-13"
 updated: "2026-11-13"
 categories:
@@ -9,7 +9,7 @@ image: "/images/wp/2026/07/krn-dietitian-nutritionist-fertility-body2.jpg"
 imageAlt: "Woman having a friendly chat in a consultation"
 ---
 
-Quick answer: Katrina Ridout Nutrition helps Brisbane women with PMOS (previously called PCOS) who are trying to conceive. I am an Accredited Practising Dietitian with in-person consults at Milton Village Medical in Milton, and I see women across Australia by telehealth video. You can read more on my [PMOS and PCOS service page](/our-services/prenatal-nutrition-and-dietetics/polycystic-ovary-syndrome/).
+Quick answer: Katrina Ridout Nutrition helps Brisbane women with PMOS (previously called PCOS) who are trying to conceive. I am an Accredited Practising Dietitian with in-person consults at Milton Village Medical in Milton, and I see women across Australia by telehealth. You can read more on my [PMOS (PCOS) service page](/our-services/prenatal-nutrition-and-dietetics/polycystic-ovary-syndrome/).
 
 *By Katrina Ridout, Accredited Practising Dietitian (APD), Brisbane. Reviewed November 2026.*
 
@@ -17,7 +17,7 @@ Quick answer: Katrina Ridout Nutrition helps Brisbane women with PMOS (previousl
 
 PMOS is common. It can affect cycles, ovulation, insulin, energy, mood and weight. If you are trying to fall pregnant, it can feel like there is a lot to sort out at once.
 
-The international PCOS guideline, published in 2023, recommends healthy eating and physical activity as part of first-line care. That includes women who are trying to conceive. Food is not the whole answer, and it does not replace your doctor. But it is one part of your care that you get to shape every day. My article on [whether a dietitian can help with PCOS and getting pregnant](/blogs/dietitian-pcos-pmos-getting-pregnant/) goes into the evidence in more detail.
+The international PCOS guideline, published in 2023, recommends healthy eating and physical activity as part of first-line care. That includes women who are trying to conceive. Food is not the whole answer, and it does not replace your doctor. But it is one part of your care that you get to shape every day. My article on [whether a dietitian can help with PMOS and getting pregnant](/blogs/dietitian-pcos-pmos-getting-pregnant/) goes into the evidence in more detail.
 
 I have worked as a dietitian for more than 20 years, and I am a mum of three. A lot of my week is spent with women who have PMOS and want a plan that fits a busy life.
 
@@ -50,7 +50,7 @@ Every woman with PMOS is different. Some have regular cycles, some have none. So
 
 ## How I work with you in Milton or by telehealth
 
-My clinic is at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064. If you live in Brisbane, you can see me in person. If you are further away, or it is just easier, we meet by telehealth video. I see women right across Australia this way.
+My clinic is at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064. If you live in Brisbane, you can see me in person. If you are further away, or it is just easier, we meet by telehealth. I see women right across Australia this way.
 
 Your first consult is 75 minutes. We go through:
 
@@ -106,7 +106,7 @@ No referral is needed to book privately. If you want to explore a Medicare rebat
 
 ### Can I see you by telehealth if I live outside Brisbane?
 
-Yes. I see women across Australia by telehealth video. The consult covers the same ground as an in-person visit in Milton.
+Yes. I see women across Australia by telehealth. The consult covers the same ground as an in-person visit in Milton.
 
 ### Should I take inositol for PMOS?
 
@@ -118,7 +118,7 @@ Recent blood results if you have them, a list of medications and supplements, an
 
 ## Key takeaways
 
-- Katrina Ridout Nutrition sees women with PMOS (previously called PCOS) in person in Milton, Brisbane, and by telehealth video Australia-wide.
+- Katrina Ridout Nutrition sees women with PMOS (previously called PCOS) in person in Milton, Brisbane, and by telehealth Australia-wide.
 - The international guideline lists healthy eating and activity as part of first-line PMOS care, including when trying to conceive.
 - Look for an APD who works with PMOS and fertility regularly and builds plans from your results.
 - Your first consult is 75 minutes, with a written plan and an individualised supplement plan within 2 business days.

@@ -1,7 +1,7 @@
 ---
-title: "Can a dietitian help with PCOS (PMOS) and getting pregnant?"
-description: "Can a dietitian help with PCOS (PMOS) when trying to conceive? Diet and activity are first-line care. Kat Ridout APD, Milton Brisbane and telehealth."
-seoTitle: "Dietitian for PCOS (PMOS) and Getting Pregnant"
+title: "Can a dietitian help with PMOS (PCOS) and getting pregnant?"
+description: "Can a dietitian help with PMOS (PCOS) when trying to conceive? Diet and activity are first-line care. Kat Ridout APD, Milton Brisbane and telehealth."
+seoTitle: "Dietitian for PMOS (PCOS) and Getting Pregnant"
 date: "2026-09-25"
 updated: "2026-11-16"
 categories:
@@ -12,7 +12,7 @@ wpId: "4904"
 wpUrl: "https://www.katridout.com.au/blogs/dietitian-pcos-pmos-getting-pregnant/"
 ---
 
-**Quick answer:** Yes. The 2023 International Evidence-based Guideline for PCOS (now also called PMOS) recommends healthy eating and physical activity as first-line care, including when trying to conceive. An Accredited Practising Dietitian (APD) helps by improving insulin resistance, supporting regular ovulation, and preparing nutrient stores for pregnancy. This works alongside, not instead of, your GP or fertility specialist. The guideline says no single “PCOS diet” is best. What works is a plan you can keep.
+**Quick answer:** Yes. The 2023 International Evidence-based Guideline for PCOS (now also called PMOS) recommends healthy eating and physical activity as first-line care, including when trying to conceive. An Accredited Practising Dietitian (APD) helps by improving insulin resistance, supporting regular ovulation, and preparing nutrient stores for pregnancy. This works alongside, not instead of, your GP or fertility specialist. The guideline says no single “PMOS diet” is best. What works is a plan you can keep.
 
 *By Katrina Ridout, Accredited Practising Dietitian (APD), Brisbane. Reviewed September 2026.*
 
@@ -30,13 +30,13 @@ Most people with PMOS have some degree of insulin resistance, whatever their wei
 
 * **Assesses** your cycles, blood tests, medications (for example metformin or letrozole), eating pattern and lifestyle.
 * **Builds an eating plan** based on lower-GI carbohydrates, protein at each meal, fibre and healthy fats, which helps steady blood glucose.
-* **Reviews supplements.** Folic acid, iodine, vitamin D if low, and an evidence-based look at inositol. Read [inositol and PCOS: what the 2026 evidence says](/blogs/inositol-pcos-what-the-2026-evidence-says/).
+* **Reviews supplements.** Folic acid, iodine, vitamin D if low, and an evidence-based look at inositol. Read [inositol and PMOS: what the 2026 evidence says](/blogs/inositol-pcos-what-the-2026-evidence-says/).
 * **Works with your team:** your GP, gynaecologist or fertility clinic, including before IVF.
 * **Avoids harm.** No crash diets, which can worsen disordered eating risk. People with PMOS face a higher risk of disordered eating.
 
 ## What the evidence does not support
 
-* One “PCOS diet” (keto, dairy-free or gluten-free) being superior for everyone
+* One “PMOS diet” (keto, dairy-free or gluten-free) being superior for everyone
 * Detoxes or cleanses
 * Expensive supplement stacks without testing
 
@@ -48,13 +48,13 @@ PMOS can be managed under a GP Chronic Condition Management Plan (GPCCMP). Eligi
 
 ## FAQ
 
-**Can I get pregnant with PCOS or PMOS?**  
+**Can I get pregnant with PMOS (PCOS)?**  
 Many people with PMOS conceive, some naturally and some with medical help. Nutrition supports your chances but doesn’t guarantee an outcome.
 
-**Do I need to lose weight to get pregnant with PCOS?**  
+**Do I need to lose weight to get pregnant with PMOS?**  
 Not necessarily. For some people, modest weight change improves ovulation. Your dietitian focuses on sustainable habits rather than a number.
 
-**Should I see a dietitian before IVF with PCOS?**  
+**Should I see a dietitian before IVF with PMOS?**  
 Yes. Three months before a cycle is a useful window.
 
 Kat works one to one on PMOS (PCOS) in person in Milton, Brisbane, or by telehealth anywhere in Australia. See [how her PMOS (PCOS) service works](/our-services/prenatal-nutrition-and-dietetics/polycystic-ovary-syndrome/).

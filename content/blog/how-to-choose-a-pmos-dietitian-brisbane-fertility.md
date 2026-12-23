@@ -1,7 +1,7 @@
 ---
 title: "PMOS (PCOS) dietitian by telehealth across Australia: what to look for and how Kat works with you"
 seoTitle: "PMOS (PCOS) Dietitian by Telehealth Across Australia"
-description: "Yes, you can see a PMOS (PCOS) dietitian by telehealth anywhere in Australia. What to look for, and how Kat Ridout, Accredited Practising Dietitian, works with you."
+description: "Yes, you can see a PMOS (PCOS) dietitian by telehealth anywhere in Australia. What to look for, and how Kat Ridout, APD, works with you."
 date: "2026-10-23"
 updated: "2026-12-16"
 categories:

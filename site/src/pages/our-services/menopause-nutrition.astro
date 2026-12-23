@@ -4,6 +4,7 @@
    Booking UTM uses a neutral code (svc-05) so no health detail travels in analytics or the booking link. */
 import Article from '../../layouts/Article.astro';
 import { BOOK_URL } from '../../lib/content';
+import { serviceLd } from '../../lib/schema';
 
 const EXPERIENCE = 'more than 20 years';
 const book = (content: string) => `${BOOK_URL}?utm_source=website&utm_medium=landing_page&utm_campaign=svc-05&utm_content=${content}`;
@@ -49,6 +50,7 @@ const faqLd = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":fa
 >
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+    <script type="application/ld+json" set:html={JSON.stringify(serviceLd("Perimenopause and menopause dietitian in Brisbane and by telehealth", "Perimenopause and menopause dietitian Katrina Ridout, Accredited Practising Dietitian. In person in Milton, Brisbane, or by telehealth Australia-wide.", Astro.url.pathname))} />
   </Fragment>
 
   <div class="mn-top">
@@ -105,7 +107,7 @@ const faqLd = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":fa
   </div>
 
   <h2>Common questions</h2>
-  {faq.map(([q, a]) => (<><h3>{q}</h3><p>{a}</p></>))}
+  <div class="faq-list">{faq.map(([q, a]) => (<details class="faq"><summary>{q}</summary><div class="faq-a"><p>{a}</p></div></details>))}</div>
 
   <p>Over 60? See <a href="/our-services/nutrition-after-60/">eating well after 60</a>.</p>
   <p>Related reading: <a href="/blogs/why-is-it-important-to-consume-calcium-as-part-of-a-healthy-diet/">calcium as part of a healthy diet</a>, <a href="/blogs/medicare-rebate-dietitian-australia/">Medicare rebates for dietitian visits</a> and <a href="/blogs/private-health-insurance-dietitian-appointments/">private health cover for dietitian appointments</a>.</p>

@@ -1,7 +1,7 @@
 ---
 title: "Can a male fertility dietitian improve sperm health before conception?"
 seoTitle: "Male Fertility Dietitian: Nutrition for Sperm Health"
-description: "Planning a pregnancy? Kat, an Accredited Practising Dietitian (APD) in Brisbane, explains how nutrition and lifestyle can support sperm health in the months before conception, with telehealth Australia-wide."
+description: "Planning a pregnancy? How nutrition and lifestyle can support sperm health in the months before conception, from Kat Ridout, APD, Brisbane and telehealth."
 date: "2026-10-10"
 updated: "2026-11-10"
 categories:

@@ -1,6 +1,6 @@
 ---
 title: "Is vegan pregnancy nutrition safe, and how do you plan it?"
-description: "Yes, a well-planned vegan pregnancy can meet your needs and your baby’s. Here’s which nutrients need a bit more intention, what to supplement, and how to build a plant-based plan you can live with."
+description: "A well-planned vegan pregnancy can meet your needs and your baby’s. Which nutrients need more attention, what to supplement, and how to plan it."
 date: "2026-10-15"
 updated: "2026-10-15"
 categories:

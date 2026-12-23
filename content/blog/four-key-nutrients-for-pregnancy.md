@@ -1,6 +1,6 @@
 ---
 title: "Four key nutrients for pregnancy"
-description: "Four key nutrients for pregnancy | Katrina Ridout is an accredited dietician and nutritionist based in Brisbane who specialises in nutrition for moms and mothers-to-be."
+description: "Four key nutrients for pregnancy and the foods that provide them, from Katrina Ridout, Accredited Practising Dietitian, Brisbane."
 date: "2022-05-20"
 updated: "2026-07-28"
 categories:
@@ -51,7 +51,7 @@ Sometimes the most helpful step is simply talking your week of meals through.
 
 ### How can we help?
 
-Katrina Ridout is an accredited dietician and nutritionist who offers her services all the way from pre-conception, throughout pregnancy, and post-pregnancy. No matter where you are in your journey, Katrina is available to motivate, guide, and provide sound nutrition advice.
+Katrina Ridout is an Accredited Practising Dietitian who offers her services all the way from pre-conception, throughout pregnancy, and post-pregnancy. No matter where you are in your journey, Katrina is available to motivate, guide, and provide sound nutrition advice.
 
 To find out about the range of services that Katrina provides, [please have a look here.](/our-services/dietitian/)
 

@@ -46,7 +46,7 @@ const crumbLd = breadcrumbList(crumbs, pageUrl);
   <Fragment slot="head">
     {date && <meta property="article:published_time" content={isoDate(date)} />}
     {updated && <meta property="article:modified_time" content={isoDate(updated)} />}
-    {date && <script type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"datePublished":isoDate(date),"dateModified":isoDate(updated ?? date),"image":image ? new URL(image, Astro.site).toString() : undefined,"inLanguage":"en-AU","author":{"@type":"Person","@id":PERSON_ID,"name":"Katrina Ridout","jobTitle":"Accredited Practising Dietitian","url":"https://www.katridout.com.au/about-kat/"},"publisher":{"@id":ORG_ID},"mainEntityOfPage":pageUrl})} />}
+    {date && <script type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"datePublished":isoDate(date),"dateModified":isoDate(updated ?? date),"image":new URL(image ?? '/images/kat-ridout-apd.jpg', Astro.site).toString(),"inLanguage":"en-AU","author":{"@type":"Person","@id":PERSON_ID,"name":"Katrina Ridout","jobTitle":"Accredited Practising Dietitian","url":"https://www.katridout.com.au/about-kat/"},"publisher":{"@id":ORG_ID},"mainEntityOfPage":pageUrl})} />}
     {crumbLd && <script type="application/ld+json" set:html={JSON.stringify(crumbLd)} />}
     {image && <link rel="preload" as="image" href={image} fetchpriority="high" />}
     <slot name="head" />
@@ -101,7 +101,8 @@ const crumbLd = breadcrumbList(crumbs, pageUrl);
 
   <ToolsStrip />
 
-  <CtaBand heading={ctaHeading} text={ctaText} cta={cta} href={ctaHref} />
+  {/* Pages with the calendar just above do not need a second booking band. */}
+  {(!inlineBook || bookTop) && <CtaBand heading={ctaHeading} text={ctaText} cta={cta} href={ctaHref} />}
 
   <slot name="related" />
 

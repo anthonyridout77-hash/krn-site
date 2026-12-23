@@ -1,6 +1,6 @@
 ---
 title: "What is the importance of vitamin D during pregnancy?"
-description: "What is the importance of vitamin D during pregnancy? – Katrina Ridout Nutrition offers pregnancy nutrition coaching to expecting mothers and presents the most reliable nutritional advice you could receive."
+description: "Why vitamin D matters during pregnancy and where it comes from, from Katrina Ridout, Accredited Practising Dietitian, Brisbane."
 date: "2021-10-19"
 updated: "2026-07-28"
 categories:

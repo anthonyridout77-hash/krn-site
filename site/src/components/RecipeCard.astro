@@ -1,10 +1,13 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import { existsSync } from 'node:fs';
 interface Props { recipe: CollectionEntry<'recipes'>; href: string; heading?: 'h2' | 'h3'; eager?: boolean }
 const { recipe, href, heading = 'h3', eager = false } = Astro.props;
 const d = recipe.data;
 const H = heading;
-const webp = d.image?.replace(/\.jpe?g$/i, '.webp');
+// Only offer the webp when the file exists: a missing source blanks the card.
+const webpPath = d.image?.replace(/\.jpe?g$/i, '.webp');
+const webp = webpPath && webpPath !== d.image && existsSync(`${process.cwd()}/public${webpPath}`) ? webpPath : undefined;
 const serves = (d.serves ?? '').match(/\d+/)?.[0];
 ---
 <a class="pcard rxcard rv" href={href} data-meal={d.meal ?? ''}>

@@ -1,7 +1,7 @@
 ---
 title: "IVF Dietitian"
 seoTitle: "IVF Dietitian Brisbane and Telehealth Australia-wide"
-description: "IVF nutrition support with Katrina Ridout, Accredited Practising Dietitian (APD), alongside your fertility clinic. In person in Milton, Brisbane, or by telehealth Australia-wide."
+description: "IVF nutrition support with Kat Ridout, Accredited Practising Dietitian, alongside your fertility clinic. Milton, Brisbane, or telehealth Australia-wide."
 date: "2025-08-01"
 updated: "2026-11-23"
 wpId: "383"

@@ -1,6 +1,6 @@
 ---
 title: "Natural Ways to Support Your Hormones While Pregnant"
-description: "Discover natural strategies to balance hormones during pregnancy with tips from an Accredited Practising Dietitian & Nutritionist for optimal health and well-being."
+description: "Food and lifestyle habits that support your hormones and wellbeing during pregnancy, from Katrina Ridout, Accredited Practising Dietitian."
 date: "2025-08-06"
 updated: "2026-10-04"
 categories:

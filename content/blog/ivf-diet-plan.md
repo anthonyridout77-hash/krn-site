@@ -1,6 +1,6 @@
 ---
 title: "IVF Diet Plan: What to Eat Before, During, and After Your Cycle"
-description: "Fertility dietitian Kat Ridout explains the evidence-based IVF diet — Mediterranean eating, CoQ10, omega-3s, vitamin D, and what to eat at each phase of your IVF cycle."
+description: "What to eat before, during and after an IVF cycle, and what the evidence says about supplements, from Brisbane fertility dietitian Kat Ridout, APD."
 date: "2026-06-16"
 updated: "2026-10-04"
 categories:
@@ -69,7 +69,7 @@ If you are preparing for a cycle, see how [IVF nutrition support with Kat](/our-
 
 During the stimulation phase (typically 10–14 days of injections), your ovaries are working hard to develop multiple follicles simultaneously. Priorities during this phase:
 
-* **Hydration** — critical for follicular development and to reduce risk of ovarian hyperstimulation syndrome (OHSS). Aim for 2–2.5L of water or clear fluids daily. If you’re at higher OHSS risk (women with PCOS, high antral follicle count), your clinic may recommend electrolyte drinks.
+* **Hydration** — critical for follicular development and to reduce risk of ovarian hyperstimulation syndrome (OHSS). Aim for 2–2.5L of water or clear fluids daily. If you’re at higher OHSS risk (women with PMOS (PCOS), high antral follicle count), your clinic may recommend electrolyte drinks.
 * **Adequate protein** — supports follicle development and helps maintain fluid balance. Aim for at least 1.2–1.5g per kg body weight daily. Include protein at every meal.
 * **Continue antioxidant foods** — colourful vegetables, berries, olive oil, oily fish. These continue to protect developing eggs from oxidative damage right up until retrieval.
 * **Avoid alcohol completely** — even moderate intake during stimulation has been associated with poorer egg quality and lower live birth rates.

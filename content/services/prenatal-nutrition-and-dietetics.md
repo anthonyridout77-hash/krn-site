@@ -1,7 +1,7 @@
 ---
 title: "Preconception"
 seoTitle: "Preconception and Pregnancy Planning Dietitian Brisbane"
-description: "Fertility and prenatal nutrition with Kat Ridout, Accredited Practising Dietitian, before and during pregnancy. In person in Milton, Brisbane, or by telehealth anywhere in Australia."
+description: "Fertility and prenatal nutrition with Kat Ridout, Accredited Practising Dietitian. In person in Milton, Brisbane, or by telehealth Australia-wide."
 date: "2025-08-01"
 updated: "2026-11-10"
 wpId: "366"
@@ -23,14 +23,15 @@ Learning what your body needs during this time can improve your chances of conce
 Discover how Kat can help you nourish your body, support your fertility and create the best possible environment for your baby to grow.
 
 ### Quick Facts
-✅The food you eat before pregnancy can influence your baby’s long-term health and development through epigenetic programming — not by changing their DNA sequence, but by affecting how genes are expressed.
-✅ Pregnancy is a special window of opportunity to make lasting, positive changes to your lifestyle and wellbeing.
-✅ It’s never too late to improve your diet and lifestyle. Entering pregnancy at a healthy weight benefits you, your baby, and even future generations.
-✅ Having the support of experienced health professionals trained in fertility and nutrition can increase your chances of conceiving and having a healthy pregnancy.
-✅ Whether you need help managing your weight, or are navigating conditions like PCOS, endometriosis, recurrent miscarriage, amenorrhoea, IBS, coeliac disease, early menopause, thyroid conditions such as Hashimoto’s, or if your partner has sperm quality concerns, Kat can provide evidence-based nutrition support tailored to your journey.
+
+- The food you eat before pregnancy can influence your baby’s long-term health and development through epigenetic programming — not by changing their DNA sequence, but by affecting how genes are expressed.
+- Pregnancy is a special window of opportunity to make lasting, positive changes to your lifestyle and wellbeing.
+- It’s never too late to improve your diet and lifestyle. Entering pregnancy at a healthy weight benefits you, your baby, and even future generations.
+- Having the support of experienced health professionals trained in fertility and nutrition can increase your chances of conceiving and having a healthy pregnancy.
+- Whether you need help managing your weight, or are navigating conditions like PMOS (PCOS), endometriosis, recurrent miscarriage, amenorrhoea, IBS, coeliac disease, early menopause, thyroid conditions such as Hashimoto’s, or if your partner has sperm quality concerns, Kat can provide evidence-based nutrition support tailored to your journey.
 
 ### Fertility Services
-If you are trying to conceive and are facing challenges such as PCOS, endometriosis or IVF treatment, Katrina Ridout can provide the expert support and guidance you need. With her experience in fertility nutrition, she can help you improve your chances of conceiving and give your baby the healthiest possible start.
+If you are trying to conceive and are facing challenges such as PMOS, endometriosis or IVF treatment, Katrina Ridout can provide the expert support and guidance you need. With her experience in fertility nutrition, she can help you improve your chances of conceiving and give your baby the healthiest possible start.
 
 #### IVF Nutrition
 
@@ -38,9 +39,9 @@ If you are planning to undergo fertility treatments such as ovulation induction,
 
 - IVF Nutrition
 
-#### Polycystic Ovary Syndrome (PCOS)
+#### PMOS (PCOS)
 
-PCOS can sometimes make conceiving more challenging, but with the right nutrition and support, many women go on to have healthy pregnancies. Kat Ridout provides personalised, evidence-based nutrition strategies to help you manage PCOS, balance your health and improve your chances of conceiving.
+PMOS can sometimes make conceiving more challenging, but with the right nutrition and support, many women go on to have healthy pregnancies. Kat Ridout provides personalised, evidence-based nutrition strategies to help you manage PMOS, balance your health and improve your chances of conceiving.
 
 - Polycystic Ovary Syndrome
 
@@ -78,9 +79,9 @@ Overall, the earlier you start focusing on your diet and health before trying to
 
 ### I have a medical condition that affects my fertility. Can pre-conception nutrition help?
 
-Yes, pre-conception nutrition can play a significant role in managing certain medical conditions that affect fertility. Many medical conditions, such as polycystic ovary syndrome (PCOS), endometriosis, and thyroid disorders, can impact fertility by affecting hormone levels, ovulation, and overall reproductive health.
+Yes, pre-conception nutrition can play a significant role in managing certain medical conditions that affect fertility. Many medical conditions, such as PMOS (previously called PCOS, or polycystic ovary syndrome), endometriosis, and thyroid disorders, can impact fertility by affecting hormone levels, ovulation, and overall reproductive health.
 
-A healthy diet and lifestyle can help manage these conditions and improve fertility. For example, in PCOS, a diet rich in whole grains, fruits, vegetables, lean proteins, and healthy fats can help regulate insulin levels and promote regular ovulation. Similarly, for endometriosis, an anti-inflammatory diet rich in fruits, vegetables, and omega-3 fatty acids may help reduce inflammation and improve fertility.
+A healthy diet and lifestyle can help manage these conditions and improve fertility. For example, in PMOS, a diet rich in whole grains, fruits, vegetables, lean proteins, and healthy fats can help regulate insulin levels and promote regular ovulation. Similarly, for endometriosis, an anti-inflammatory diet rich in fruits, vegetables, and omega-3 fatty acids may help reduce inflammation and improve fertility.
 
 It’s important to work with a healthcare provider or a dietitian who specialises in fertility to create a personalised nutrition plan tailored to your specific medical condition and needs. They can help you identify foods and nutrients that may be beneficial and provide guidance on lifestyle changes that can support your fertility journey.
 

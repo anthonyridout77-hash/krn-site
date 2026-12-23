@@ -54,7 +54,7 @@ If you are preparing for IVF, the same window applies and the timelines are usua
 
 A few situations where an appointment usually earns its place. When your diet has narrowed over time, whether deliberately through elimination or gradually because eating has become uncomfortable. When bloating and gut symptoms are shaping what you eat day to day. When blood results have come back and nobody has talked you through what they mean for food. When you are preparing for pregnancy or IVF and want the nutrition side settled before you start. And when you have simply collected too much conflicting advice and want someone to help you put most of it down.
 
-In Australia, a GP can sometimes set up a chronic disease management plan, which gives a Medicare rebate on a set number of allied health visits each year, and a dietitian can be one of them. Asking about it is a completely ordinary thing to do.
+In Australia, a GP can sometimes set up a GP Chronic Condition Management Plan, which gives a Medicare rebate on a set number of allied health visits each year, and a dietitian can be one of them. Asking about it is a completely ordinary thing to do.
 
 ## How I work with endometriosis
 

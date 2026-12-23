@@ -1,17 +1,21 @@
 ---
 import { getCollection } from 'astro:content';
 import Listing from '../../layouts/Listing.astro';
+import TrustRow from '../../components/TrustRow.astro';
 import { serviceUrl, serviceSlug } from '../../lib/content';
 const services = (await getCollection('services')).sort((a, b) => serviceSlug(a).localeCompare(serviceSlug(b)));
 const topLevel = services.filter((s) => !serviceSlug(s).includes('/'));
 const children = (parent: string) => services.filter((s) => serviceSlug(s).startsWith(parent + '/'));
 ---
 <Listing
+  inlineBook
   title="Our services"
   description="Fertility, pregnancy and postpartum nutrition services from Katrina Ridout, Accredited Practising Dietitian. Telehealth Australia-wide or in person in Brisbane."
   lede="Nutrition care across preconception, IVF, pregnancy and postpartum, plus general and paediatric dietetics. Telehealth Australia-wide or in person in Milton, Brisbane."
   crumbs={[{ label: 'Home', href: '/' }, { label: 'Services' }]}
 >
+  <p slot="hero" class="hero-cta"><a class="btn btn-coral" href="#book">Book a free 15-minute call</a></p>
+  <TrustRow slot="hero" />
   <div class="sgrid">
     {topLevel.map((s) => (
       <a class="scard rv" href={serviceUrl(s)}>

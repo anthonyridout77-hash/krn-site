@@ -1,7 +1,7 @@
 ---
 title: "Optimising Preconception Nutrition: Setting the Stage for a Healthy Pregnancy"
 seoTitle: "Optimising Preconception Nutrition for Pregnancy"
-description: "Discover expert advice on optimising preconception nutrition from Katrina Ridout, focusing on key nutrients, hormonal balance, and lifestyle adjustments to enhance fertility and ensure a healthy pregnancy. Schedule a consultation today!"
+description: "Preconception nutrition with Katrina Ridout, Accredited Practising Dietitian: key nutrients, hormonal balance and lifestyle before pregnancy."
 date: "2024-08-17"
 updated: "2026-08-11"
 categories:
@@ -26,7 +26,7 @@ Certain nutrients play key roles in fertility and reproductive health. Folic aci
 
 ## Balancing Hormones through Diet
 
-Hormonal balance is crucial for conception, and diet can significantly influence this balance. “Consuming a diet rich in whole foods, fruits, vegetables, lean proteins, and healthy fats can help regulate hormone levels,” advises Katrina. Avoiding processed foods and excessive sugars helps maintain stable insulin levels, which can impact fertility, especially in conditions like PCOS (Polycystic Ovary Syndrome).
+Hormonal balance is crucial for conception, and diet can significantly influence this balance. “Consuming a diet rich in whole foods, fruits, vegetables, lean proteins, and healthy fats can help regulate hormone levels,” advises Katrina. Avoiding processed foods and excessive sugars helps maintain stable insulin levels, which can impact fertility, especially in conditions like PMOS (previously called PCOS, polycystic ovary syndrome).
 
 ## Managing Weight and Nutrition
 
@@ -34,7 +34,7 @@ Achieving a healthy weight before pregnancy is important for both fertility and 
 
 ## Addressing Specific Health Conditions
 
-Many individuals face challenges such as PCOS, endometriosis, or autoimmune disorders that can affect fertility. “Nutritional strategies can play a crucial role in managing these conditions and improving fertility outcomes,” says Katrina. For example, reducing inflammation through diet and lifestyle changes can alleviate symptoms and support reproductive health.
+Many individuals face challenges such as PMOS, endometriosis, or autoimmune disorders that can affect fertility. “Nutritional strategies can play a crucial role in managing these conditions and improving fertility outcomes,” says Katrina. For example, reducing inflammation through diet and lifestyle changes can alleviate symptoms and support reproductive health.
 
 ## Lifestyle Factors and Preconception Health
 

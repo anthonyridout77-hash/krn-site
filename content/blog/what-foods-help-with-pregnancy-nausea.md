@@ -1,6 +1,6 @@
 ---
 title: "What foods help with pregnancy nausea?"
-description: "Plain, cold food eaten small and often helps many women through pregnancy nausea. What to try, what to go easy on, and when to call your GP, from Brisbane dietitian Kat Ridout."
+description: "Plain, cold food eaten small and often helps many women through pregnancy nausea. What to try, what to go easy on, and when to call your GP."
 date: "2026-10-16"
 updated: "2026-10-16"
 categories:
@@ -18,7 +18,7 @@ If you’re in the thick of pregnancy nausea, I want you to know this is so comm
 ## Table of Contents
 
 * [When does morning sickness start and how long does it last?](#when-does-morning-sickness-start-and-how-long-does-it-last)
-* [What can I eat when nothing sounds appealing?](#what-should-i-eat-when-nothing-sounds-appealing)
+* [What can I eat when nothing sounds appealing?](#what-can-i-eat-when-nothing-sounds-appealing)
 * [Why do cold foods sometimes sit better than hot meals?](#why-do-cold-foods-sometimes-sit-better-than-hot-meals)
 * [Does ginger actually help with pregnancy nausea?](#does-ginger-actually-help-with-pregnancy-nausea)
 * [Can protein and vitamin B6-rich foods ease nausea?](#can-protein-and-vitamin-b6-rich-foods-ease-nausea)

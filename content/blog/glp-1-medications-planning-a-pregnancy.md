@@ -65,7 +65,7 @@ There are several people in this situation and I am only one of them. Your presc
 
 You are not behind, and you have not undone anything. A few months of steady, slightly boring eating will do more for you than any amount of worrying about the months that came before.
 
-If you would like to talk it through with someone who is not going to lecture you about the medication, that is exactly what my free 15-minute investigative callback is for. You can [book a time here](https://calendly.com/katridout/15-minute-investigative-callback) and we will work out together whether I am the right person to help.
+If you would like to talk it through with someone who is not going to lecture you about the medication, that is exactly what my free 15-minute call is for. You can [book a time here](https://calendly.com/katridout/15-minute-investigative-callback) and we will work out together whether I am the right person to help.
 
 Kat xx  
 Accredited Practising Dietitian (APD)

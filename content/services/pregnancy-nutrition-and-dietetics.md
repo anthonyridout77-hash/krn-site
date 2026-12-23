@@ -17,7 +17,7 @@ Pregnancy is such a special time, filled with excitement, change and sometimes a
 
 ### Pregnancy Nutritionist Services
 
-Accredited Practising Dietitian Katrina Ridout offers a range of premium services & nutritional advice – focused on helping you through the pregnancy journey, no matter your circumstances.
+Accredited Practising Dietitian Katrina Ridout offers a range of services and nutritional advice – focused on helping you through the pregnancy journey, no matter your circumstances.
 
 Here are some other specific areas where Kat can help you:
 
@@ -43,31 +43,21 @@ During pregnancy, the food and drinks you choose not only support your own healt
 
 #### Key nutrients to include in your diet:
 
-✅ Proteins (cooked meat, chicken, fish, beans, dairy products, soy products)
-
-✅ Folate (legumes, leafy greens, asparagus, eggs, beets, citrus)
-
-✅ Iron (poultry, fish, eggs, beans, leafy greens, nuts, seeds, wholegrains)
-
-✅ Iodine (grains, dairy products, cooked fish, seaweed, fruits and veggies)
-
-✅ Vitamin D (fatty fish, soy milk, orange juice, cheese, eggs)
+- Proteins (cooked meat, chicken, fish, beans, dairy products, soy products)
+- Folate (legumes, leafy greens, asparagus, eggs, beets, citrus)
+- Iron (poultry, fish, eggs, beans, leafy greens, nuts, seeds, wholegrains)
+- Iodine (grains, dairy products, cooked fish, seaweed, fruits and veggies)
+- Vitamin D (fatty fish, soy milk, orange juice, cheese, eggs)
 
 #### Foods and drinks to limit or avoid during pregnancy:
 
-❌ Buffets and food bars
-
-❌ Raw, undercooked meat and eggs. (deli meats, pre prepped meat)
-
-❌ Chilled seafood.
-
-❌ Soft Cheeses.
-
-❌ Meat spreads and smoked seafood.
-
-❌ Pre-packaged produce.
-
-❌ Unpasteurised milk or juice.
+- Buffets and food bars
+- Raw, undercooked meat and eggs. (deli meats, pre prepped meat)
+- Chilled seafood.
+- Soft Cheeses.
+- Meat spreads and smoked seafood.
+- Pre-packaged produce.
+- Unpasteurised milk or juice.
 
 ### During Pregnancy
 When you’re pregnant, your immune system naturally lowers to help protect your growing baby. This does mean you’re more vulnerable to certain illnesses and infections, which is why food safety becomes especially important. Being mindful with food preparation and avoiding a few higher-risk foods can help keep both you and your baby healthy throughout pregnancy.

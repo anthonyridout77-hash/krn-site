@@ -1,6 +1,6 @@
 ---
 title: "What should a gestational diabetes meal plan look like?"
-description: "What a gestational diabetes meal plan really looks like: small and often, low-GI carbs paired with protein and fibre, and a sample day for an Australian kitchen."
+description: "What a gestational diabetes meal plan looks like: small and often, low-GI carbs paired with protein and fibre, and a sample day for an Australian kitchen."
 date: "2026-10-18"
 updated: "2026-10-18"
 categories:

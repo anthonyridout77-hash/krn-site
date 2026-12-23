@@ -1,6 +1,6 @@
 ---
 title: "Do I need a dietitian for gestational diabetes in Brisbane?"
-description: "Just diagnosed with gestational diabetes in Brisbane? Kat Ridout, Accredited Practising Dietitian, explains what a dietitian does, what the test means and how she supports you in person or by telehealth."
+description: "Just diagnosed with gestational diabetes in Brisbane? What a dietitian does, what the test means, and how Kat Ridout, APD, helps in person or by telehealth."
 date: "2026-10-07"
 updated: "2026-10-07"
 categories:

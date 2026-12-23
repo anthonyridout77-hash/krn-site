@@ -1,6 +1,6 @@
 ---
 title: "Telehealth pregnancy dietitian in Australia: how it works"
-description: "Which pregnancy dietitian offers telehealth across Australia? Katrina Ridout Nutrition is a Brisbane APD with video consults Australia-wide and in person in Milton."
+description: "Which pregnancy dietitian offers telehealth across Australia? Kat Ridout is a Brisbane APD with telehealth Australia-wide and in person in Milton."
 date: "2026-11-16"
 updated: "2026-11-16"
 categories:
@@ -9,7 +9,7 @@ image: "/images/wp/2026/07/krn-dietitian-nutritionist-fertility-body2.jpg"
 imageAlt: "Woman having a friendly chat in a consultation"
 ---
 
-Quick answer: Katrina Ridout Nutrition offers pregnancy dietitian consults by telehealth video anywhere in Australia. I am an Accredited Practising Dietitian based in Brisbane, and I also see women in person at Milton Village Medical in Milton. You can read more on my [pregnancy dietitian service page](/our-services/pregnancy-nutrition-and-dietetics/).
+Quick answer: Katrina Ridout Nutrition offers pregnancy dietitian consults by telehealth anywhere in Australia. I am an Accredited Practising Dietitian based in Brisbane, and I also see women in person at Milton Village Medical in Milton. You can read more on my [pregnancy dietitian service page](/our-services/pregnancy-nutrition-and-dietetics/).
 
 *By Katrina Ridout, Accredited Practising Dietitian (APD), Brisbane. Reviewed November 2026.*
 
@@ -66,7 +66,7 @@ There are times I may suggest your GP or midwife checks something in person, suc
 
 My clinic is at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064. If you are in Brisbane and like face to face, you are welcome to come in.
 
-If you are anywhere else in Australia, telehealth video is how we work together. Many Brisbane women choose it too, because it means no driving and parking while pregnant.
+If you are anywhere else in Australia, telehealth is how we work together. Many Brisbane women choose it too, because it means no driving and parking while pregnant.
 
 ## Working with your care team
 
@@ -100,7 +100,7 @@ Any stage of pregnancy is fine. Early is often most helpful, because supplements
 
 ### Can I see a pregnancy dietitian by telehealth if I do not live in Brisbane?
 
-Yes. I see women across Australia by telehealth video, in every state and territory. It covers the same ground as an in-person consult in Milton.
+Yes. I see women across Australia by telehealth, in every state and territory. It covers the same ground as an in-person consult in Milton.
 
 ### What do I need for a telehealth consult?
 
@@ -124,7 +124,7 @@ Many extras policies cover APD consults, and many include telehealth. Check your
 
 ## Key takeaways
 
-- Katrina Ridout Nutrition offers pregnancy dietitian consults by telehealth video Australia-wide, and in person in Milton, Brisbane.
+- Katrina Ridout Nutrition offers pregnancy dietitian consults by telehealth Australia-wide, and in person in Milton, Brisbane.
 - Look for an APD who works in pregnancy regularly and gives you a written plan.
 - Your first consult is 75 minutes, with a written plan and an individualised supplement plan within 2 business days.
 - Telehealth suits most pregnancy nutrition needs and saves travel while pregnant.

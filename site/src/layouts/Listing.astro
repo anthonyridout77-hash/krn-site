@@ -2,14 +2,15 @@
 /* Shared listing layout: page hero + content slot + CTA band. */
 import Base from './Base.astro';
 import BookBar from '../components/BookBar.astro';
+import BookInline from '../components/BookInline.astro';
 import CtaBand from '../components/CtaBand.astro';
 import ToolsStrip from '../components/ToolsStrip.astro';
 import PageScript from '../components/PageScript.astro';
 import '../styles/article.css';
 
 interface Crumb { label: string; href?: string }
-interface Props { title: string; description: string; heading?: string; lede?: string; crumbs?: Crumb[]; noindex?: boolean }
-const { title, description, heading = title, lede, crumbs = [], noindex = false } = Astro.props;
+interface Props { title: string; description: string; heading?: string; lede?: string; crumbs?: Crumb[]; noindex?: boolean; inlineBook?: boolean }
+const { title, description, heading = title, lede, crumbs = [], noindex = false, inlineBook = false } = Astro.props;
 ---
 <Base title={`${title} | Katrina Ridout Nutrition`} description={description} noindex={noindex}>
   <section class="phero">
@@ -26,6 +27,7 @@ const { title, description, heading = title, lede, crumbs = [], noindex = false 
       )}
       <h1>{heading}</h1>
       {lede && <p class="lede">{lede}</p>}
+      <slot name="hero" />
     </div>
   </section>
 
@@ -37,7 +39,7 @@ const { title, description, heading = title, lede, crumbs = [], noindex = false 
 
   <ToolsStrip />
 
-  <CtaBand />
+  {inlineBook ? <BookInline flush /> : <CtaBand />}
 
   <BookBar slot="after" />
   <PageScript slot="after" />

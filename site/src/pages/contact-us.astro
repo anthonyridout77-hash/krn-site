@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import BookBar from '../components/BookBar.astro';
+import BookInline from '../components/BookInline.astro';
 import PageScript from '../components/PageScript.astro';
 import { BOOK_URL } from '../lib/content';
 import '../styles/article.css';
@@ -46,6 +47,8 @@ import '../styles/article.css';
     </div>
   </section>
 
+  <BookInline flush />
+
   <BookBar slot="after" />
   <PageScript slot="after" />
   <script is:inline>
@@ -69,7 +72,7 @@ import '../styles/article.css';
 </Base>
 <style>
   .phero .cta-row{margin-top:1.4rem}
-  .contact{padding-top:0}
+  .contact{padding-top:clamp(32px,5vw,56px)}
   .contact .ebox h2{font-size:clamp(1.5rem,3vw,2.1rem)}
   .contact .edetails a{color:var(--heading);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--mint-2)}
 </style>

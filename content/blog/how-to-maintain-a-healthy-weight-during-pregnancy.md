@@ -1,6 +1,6 @@
 ---
 title: "How to maintain a healthy weight during pregnancy"
-description: "How to maintain a healthy weight during pregnancy | Katrina Ridout is an accredited dietician and nutritionist based in Brisbane who offers a range of services related to pre-conception, pregnancy, post-pregnancy and fertility."
+description: "How to maintain a healthy weight during pregnancy, from Katrina Ridout, Accredited Practising Dietitian, Brisbane."
 date: "2022-07-08"
 updated: "2026-07-28"
 categories:
@@ -19,13 +19,13 @@ There are a few factors that can influence how much weight you gain during your 
 
 ### How can you monitor your weight gain?
 
-One of the best ways to stay on track with your pregnancy weight is to get continual feedback from your dietician, doctor, or midwife. They will be able to help you see if you are on the right track or if you need extra support when it comes to managing your weight gain.
+One of the best ways to stay on track with your pregnancy weight is to get continual feedback from your dietitian, doctor, or midwife. They will be able to help you see if you are on the right track or if you need extra support when it comes to managing your weight gain.
 
-You can also chat to your dietician about how to monitor your weight with the use of a pregnancy weight tracker. You can then jump on the scale every week or two at home and plot your progress on the chart they provided.
+You can also chat to your dietitian about how to monitor your weight with the use of a pregnancy weight tracker. You can then jump on the scale every week or two at home and plot your progress on the chart they provided.
 
 ### How can you manage your weight during pregnancy?
 
-If you find that you are not gaining enough weight during your pregnancy, try to make sure that you have three meals a day, as well as snacks in between. If you are concerned, chat to your dietician, doctor, or midwife about ways in which you can increase your weight gain.
+If you find that you are not gaining enough weight during your pregnancy, try to make sure that you have three meals a day, as well as snacks in between. If you are concerned, chat to your dietitian, doctor, or midwife about ways in which you can increase your weight gain.
 
 If, however, you are gaining too much weight, you should look more closely at what you are eating, as well as your portion sizes. Ask yourself if you are eating for two, and whether you are engaging in regular exercise every day.
 
@@ -47,7 +47,7 @@ Support from home is easy with telehealth appointments.
 
 ### How can we help?
 
-Katrina Ridout is a dietician and nutritionist who loves to share her knowledge of health and nutrition with mothers-to-be and mums alike. If you are pregnant and need some support and advice regarding your nutrition and weight gain, please don’t hesitate to arrange a consultation.
+Katrina Ridout is a dietitian and nutritionist who loves to share her knowledge of health and nutrition with mothers-to-be and mums alike. If you are pregnant and need some support and advice regarding your nutrition and weight gain, please don’t hesitate to arrange a consultation.
 
 Katrina offers a range of services to guide her patients from pre-conception through pregnancy and beyond. She also offers advice and services related to nutrition for fertility.
 

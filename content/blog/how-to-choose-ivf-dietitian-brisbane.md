@@ -1,7 +1,7 @@
 ---
 title: "How to choose an IVF dietitian in Brisbane, and how Kat works with you by telehealth"
 seoTitle: "How to Choose an IVF Dietitian in Brisbane"
-description: "Thinking about adding a dietitian to your IVF team in Brisbane? Here’s what to look for, what to ask before you book, and how I work with you in Milton or by telehealth."
+description: "Adding a dietitian to your IVF team in Brisbane? What to look for, what to ask before you book, and how I work with you in Milton or by telehealth."
 date: "2026-10-15"
 updated: "2026-10-15"
 categories:
@@ -24,7 +24,7 @@ If you’re heading into IVF in Brisbane and wondering whether a dietitian is wo
 * [How does nutrition for IVF differ from nutrition for natural conception?](#how-does-nutrition-for-ivf-differ-from-nutrition-for-natural-conception)
 * [Can a dietitian help with PMOS, endometriosis or male fertility before IVF?](#can-a-dietitian-help-with-pmos-endometriosis-or-male-fertility-before-ivf)
 * [Does Medicare cover seeing an IVF dietitian?](#does-medicare-cover-seeing-an-ivf-dietitian)
-* [How I work with you, in Brisbane and by telehealth](#how-kat-works-with-you-in-brisbane-and-by-telehealth)
+* [How I work with you, in Brisbane and by telehealth](#how-i-work-with-you-in-brisbane-and-by-telehealth)
 * [Key Takeaways](#key-takeaways)
 * [References](#references)
 

@@ -1,6 +1,6 @@
 ---
 title: "What nutrition changes help with fertility over 35?"
-description: "Small, evidence-based nutrition changes that support fertility after 35, from Mediterranean-style eating to folic acid, iodine, caffeine and alcohol, from Brisbane dietitian Kat Ridout, APD."
+description: "Small nutrition changes that support fertility after 35, from Mediterranean-style eating to folic acid, iodine, caffeine and alcohol. By Kat Ridout, APD."
 date: "2026-10-25"
 updated: "2026-10-25"
 categories:

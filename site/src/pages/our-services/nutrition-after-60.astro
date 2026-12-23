@@ -5,6 +5,7 @@
    Booking UTM uses a neutral code (svc-07) so no health or age detail travels in analytics or the booking link. */
 import Article from '../../layouts/Article.astro';
 import { BOOK_URL } from '../../lib/content';
+import { serviceLd } from '../../lib/schema';
 
 const book = (content: string) => `${BOOK_URL}?utm_source=website&utm_medium=landing_page&utm_campaign=svc-07&utm_content=${content}`;
 
@@ -45,6 +46,7 @@ const faqLd = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":fa
 >
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+    <script type="application/ld+json" set:html={JSON.stringify(serviceLd("Eating well after 60", "Katrina Ridout, Accredited Practising Dietitian. Practical nutrition help for men and women in their 60s and 70s. Milton, Brisbane or telehealth.", Astro.url.pathname))} />
   </Fragment>
 
   <div class="ow-top">
@@ -102,7 +104,7 @@ const faqLd = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":fa
   <p>Prefer not to book online? Call <a href="tel:1300640104">1300 640 104</a> or <a href="/contact-us/">send Kat a message</a> and she will arrange a time with you.</p>
 
   <h2>Common questions</h2>
-  {faq.map(([q, a]) => (<><h3>{q}</h3><p>{a}</p></>))}
+  <div class="faq-list">{faq.map(([q, a]) => (<details class="faq"><summary>{q}</summary><div class="faq-a"><p>{a}</p></div></details>))}</div>
 
   <p>Looking for women’s health in particular? See <a href="/our-services/menopause-nutrition/">perimenopause and menopause nutrition</a>. You can also see how appointments are structured on the <a href="/consultations/">consultations page</a>, or read more <a href="/about-kat/">about Kat</a>.</p>
 </Article>

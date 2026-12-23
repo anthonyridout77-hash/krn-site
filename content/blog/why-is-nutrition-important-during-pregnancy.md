@@ -1,6 +1,6 @@
 ---
 title: "Why is nutrition important during pregnancy?"
-description: "How important is good nutrition during pregnancy? - Katrina Ridout Nutrition offers pregnancy nutrition coaching to expecting mothers, and presents the most reliable nutritional advice you could receive."
+description: "How important is good nutrition during pregnancy? What it does for you and your baby, from Katrina Ridout, Accredited Practising Dietitian, Brisbane."
 date: "2021-07-09"
 updated: "2026-07-28"
 categories:

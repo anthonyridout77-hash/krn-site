@@ -1,6 +1,6 @@
 ---
 title: "Egg Quality and Diet: What the Evidence Shows"
-description: "Can diet really improve egg quality? Brisbane fertility dietitian Kat Ridout breaks down the evidence on CoQ10, antioxidants, omega-3s, and the Mediterranean diet for IVF and natural conception."
+description: "Can diet improve egg quality? Brisbane fertility dietitian Kat Ridout, APD, looks at the evidence on CoQ10, antioxidants, omega-3s and the Mediterranean diet."
 date: "2026-06-16"
 updated: "2026-10-19"
 categories:
@@ -54,7 +54,7 @@ This pattern works not through any single “superfood” but through its collec
 
 ## What About Myo-Inositol?
 
-Myo-inositol has strong evidence for improving egg quality specifically in women with PCOS — it improves insulin sensitivity, reduces androgen levels, and has been shown in RCTs to improve oocyte quality and IVF outcomes in this group. For women with PCOS, it’s one of the most evidence-supported supplements available. For women without PCOS, evidence is more limited but still promising.
+Myo-inositol has strong evidence for improving egg quality specifically in women with PMOS (PCOS) — it improves insulin sensitivity, reduces androgen levels, and has been shown in RCTs to improve oocyte quality and IVF outcomes in this group. For women with PMOS, it’s one of the most evidence-supported supplements available. For women without PMOS, evidence is more limited but still promising.
 
 ## Vitamin D and Egg Quality
 
@@ -82,7 +82,7 @@ A telehealth chat from your own couch is often the easiest first step.
 
 ## Get Personalised Guidance
 
-Egg quality nutrition isn’t one-size-fits-all. The right approach depends on your age, diagnosis, previous IVF history, and current nutritional status. Katrina Ridout is an Accredited Practising Dietitian in Brisbane specialising in fertility nutrition, IVF support, PCOS, and preconception care. She offers in-person consultations in Brisbane and telehealth appointments across Australia.
+Egg quality nutrition isn’t one-size-fits-all. The right approach depends on your age, diagnosis, previous IVF history, and current nutritional status. Katrina Ridout is an Accredited Practising Dietitian in Brisbane specialising in fertility nutrition, IVF support, PMOS, and preconception care. She offers in-person consultations in Brisbane and telehealth appointments across Australia.
 
 [Book a consultation today](/contact-us/) to develop a personalised egg quality nutrition plan.
 

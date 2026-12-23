@@ -10,7 +10,7 @@ image: "/images/wp/2026/07/krn-gdm-featured.jpg"
 imageAlt: "A pregnant woman with long curly hair in a green apron preparing food in a bright kitchen"
 ---
 
-Quick answer: If you have gestational diabetes in Sydney, look for an Accredited Practising Dietitian who works with pregnancy every week and will follow the targets your hospital team or doctor has set. At Katrina Ridout Nutrition I see Sydney women by telehealth video, so you can get individual support from home. Nutrition supports your medical care and never replaces it.
+Quick answer: If you have gestational diabetes in Sydney, look for an Accredited Practising Dietitian who works with pregnancy every week and will follow the targets your hospital team or doctor has set. At Katrina Ridout Nutrition I see Sydney women by telehealth, so you can get individual support from home. Nutrition supports your medical care and never replaces it.
 
 *By Katrina Ridout, Accredited Practising Dietitian (APD), Brisbane. Reviewed November 2026.*
 
@@ -69,7 +69,7 @@ The diagnostic thresholds also changed in Australia in 2025, and services have m
 
 ## How I work with Sydney women by telehealth
 
-I am based in Brisbane and see clients in person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064. Women in Sydney and across Australia see me by telehealth video.
+I am based in Brisbane and see clients in person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064. Women in Sydney and across Australia see me by telehealth.
 
 Telehealth suits gestational diabetes well. I do not need to examine you. I need your readings, your results and a real picture of your kitchen. You also do not have to cross Sydney at 30 weeks pregnant for an appointment.
 
@@ -112,7 +112,7 @@ As soon as you can after diagnosis is usually most helpful, because there are of
 
 ### Can a Brisbane dietitian help if I am having my baby in Sydney?
 
-Yes. By telehealth video I can review your readings and results and build a plan with you from anywhere in Australia. Your medical care stays with your Sydney team.
+Yes. By telehealth I can review your readings and results and build a plan with you from anywhere in Australia. Your medical care stays with your Sydney team.
 
 ### Do I need a referral?
 

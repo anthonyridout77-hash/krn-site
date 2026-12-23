@@ -1,6 +1,6 @@
 ---
 title: "Protein in Pregnancy: How Much Do You Actually Need?"
-description: "Protein is all over your feed right now. A Brisbane pregnancy dietitian (APD) explains what protein really does in pregnancy and how much you need, minus the hype."
+description: "Protein is all over your feed right now. A Brisbane pregnancy dietitian (APD) explains what protein does in pregnancy and how much you need."
 date: "2026-07-13"
 updated: "2026-08-11"
 categories:
@@ -54,7 +54,7 @@ Meeting your protein needs can be as simple as building a few reliable meals you
 
 Some situations really do change the picture: vegetarian or vegan eating, twins, gestational diabetes, ongoing nausea or a history of low iron. If any of those are you, tailored advice can take a lot of the guesswork (and the guilt) out of it.
 
-And if you’re simply tired of your feed telling you you’re not doing enough, I’d love to help you find what enough actually looks like for you. My free 15-Minute Investigative Callback is a relaxed chat, no strings attached. [Book your free 15-Minute Investigative Callback here](https://calendly.com/katridout/15-minute-investigative-callback).
+And if you’re simply tired of your feed telling you you’re not doing enough, I’d love to help you find what enough actually looks like for you. My free 15-minute call is a relaxed chat, no strings attached. [Book your free 15-minute call here](https://calendly.com/katridout/15-minute-investigative-callback).
 
 Working through this with a [pregnancy dietitian](/our-services/pregnancy-nutrition-and-dietetics/) means the advice is built around what you are actually eating rather than a generic target. Appointments run by telehealth right across Australia, from Brisbane.
 

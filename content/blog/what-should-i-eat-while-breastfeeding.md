@@ -1,6 +1,6 @@
 ---
 title: "What should I eat while breastfeeding?"
-description: "What to eat while breastfeeding: the nutrients that matter more, how much extra food you need, and the facts on caffeine, alcohol, fish and lactation cookies, from Brisbane dietitian Kat Ridout."
+description: "What to eat while breastfeeding: the nutrients that matter more, how much extra food you need, and the facts on caffeine, alcohol, fish and lactation cookies."
 date: "2026-10-19"
 updated: "2026-11-10"
 categories:

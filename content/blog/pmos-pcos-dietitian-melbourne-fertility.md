@@ -10,7 +10,7 @@ image: "/images/wp/2026/10/krn-inositol-pmos-hero-6.jpg"
 imageAlt: "A woman sitting at a kitchen table at home writing in a notebook, in warm natural light"
 ---
 
-Quick answer: If you live in Melbourne and have PMOS (previously called PCOS), look for an Accredited Practising Dietitian who works with fertility every week and will coordinate with your GP or fertility clinic. At Katrina Ridout Nutrition I see Melbourne women by telehealth video, so you get individual fertility nutrition care from home. Nutrition supports your medical care and never replaces it.
+Quick answer: If you live in Melbourne and have PMOS (previously called PCOS), look for an Accredited Practising Dietitian who works with fertility every week and will coordinate with your GP or fertility clinic. At Katrina Ridout Nutrition I see Melbourne women by telehealth, so you get individual fertility nutrition care from home. Nutrition supports your medical care and never replaces it.
 
 *By Katrina Ridout, Accredited Practising Dietitian (APD), Brisbane. Reviewed November 2026.*
 
@@ -55,9 +55,9 @@ Food cannot promise a pregnancy, and I will never tell you it can. What good nut
 
 ## How I work with Melbourne women by telehealth
 
-I am based in Brisbane and see clients in person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064. Women in Melbourne and across Australia see me by telehealth video.
+I am based in Brisbane and see clients in person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064. Women in Melbourne and across Australia see me by telehealth.
 
-Nutrition care suits video well. I do not need to examine you. I need to hear your story, read your blood results and understand your kitchen. Many women like being at home with their pantry within reach.
+Nutrition care suits telehealth well. I do not need to examine you. I need to hear your story, read your blood results and understand your kitchen. Many women like being at home with their pantry within reach.
 
 Your first consult is 75 minutes. Within 2 business days you receive a written plan and an individualised supplement plan, so you are not trying to remember everything we talked about. Follow-ups are there to adjust the plan as your cycle, your treatment or your life changes.
 
@@ -97,7 +97,7 @@ Consider booking if any of these sound like you:
 
 ### Can a Brisbane dietitian really help me if I live in Melbourne?
 
-Yes. Telehealth video lets me review your history and blood results and build your plan with you from anywhere in Australia. Your medical care stays with your Melbourne doctors.
+Yes. Telehealth lets me review your history and blood results and build your plan with you from anywhere in Australia. Your medical care stays with your Melbourne doctors.
 
 ### Do I need a referral?
 

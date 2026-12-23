@@ -1,7 +1,7 @@
 ---
 title: "How to Boost Your Energy Levels During Pregnancy: Nutrition Tips and Tricks"
 seoTitle: "Boosting Energy in Pregnancy: Nutrition Tips"
-description: "Discover essential nutrition tips to boost your energy levels during pregnancy. Learn how balanced meals, smart snacking, and proper hydration can help you stay energised and support your baby's health."
+description: "Tired in pregnancy? How balanced meals, smart snacking and good hydration can help support your energy through each stage."
 date: "2024-12-11"
 updated: "2026-07-28"
 categories:

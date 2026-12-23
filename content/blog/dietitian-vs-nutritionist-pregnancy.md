@@ -1,6 +1,6 @@
 ---
 title: "Dietitian vs nutritionist for pregnancy: what’s the difference?"
-description: "In Australia, an Accredited Practising Dietitian (APD) is clinically trained and recognised by Medicare and private health; “nutritionist” is not a protected title. Here’s what that means for pregnancy."
+description: "An Accredited Practising Dietitian (APD) is recognised by Medicare and private health; “nutritionist” is not a protected title. What that means in pregnancy."
 date: "2026-09-25"
 updated: "2026-09-25"
 categories:
