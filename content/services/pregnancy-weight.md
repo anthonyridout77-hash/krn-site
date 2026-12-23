@@ -1,17 +1,16 @@
 ---
-title: "Pregnancy Weight"
-description: "Support a healthy pregnancy weight with professional dietetic care. Learn safe, balanced nutrition strategies with Brisbane dietitian Kat Ridout."
+title: "Weight and Pregnancy"
+seoTitle: "Pregnancy Weight Gain: Dietitian Brisbane and Telehealth"
+description: "Weight gain in pregnancy, explained without dieting, with Kat Ridout, Accredited Practising Dietitian. Milton, Brisbane, or telehealth Australia-wide."
 date: "2025-08-01"
-updated: "2026-10-05"
+updated: "2026-12-23"
 wpId: "455"
 wpUrl: "https://www.katridout.com.au/our-services/pregnancy-nutrition-and-dietetics/pregnancy-weight/"
 parent: "415"
 ---
 
 
-## Pregnancy Weight
-
-Pregnancy Weight Brisbane
+Katrina Ridout is an Accredited Practising Dietitian (APD) who helps women with eating and weight changes in pregnancy, without dieting, in person in Milton, Brisbane, and by telehealth Australia-wide.
 
 ## What does healthy weight gain look like during pregnancy?
 
@@ -27,7 +26,9 @@ Weight gain in pregnancy isn’t just about your baby — it’s a combination o
 - The placenta
 - Breast enlargement
 - Extra fat stores for energy and breastfeeding
-- Increased fluid and blood volumeAll of these changes are completely natural and essential for your baby’s growth and development, as well as your own health during pregnancy.
+- Increased fluid and blood volume
+
+All of these changes are completely natural and essential for your baby’s growth and development, as well as your own health during pregnancy.
 
 ### What is a healthy weight gain during pregnancy?
 Healthy weight gain during pregnancy looks different for every woman. It depends on your starting weight, body type and individual health needs. The important thing is making sure that both you and your baby are well nourished and supported throughout your pregnancy.
@@ -38,7 +39,9 @@ Australian pregnancy care uses the Institute of Medicine ranges, based on your p
 - BMI under 18.5: 12.5 to 18 kg
 - BMI 18.5 to 24.9: 11.5 to 16 kg
 - BMI 25 to 29.9: 7 to 11.5 kg
-- BMI 30 or over: 5 to 9 kgRanges are different for twins. They are a guide, not a target to chase week by week. Most gain happens in the second and third trimesters, and your GP, midwife or obstetrician will keep an eye on how you are tracking.
+- BMI 30 or over: 5 to 9 kg
+
+Ranges are different for twins. They are a guide, not a target to chase week by week. Most gain happens in the second and third trimesters, and your GP, midwife or obstetrician will keep an eye on how you are tracking.
 
 ### How much extra do you actually need to eat?
 The idea of eating for two is one of the most common pregnancy myths. According to Australian nutrient reference values, most women need no extra energy in the first trimester, around 1,400 kJ extra a day in the second trimester and around 1,900 kJ extra a day in the third. That is roughly one or two extra nourishing snacks a day, such as a wholegrain sandwich with egg or tuna, or yoghurt with fruit and a handful of nuts.
@@ -53,7 +56,7 @@ Your needs for several nutrients rise far more than your energy needs do, so the
 - Omega-3 fats: from two to three serves a week of low-mercury fish
 - Protein: at every meal to support your baby’s growth. See protein in pregnancy
 ### Why it is worth getting support early
-Gaining well above or below the recommended range is linked with a higher chance of complications such as gestational diabetes and differences in your baby’s birth weight. That is not a reason to diet in pregnancy. It is a reason to get practical, non-judgemental support that fits your appetite, culture, budget and energy levels. If you have been diagnosed with gestational diabetes, read what to do next (/blogs/gestational-diabetes-just-diagnosed-what-now/).
+Gaining well above or below the recommended range is linked with a higher chance of complications such as gestational diabetes and differences in your baby’s birth weight. That is not a reason to diet in pregnancy. It is a reason to get practical, non-judgemental support that fits your appetite, culture, budget and energy levels. If you have been diagnosed with gestational diabetes, read [what to do next](/blogs/gestational-diabetes-just-diagnosed-what-now/).
 I am here to help you meet all of your nutritional needs so you can feel confident and cared for during this journey. By focusing on balanced, evidence-based nutrition, we can work together to support a healthy pregnancy and give your baby the very best start to life.
 When we work together you receive:
 
@@ -62,7 +65,9 @@ When we work together you receive:
 - A written, realistic meal plan and resources within 2 business days
 - Follow-up reviews to adjust as your pregnancy progresses
 - Consults in person at Milton Village Medical, Level 1, 36 Baroona Road, Milton QLD 4064, or by telehealth anywhere in Australia
-- Medicare rebates for eligible patients on a GP Chronic Condition Management Plan, and most private health extrasA healthy pregnancy isn’t measured by the numbers on the scale, but by how well you and your baby are nourished.
+- A Medicare rebate may apply with a GP Chronic Condition Management Plan referral, and many private health extras policies cover dietitians
+
+A healthy pregnancy isn’t measured by the numbers on the scale, but by how well you and your baby are nourished.
 
 ### Not sure where to start?
 Book a free 15-minute call with Kat and bring your concerns. She will listen, ask a few questions and explain how she could help, including what working together and an individualised plan could involve. You do not need to have it all worked out first. No preparation and no obligation.
@@ -88,9 +93,9 @@ Please don’t be hard on yourself; every pregnancy is different, and weight gai
 
 ### What are some nutritious snacks that support healthy pregnancy weight?
 
-Nutritious snacks that support a healthy pregnancy weight include fresh fruits, nuts, Greek yoghurt, wholegrain crackers with avocado, and vegetable sticks with hummus. Katrina Ridout, an Accredited Practising Dietitian & Nutritionist based in Brisbane, recommends these choices as part of balanced pregnancy dishes. These snacks provide essential nutrients without excess calories, helping manage the hormonal changes during pregnancy that affect appetite. It’s also important to be mindful of things you can’t eat whilst pregnant, such as unpasteurised cheeses or raw seafood. For more nutritious recipes for pregnancy and personalised advice, consulting a trusted dietitian in Brisbane like Katrina Ridout can be very helpful.
+Nutritious snacks that support a healthy pregnancy weight include fresh fruits, nuts, Greek yoghurt, wholegrain crackers with avocado, and vegetable sticks with hummus. Katrina Ridout, an Accredited Practising Dietitian & Nutritionist based in Brisbane, recommends these choices as part of balanced pregnancy dishes. These snacks provide useful nutrients between meals. It’s also important to be mindful of things you can’t eat whilst pregnant, such as unpasteurised cheeses or raw seafood. For more nutritious recipes for pregnancy and personalised advice, you can book a free 15-minute call with Kat.
 
 ### How can I deal with cravings and still maintain healthy pregnancy weight?
 
-Katrina Ridout recommends managing cravings by choosing nutritious alternatives and practising mindful eating. Drinking plenty of water and eating regular meals can help reduce sudden hunger that often triggers cravings. She advises planning balanced snacks that include protein, fibre, and healthy fats to maintain energy and satisfaction. Understanding cravings as a normal part of pregnancy helps, but keeping portion sizes moderate supports healthy weight management. Consulting a dietitian can provide personalised strategies tailored to your needs.
+Katrina Ridout recommends managing cravings by choosing nutritious alternatives and practising mindful eating. Drinking plenty of water and eating regular meals can help reduce sudden hunger that often triggers cravings. She advises planning balanced snacks that include protein, fibre, and healthy fats to maintain energy and satisfaction. Cravings are a normal part of pregnancy, and enjoying the foods you crave is part of eating well. Consulting a dietitian can provide personalised strategies tailored to your needs.
 

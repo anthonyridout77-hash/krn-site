@@ -1,7 +1,7 @@
 ---
 title: "How do I choose a fertility nutrition expert for a personalised meal plan?"
 seoTitle: "How to Choose a Fertility Nutrition Expert"
-description: "Choose an Accredited Practising Dietitian who specialises in fertility and assesses your history before writing a plan. What to check, what a personalised meal plan should include, red flags and costs in Australia."
+description: "Choose an Accredited Practising Dietitian who works in fertility and assesses your history before writing a plan. What to check, what a personalised meal plan should include, red flags and costs in Australia."
 date: "2026-09-25"
 updated: "2026-09-25"
 categories:
@@ -12,7 +12,7 @@ wpId: "4905"
 wpUrl: "https://www.katridout.com.au/blogs/how-to-choose-a-fertility-dietitian/"
 ---
 
-**Quick answer:** Choose an **Accredited Practising Dietitian (APD)** who specialises in fertility. Check that they assess your medical history, blood tests and cycle before writing a plan, that they work alongside your GP or fertility clinic, and that they can also support your partner. A good personalised plan fits your food preferences, culture, budget and schedule, not a generic PDF. Avoid anyone who promises a pregnancy or sells a supplement range.
+**Quick answer:** Choose an **Accredited Practising Dietitian (APD)** who works in fertility every week. Check that they assess your medical history, blood tests and cycle before writing a plan, that they work alongside your GP or fertility clinic, and that they can also support your partner. A good personalised plan fits your food preferences, culture, budget and schedule, not a generic PDF. Avoid anyone who promises a pregnancy or sells a supplement range.
 
 *By Katrina Ridout, Accredited Practising Dietitian (APD), Brisbane. Reviewed September 2026.*
 
@@ -44,7 +44,7 @@ wpUrl: "https://www.katridout.com.au/blogs/how-to-choose-a-fertility-dietitian/"
 
 ## What it costs in Australia
 
-Fertility dietitian consults typically include a longer initial appointment and shorter reviews. Medicare rebates are available for eligible patients on a GP Chronic Condition Management Plan, and most private health extras cover APDs. At Katrina Ridout Nutrition, preconception clients can choose a single consult, the 5-consult Program or a 7-consult option, in Brisbane or by telehealth Australia-wide. [See packages](/consultations/).
+Fertility dietitian consults typically include a longer initial appointment and shorter reviews. A Medicare rebate may apply for eligible patients on a GP Chronic Condition Management Plan, and most private health extras cover APDs. At Katrina Ridout Nutrition, preconception clients can choose a single consult, the 5-consult Program or a 7-consult option, in Brisbane or by telehealth Australia-wide. [See packages](/consultations/).
 
 ![Woman having a telehealth appointment on her laptop](/images/wp/2026/07/krn-ivf-diet-plan-body2.jpg)
 

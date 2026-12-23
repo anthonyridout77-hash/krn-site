@@ -3,7 +3,7 @@ title: "Endometriosis Dietitian"
 seoTitle: "Endometriosis Dietitian Brisbane and Telehealth"
 description: "Endometriosis dietitian Kat Ridout, Accredited Practising Dietitian. In person in Milton, Brisbane, or telehealth Australia-wide, alongside your GP."
 date: "2025-08-01"
-updated: "2026-12-17"
+updated: "2026-12-23"
 wpId: "413"
 wpUrl: "https://www.katridout.com.au/our-services/prenatal-nutrition-and-dietetics/endometriosis/"
 parent: "366"
@@ -32,7 +32,7 @@ Kat uses this approach where it suits you, alongside your GP, gynaecologist or g
 
 ### What is Endometriosis?
 Endometriosis is a condition where tissue similar to the lining of the uterus grows outside of it. This tissue can cause chronic inflammation, and in more advanced stages may lead to scar tissue in the ovaries and the development of endometriotic cysts.
-It is a common condition, affecting around 6–10% of women. Among women experiencing infertility, studies suggest that 25–50% may also have endometriosis. In some cases, women only discover they have the condition when they encounter difficulties conceiving.
+It is common: the Australian Institute of Health and Welfare estimates that around 1 in 7 women aged 44 to 49 have endometriosis. Among women experiencing infertility, studies suggest that 25–50% may also have endometriosis. In some cases, women only discover they have the condition when they encounter difficulties conceiving.
 While endometriosis is most often diagnosed in younger women, it can also affect women later in life. The severity of the condition is measured in four stages, ranging from Stage I (milder forms) to Stage IV (more advanced cases).
 
 ### Stages of Endometriosis
@@ -75,8 +75,8 @@ For some women, endometriosis can make it harder to conceive. This is often due 
 While these factors can affect fertility, many women with endometriosis are still able to conceive naturally or with the right support and treatment.
 
 ### Can I still get pregnant with Endometriosis?
-Yes! Many women with endometriosis are still able to conceive, and most do so without assistance. Endometriosis-related infertility affects around one in four women with the condition, which means that the majority will go on to fall pregnant naturally.
-For some women with Stage 1 or 2 endometriosis, fertility may improve after surgery to remove endometrial tissue, although the benefits are often temporary. Depending on the severity of the condition, treatments such as in vitro fertilisation (IVF) or surgery may be needed to support conception.
+Yes! Many women with endometriosis are still able to conceive, and most do so without assistance. Endometriosis-related infertility does not affect everyone with the condition.
+For some women with Stage 1 or 2 endometriosis, surgery to remove endometriosis is one option a specialist may discuss. Depending on the severity of the condition, treatments such as in vitro fertilisation (IVF) or surgery may be needed to support conception.
 
 ### Endometriosis dietitian in Brisbane and by telehealth
 Katrina Ridout is an Accredited Practising Dietitian who is based in Brisbane and offers nutrition support for endometriosis in person in Milton, Brisbane, and by telehealth anywhere in Australia.
@@ -112,7 +112,7 @@ It can be, for gut symptoms. In a 2025 Monash University study of 35 women with 
 
 ### What is endometriosis?
 
-Endometriosis is a condition where the tissue lining the uterus grows outside of it, causing pain, heavy periods, infertility, and other symptoms. It is diagnosed through medical history, physical exams, and sometimes surgery. Treatment options include pain medication, hormone therapy, and surgery.
+Endometriosis is a condition where tissue similar to the lining of the uterus grows outside it. It can cause pain, heavy periods, difficulty conceiving and other symptoms. It is diagnosed from your history and an examination, usually with ultrasound or MRI, and sometimes surgery. Treatment options include pain medication, hormone therapy, and surgery.
 
 ### What causes endometriosis?
 
@@ -128,77 +128,27 @@ Diet can potentially influence endometriosis symptoms and overall well-being, al
 
 - Fibre-rich foods: A high-fibre diet can support healthy digestion and help regulate bowel movements. This can be beneficial for individuals with endometriosis who may experience digestive issues or bowel discomfort. Foods rich in fibre include fruits, vegetables, whole grains, and legumes.
 
-- Avoiding trigger foods: Some people with endometriosis find that certain foods exacerbate their symptoms. While triggers can vary, common culprits include processed foods, high-fat foods, caffeine, alcohol, and foods with high levels of added sugars. It may be helpful to identify any specific trigger foods through an elimination diet or by keeping a food diary.
-
-- Managing oestrogen levels: Oestrogen plays a role in endometriosis, and some foods can affect oestrogen levels in the body. Cruciferous vegetables (such as broccoli, cauliflower, and Brussels sprouts) contain compounds that support oestrogen metabolism and may help maintain hormonal balance.
+- Your own trigger foods: Some people with endometriosis find that certain foods exacerbate their symptoms. Triggers vary and there is no standard list. A short food and symptom diary, with a dietitian's help, is a better start than cutting out food groups.
 
 It's important to note that dietary changes alone may not be sufficient to manage endometriosis, and it's advisable to consult with a healthcare professional or an Accredited Practising Dietitian to create a personalised diet plan based on individual needs and symptoms.
 
-### What foods are good for the treatment of Endometriosis?
-
-Endometriosis is a painful disorder that affects the tissue lining the uterus, causing it to grow outside the uterus. While there is no specific diet that can cure endometriosis, there are certain foods that may help reduce symptoms and inflammation. Here are some foods that may be beneficial for individuals with endometriosis:
-
-- Fruits and Vegetables: A diet rich in fruits and vegetables can help reduce inflammation in the body. Berries, leafy greens, broccoli, and carrots are all good choices.
-
-- Omega-3 Fatty Acids: Omega-3 fatty acids have anti-inflammatory properties and can help reduce pain and inflammation associated with endometriosis. Good sources include fatty fish, flaxseed, and chia seeds.
-
-- Fibre: A diet high in fiber can help regulate bowel movements and reduce constipation, which can worsen endometriosis pain. Good sources of fiber include whole grains, fruits, vegetables, and legumes.
-
-- Anti-inflammatory Spices: Certain spices have anti-inflammatory properties, which may help reduce pain and inflammation associated with endometriosis. Turmeric, ginger, and cinnamon are good choices.
-
-- Lean Protein: Lean protein sources, such as chicken, turkey, fish, and tofu, can help provide energy and reduce inflammation in the body.
-
-It's important to note that every person with endometriosis may have different dietary needs and triggers, so it's important to work with a healthcare provider or Accredited Practising Dietitian to develop a personalised nutrition plan.
-
 ### Which foods can trigger an endometriosis flare-up?
 
-Certain foods may trigger an endometriosis flare-up in some individuals. These foods include:
+There is no standard list of trigger foods for endometriosis. Some women notice that particular foods, alcohol or caffeine seem to make bloating or pain worse, and others notice no pattern at all. Cutting out whole food groups such as gluten, dairy or soy without a clear reason can make it harder to eat enough variety, fibre, iron and calcium.
 
-- Red meat and processed meats
-
-- High-fat dairy products
-
-- Gluten-containing foods
-
-- Soy-based products
-
-- Alcohol
-
-- Caffeine
-
-- Sugar and high-glycemic index foods
-
-- Fried and high-fat foods
-
-However, it's important to note that every person with endometriosis may have different dietary triggers and needs, so it's essential to work with a healthcare provider or Accredited Practising Dietitian to identify specific trigger foods and develop a personalised nutrition plan.
-
-### What Is Endometriosis, and its dietary precautions to follow?
-
-Endometriosis is a condition where the uterine lining grows outside the uterus, causing inflammation and pain. Dietary precautions that may be beneficial include increasing intake of fruits and vegetables, choosing healthy fats, avoiding red and processed meats, high-fat dairy, caffeine, alcohol, and sugary foods, choosing whole grains and fiber-rich foods, and trying anti-inflammatory spices. Work with a healthcare provider or Accredited Practising Dietitian to develop a personalised nutrition plan.
+If you suspect a food, a short food and symptom diary is a good place to start. Kat can then help you test one change at a time and bring foods back in, so you only limit what matters for you.
 
 ### Is there a cure for endometriosis?
 
-Although there is currently no definitive cure for endometriosis, many individuals find symptom relief through certain dietary adjustments. Consuming a diet filled with fruits, vegetables, and whole grains can provide essential nutrients and fibre, potentially reducing inflammation. Limiting processed foods and sugars, known to increase inflammation, may also help manage symptoms. Incorporating omega-3-rich foods, such as fish, flaxseeds, and walnuts, could provide anti-inflammatory benefits. Reducing the intake of caffeine and alcohol, which can heighten oestrogen levels, may further help manage endometriosis symptoms. Staying well-hydrated with plenty of water aids digestion and prevents constipation, potentially alleviating the pain associated with endometriosis. 
-
-However, everybody is unique, and what works for one person may not work for another. Therefore, it's crucial to consult with healthcare providers or Accredited Practising Dietitians before undertaking significant dietary modifications, as part of a broader conversation about managing endometriosis symptoms and overall health.
+There is currently no cure for endometriosis, and no food or diet can remove it. Medical treatment options include pain relief, hormonal medicines and surgery, which your GP or gynaecologist can talk through with you. Nutrition can sit alongside that care, for example with gut symptoms, energy and iron. Everybody responds differently, so your plan is reviewed and adjusted as you go.
 
 ### How is endometriosis diagnosed?
 
-The diagnosis of endometriosis typically involves a combination of medical history, physical examination, and sometimes imaging and surgical procedures. Here's an overview of the diagnostic process:
+Your doctor will ask about your symptoms and medical history and may examine you. Imaging is now the recommended way to look for signs of endometriosis, usually an internal ultrasound, with MRI as another option if you cannot have an ultrasound ([Jean Hailes for Women's Health](https://www.jeanhailes.org.au/health-topics/endometriosis/)).
 
-- Medical History and Symptoms: Your doctor will start by discussing your symptoms, including the location, severity, and timing of pain, as well as any menstrual irregularities. Sharing detailed information about your symptoms is crucial for an accurate diagnosis.
+You do not need to wait for keyhole surgery (laparoscopy) before treatment and support can start. Surgery is usually considered when other treatments have not helped. A clear scan does not always rule endometriosis out, so if your symptoms continue, go back to your GP or gynaecologist.
 
-- Physical Examination: A pelvic exam may be performed to check for any abnormalities, tenderness, or masses in the pelvic area. However, endometriosis cannot be definitively diagnosed based solely on a physical exam.
-
-- Imaging: While imaging tests like ultrasound or MRI can help identify larger endometriotic cysts and adhesions, they may not always detect smaller lesions.
-
-- Laparoscopy: This is the gold standard for diagnosing endometriosis. It's a minimally invasive surgical procedure where a thin tube with a camera (laparoscope) is inserted through a small incision in the abdomen. This allows the doctor to directly visualise the pelvic organs and any endometriotic lesions. If lesions are found, a biopsy may be taken for confirmation.
-
-- Biopsy: During laparoscopy, if suspicious lesions are seen, a small tissue sample (biopsy) may be taken for examination under a microscope to confirm the presence of endometriosis.
-
-Remember, the only way to definitively diagnose endometriosis is through laparoscopy and biopsy. Other tests and examinations help in gathering supporting information and ruling out other conditions.
-
-If you suspect you have endometriosis or are experiencing symptoms consistent with the condition, it's important to consult a healthcare professional. They can guide you through the diagnostic process and develop an appropriate treatment plan if necessary.
+Kat does not diagnose endometriosis. She helps with the nutrition side while your medical team looks after diagnosis and treatment.
 
 ### What are the common symptoms of endometriosis?
 

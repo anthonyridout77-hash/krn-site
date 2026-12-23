@@ -2,14 +2,14 @@
 title: "Endometriosis Awareness: What You Need to Know"
 description: "Learn about endometriosis, its symptoms, and how it affects women's health. Discover dietary strategies to help manage symptoms and improve well-being."
 date: "2025-03-18"
-updated: "2026-11-10"
+updated: "2026-12-23"
 categories:
   - "Latest News & Information"
 wpId: "3478"
 wpUrl: "https://www.katridout.com.au/blogs/endometriosis-awareness-what-you-need-to-know/"
 ---
 
-March is Endometriosis Awareness Month, a time to raise awareness about a condition that affects approximately 1 in 9 women worldwide. For many, endometriosis is a challenging and often misunderstood disease that can impact their physical, emotional, and social well-being. As a dietitian who specialises in pregnancy nutrition, I want to share important insights into endometriosis, how it affects women, and ways to manage it.
+March is Endometriosis Awareness Month, a time to raise awareness about a condition that around 1 in 7 Australian women aged 44 to 49 are estimated to have. For many, endometriosis is a challenging and often misunderstood disease that can impact their physical, emotional, and social well-being. As a dietitian who works in pregnancy nutrition, I want to share important insights into endometriosis, how it affects women, and ways to manage it.
 
 ### **What is Endometriosis?**
 

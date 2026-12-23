@@ -70,7 +70,7 @@
 .pcard .rmeta{display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-size:.86rem;color:var(--fg-soft);-webkit-line-clamp:unset;overflow:visible}
 .pcard .rmeta span+span::before{content:"·";margin-right:.9rem;color:var(--fg-fade)}
 .related-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
-.related-head a{color:var(--sage-deep);font-weight:500;text-underline-offset:4px}
+.related-head a{color:var(--heading);font-weight:500;text-underline-offset:4px}
 
 /* Listing filter */
 .rfilter{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
@@ -101,5 +101,5 @@
   .rstep .n::after{display:none}
   .rstep .t{color:#000!important}
 }
-@media (max-width:480px){.rstats li{padding:.5rem .6rem}.rstats span{font-size:.72rem;letter-spacing:0;text-transform:none}.rstats b{font-size:1.02rem}}
+@media (max-width:480px){.rstats li{padding:.5rem .6rem}.rstats span{font-size:.75rem;letter-spacing:0;text-transform:none}.rstats b{font-size:1.02rem}}
 .rxcard .thumb picture{display:block;width:100%;height:100%}

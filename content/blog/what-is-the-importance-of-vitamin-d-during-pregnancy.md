@@ -11,7 +11,7 @@ wpUrl: "https://www.katridout.com.au/blogs/what-is-the-importance-of-vitamin-d-d
 
 ## Consuming an adequate amount of vitamin D during pregnancy is vital for the health of you and your baby.
 
-Vitamin D is essential for the health of you and your baby during pregnancy. Getting an adequate amount of Vitamin D is important for you and your baby’s bone health and immune function and can help minimise the risk of developing serious health problems. Read on to find out why vitamin D is important during pregnancy and what the recommended intake is.
+Vitamin D is essential for the health of you and your baby during pregnancy. Getting an adequate amount of Vitamin D is important for you and your baby’s bone health and immune function. Read on to find out why vitamin D is important during pregnancy and what the recommended intake is.
 
 ### What is vitamin D?
 
@@ -28,9 +28,9 @@ Vitamin D occurs in two forms:
 
 Vitamin D helps to develop your baby’s bones and teeth. Not getting enough Vitamin D in pregnancy  can cause muscle weakness and pain in pregnant women.
 
-Low levels of Vitamin D can affect a person’s immune function and put pregnant women at a greater risk of serious health problems such as osteomalacia (4,5), gestational diabetes mellitus, pre-eclampsia (6,7), cancer, cardiovascular disease, diabetes, rheumatic disease, muscle weakness, chronic pain and neuropsychiatric dysfunction (8,9,10,11,12).
+A long-lasting deficiency can weaken bones, a condition called osteomalacia (4,5).
 
-For the baby, a lack of vitamin D during pregnancy is the leading cause of infantile rickets, and can lead to poor fetal growth and neonatal development (13,14,15,16) and increase baby’s risk of becoming overweight in the prenatal and early postnatal stages. (3).
+For the baby, a lack of vitamin D during pregnancy can lead to low vitamin D at birth and, in severe cases, rickets, which affects bone growth (13,14,15,16).
 
 ### What is the recommended intake of vitamin D?
 
@@ -38,7 +38,7 @@ The Vitamin D store of the mother is the major source of Vitamin D for the fetus
 
 The recommended dose for pregnant females is 5.0ug/day during pregnancy and lactation (1).
 
-Women who get regular exposure to sunlight generally do not require supplementation. However, if you fall into a higher risk category for deficiency (listed below), it is advised that you have a blood test to indicate if you have enough Vitamin D in your blood.
+Women who get regular exposure to sunlight generally do not require supplementation. However, if you fall into a higher risk category for deficiency (listed below), ask your GP or midwife whether a blood test makes sense for you. Australian guidelines do not recommend [routine testing for everyone](https://www.mja.com.au/journal/2018/209/9/updated-clinical-practice-guidelines-pregnancy-care).
 
 ![Cooked fish fillet with mixed vegetables](/images/wp/2026/07/krn-vitamin-d-pregnancy-body1.jpg)
 

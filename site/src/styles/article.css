@@ -96,7 +96,7 @@
 .scard:hover{background:var(--mint-2)}
 .scard h2{font-size:1.15rem;font-weight:500}
 .scard p{color:var(--fg-soft);font-size:.93rem}
-.scard small{color:var(--sage-deep);font-weight:500;font-size:.82rem}
+.scard small{color:var(--fg-soft);font-weight:500;font-size:.82rem}
 
 /* 404 */
 .nf{text-align:center;padding-block:clamp(80px,14vw,160px)}

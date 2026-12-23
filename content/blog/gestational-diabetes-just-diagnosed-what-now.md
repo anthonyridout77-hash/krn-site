@@ -2,7 +2,7 @@
 title: "Just Diagnosed With Gestational Diabetes? What Actually Matters"
 description: "A gestational diabetes diagnosis can feel like a shock. A Brisbane dietitian (APD) explains what GDM is, why it is not your fault, and how food can support you."
 date: "2026-07-27"
-updated: "2026-08-11"
+updated: "2026-12-23"
 categories:
   - "GDM & Pregnancy Complications"
 image: "/images/wp/2026/07/krn-gdm-featured.jpg"
@@ -18,7 +18,7 @@ I’ve sat with so many women in the days after that phone call. The glucose tes
 
 Gestational diabetes, or GDM, is a change in how your body handles blood glucose during pregnancy. As the placenta grows, the hormones it produces naturally make your body less responsive to insulin. For some women, the pancreas can’t quite keep up with the extra demand, and blood glucose levels rise. That’s it. It’s driven by placental hormones, genetics, age and factors far outside your control. It is not a verdict on your diet, your body or your willpower.
 
-You’re also in very good company. Australian national data shows that in 2023-24, almost 1 in 5 women who gave birth were diagnosed with gestational diabetes. Screening has become more thorough and diagnostic criteria have shifted, which means many women who feel perfectly well are picked up early. That’s a good thing, even when it doesn’t feel like it.
+You’re also in very good company. Around 1 in 6 women who gave birth in Australia in 2023 had gestational diabetes (17%, [Australian Institute of Health and Welfare](https://www.aihw.gov.au/reports/mothers-babies/australias-mothers-babies/contents/antenatal-period/diabetes-during-pregnancy)). Screening has become more thorough and diagnostic criteria have shifted, which means many women who feel perfectly well are picked up early. That’s a good thing, even when it doesn’t feel like it.
 
 ## Food is still on your side
 

@@ -317,3 +317,6 @@ footer a:focus-visible{outline-color:#fff}
 :root[data-theme="dark"] .btn-line{background:var(--mint-2);color:var(--fg);border-color:var(--fg-fade)}
 :root[data-theme="dark"] :is(.form-hint,.err){color:#F0A893}
 :root[data-theme="dark"] [aria-invalid=true]{border-color:#F0A893!important;box-shadow:0 0 0 1px #F0A893}
+/* A booking bar that has slid away must not take keyboard focus. */
+.bookbar:not(.show),.bookbar.show.over-cal{visibility:hidden}
+.book-inline.flush{margin-bottom:clamp(28px,4vw,44px)}

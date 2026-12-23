@@ -32,7 +32,7 @@ If you’ve just come back from your glucose test with a gestational diabetes di
 
 Gestational diabetes happens when pregnancy hormones make insulin work less efficiently, so blood sugar rises above the target range. It is not something you did or ate. It’s a hormonal shift that some bodies handle more easily than others, especially when there’s existing insulin resistance, a family history, or PMOS (previously called PCOS) in the picture.
 
-It’s common, affecting around 1 in 10 pregnancies in Australia, and it’s usually picked up on the routine oral glucose tolerance test (OGTT) between 24 and 28 weeks, according to [Healthdirect](https://www.healthdirect.gov.au/gestational-diabetes). Women with risk factors may be tested earlier. Most women feel completely well and have no idea their levels are running high, which is exactly why the screening matters.
+It’s common: around 1 in 6 women who gave birth in Australia in 2023 had it ([AIHW](https://www.aihw.gov.au/reports/mothers-babies/australias-mothers-babies/contents/antenatal-period/diabetes-during-pregnancy)). It’s usually picked up on the routine oral glucose tolerance test (OGTT) between 24 and 28 weeks, according to [Healthdirect](https://www.healthdirect.gov.au/gestational-diabetes). Women with risk factors may be tested earlier. Most women feel completely well and have no idea their levels are running high, which is exactly why the screening matters.
 
 In Australia, a fasting reading of 5.1 mmol/L or above, a 1-hour reading of 10.0 mmol/L or above, or a 2-hour reading of 8.5 mmol/L or above meets the criteria for gestational diabetes. It’s different from type 1 diabetes, where the body doesn’t make insulin, and type 2 diabetes, where the body doesn’t use insulin well or doesn’t make enough.
 
@@ -86,7 +86,7 @@ I see women in person at Milton Village Medical, Level 1, 36 Baroona Road, Milto
 
 ## Key Takeaways
 
-* Gestational diabetes affects around 1 in 10 pregnancies in Australia and is usually picked up on the OGTT between 24 and 28 weeks.
+* Gestational diabetes affected around 1 in 6 women who gave birth in Australia in 2023 and is usually picked up on the OGTT between 24 and 28 weeks.
 * It’s caused by pregnancy hormones affecting insulin, not by anything you did wrong.
 * Food and lifestyle are first-line care, with medication added if needed.
 * There’s no single strict diet; the amount, type and timing of carbs are tailored to your readings.

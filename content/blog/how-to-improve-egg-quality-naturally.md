@@ -2,7 +2,7 @@
 title: "Egg Quality and Diet: What the Evidence Shows"
 description: "Can diet improve egg quality? Brisbane fertility dietitian Kat Ridout, APD, looks at the evidence on CoQ10, antioxidants, omega-3s and the Mediterranean diet."
 date: "2026-06-16"
-updated: "2026-10-19"
+updated: "2026-12-23"
 categories:
   - "Fertility & IVF"
 image: "/images/wp/2026/06/egg-quality-pregnant-slicing-fruit.jpg"
@@ -17,9 +17,9 @@ As a fertility dietitian, this is one of the questions I get asked most often. S
 
 ## Can You Really Improve Egg Quality?
 
-The short answer: yes, to a meaningful degree — especially in the 90–120 days before an egg is released or retrieved. This is the window during which follicular development occurs, and nutritional status during this period directly influences the health of the oocyte.
+The short answer: we cannot say for certain. Age is the biggest influence on egg quality, and no food or supplement has been proven to change it. Eating well in the three to four months before you conceive, while eggs are maturing, is still worthwhile for your health and your pregnancy.
 
-You can’t change your genetic material or turn back the biological clock. But you can create the best possible nutritional environment for the eggs you have — and the research shows this makes a real difference in outcomes, especially in IVF.
+You can’t change your genetic material or turn back the biological clock. What you can do is go into pregnancy well nourished.
 
 ![Variety of fresh berries in a ceramic bowl](/images/wp/2026/07/krn-how-to-improve-egg-quality-naturally-body1.jpg)
 
@@ -31,7 +31,7 @@ Oxidative stress — an imbalance between free radicals and the antioxidants tha
 
 **Key antioxidant nutrients for egg quality include:**
 
-* **Coenzyme Q10 (CoQ10)** — A mitochondrial antioxidant that plays a direct role in cellular Some research, including a number of small RCTs, suggests CoQ10 supplementation (200–600mg/day) may support egg quality markers and fertilisation rates in IVF, particularly in women over 35 or with diminished ovarian reserve, though evidence in this area is still developing.
+* **Coenzyme Q10 (CoQ10)** — Some small trials in IVF look promising, but a 2020 Cochrane review of antioxidants for women with subfertility rated the evidence low to very low quality. There is no Australian guideline dose, so check with your clinic first.
 * **Vitamin C and E** — Work synergistically to reduce oxidative damage. Found in colourful vegetables, citrus, nuts, and seeds.
 * **Alpha-lipoic acid** — Regenerates other antioxidants and supports mitochondrial function. Limited but promising evidence in reproductive contexts.
 * **Selenium and zinc** — Critical for antioxidant enzyme systems. Deficiency of either is associated with poor reproductive outcomes.
@@ -44,25 +44,25 @@ DHA and EPA — the long-chain omega-3 fatty acids found in oily fish and fish o
 * Improving cell membrane fluidity (critical for fertilisation)
 * Supporting luteal phase progesterone production
 
-Aim for 2–3 serves of oily fish per week (salmon, sardines, mackerel) or 1–2g DHA+EPA from a quality supplement daily.
+Aim for 2–3 serves of oily fish per week (salmon, sardines, mackerel).
 
 ## The Mediterranean Diet Pattern
 
-The Mediterranean dietary pattern — emphasising vegetables, legumes, whole grains, nuts, olive oil, fish, and moderate dairy — is the most consistently evidence-supported eating pattern for female fertility. A 2018 study published in *Human Reproduction* found that women adhering to a Mediterranean-style diet had significantly higher IVF success rates.
+The Mediterranean dietary pattern — emphasising vegetables, legumes, whole grains, nuts, olive oil, fish, and moderate dairy — is the most consistently evidence-supported eating pattern for female fertility. A 2018 study published in *Human Reproduction* found that women who followed a Mediterranean-style diet more closely had higher IVF success rates. It was an observational study, so it cannot prove the diet was the reason.
 
 This pattern works not through any single “superfood” but through its collective anti-inflammatory, antioxidant-rich, and insulin-sensitising effects.
 
 ## What About Myo-Inositol?
 
-Myo-inositol has strong evidence for improving egg quality specifically in women with PMOS (PCOS) — it improves insulin sensitivity, reduces androgen levels, and has been shown in RCTs to improve oocyte quality and IVF outcomes in this group. For women with PMOS, it’s one of the most evidence-supported supplements available. For women without PMOS, evidence is more limited but still promising.
+Inositol is mainly studied in women with PMOS (PCOS). The [2023 international guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/) says it could be considered based on your preferences, but that the benefits are limited, and its use for fertility is still experimental. There is more in [Inositol and PMOS](/blogs/inositol-pcos-what-the-2026-evidence-says/).
 
 ## Vitamin D and Egg Quality
 
-Vitamin D deficiency is extremely common in Australia — despite our sunshine — particularly in women who are indoors a lot, or who cover up for sun protection reasons. Vitamin D receptors are present in ovarian tissue, and deficiency is associated with poorer IVF outcomes, lower fertilisation rates, and reduced clinical pregnancy rates. A simple blood test can check your status; optimal levels for fertility are typically 75–100 nmol/L.
+Low vitamin D is more likely in women who are indoors a lot, or who cover up for sun protection reasons. Vitamin D receptors are present in ovarian tissue, and some studies link low levels with IVF outcomes. It is not clear that taking extra helps if your level is adequate. Your GP can advise whether a test makes sense for you and what dose to take if you are low.
 
-## Folate vs. Methylfolate: Which Should You Take?
+## Folic Acid or Methylfolate: Which Should You Take?
 
-Folate (or its active form, methylfolate/5-MTHF) is essential for DNA synthesis and cell division — processes central to egg maturation and early embryo development. Standard prenatal supplements contain folic acid (synthetic folate), but women with MTHFR gene variants may not convert folic acid efficiently. A [fertility dietitian in Brisbane](/our-services/nutrition-for-fertility/) can assess whether you need the methylated form based on your history and, if available, genetic testing.
+Folic acid. It is the only form of folate shown to help prevent neural tube defects, and the [CDC](https://www.cdc.gov/folic-acid/data-research/mthfr/index.html) says people with an MTHFR gene variant can process it, so a variant is not a reason to avoid it. RANZCOG advises 0.4 to 0.8 mg a day from at least four weeks before trying until 12 weeks of pregnancy. Some women need a higher dose from their doctor. You can read more on the [fertility nutrition](/our-services/nutrition-for-fertility/) page.
 
 ## What Doesn’t Work (Despite the Hype)
 
@@ -74,7 +74,7 @@ Not everything marketed to fertility patients has solid evidence behind it. Some
 
 ## How Long Does It Take?
 
-Meaningful improvements in egg quality from nutritional changes take a minimum of 90 days — the full duration of follicular development. This is why I recommend women begin optimising their nutrition at least 3 months before trying to conceive or starting IVF stimulation.
+Eggs mature over roughly three months, so about three months before trying to conceive or starting IVF is a good time to begin. If you have less time than that, starting now is still worthwhile.
 
 ![Woman smiling during a video call on her laptop](/images/wp/2026/07/krn-how-to-improve-egg-quality-naturally-body2.jpg)
 
@@ -82,7 +82,7 @@ A telehealth chat from your own couch is often the easiest first step.
 
 ## Get Personalised Guidance
 
-Egg quality nutrition isn’t one-size-fits-all. The right approach depends on your age, diagnosis, previous IVF history, and current nutritional status. Katrina Ridout is an Accredited Practising Dietitian in Brisbane specialising in fertility nutrition, IVF support, PMOS, and preconception care. She offers in-person consultations in Brisbane and telehealth appointments across Australia.
+Egg quality nutrition isn’t one-size-fits-all. The right approach depends on your age, diagnosis, previous IVF history, and current nutritional status. Katrina Ridout is an Accredited Practising Dietitian in Brisbane who works in fertility nutrition, IVF support, PMOS, and preconception care. She offers in-person consultations in Brisbane and telehealth appointments across Australia.
 
 [Book a consultation today](/contact-us/) to develop a personalised egg quality nutrition plan.
 

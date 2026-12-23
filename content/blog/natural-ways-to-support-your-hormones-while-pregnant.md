@@ -72,7 +72,7 @@ Some herbal teas and supplements can help support hormonal balance, but it’s e
 
 ### 8. Seek Guidance from a Pregnancy Nutritionist
 
-A pregnancy nutritionist or pregnancy dietitian can provide personalised advice on how to best nourish your body during pregnancy. Whether it’s planning meals or developing pregnancy recipes that support your hormonal health, a professional can guide you on your journey to balance your body’s needs and avoid common pitfalls. If you’re in need of local expertise, Katrina Ridout in Brisbane offers tailored support for expectant mothers, ensuring you’re making the best choices for both you and your baby.
+A pregnancy nutritionist or pregnancy dietitian can provide personalised advice on how to best nourish your body during pregnancy. Whether it’s planning meals or developing pregnancy recipes that support your hormonal health, a professional can guide you on your journey to balance your body’s needs and avoid common pitfalls. If you’re looking for local help, Katrina Ridout in Brisbane offers tailored support for expectant mothers, ensuring you’re making the best choices for both you and your baby.
 
 Supporting your hormones during pregnancy requires a multi-faceted approach that incorporates balanced nutrition, hydration, stress management, sleep, gentle exercise, and gut health. By adopting these natural strategies, you can help ensure that your hormones remain balanced and optimise your health and the health of your baby. As Katrina Ridout notes, making informed, holistic choices and consulting with a healthcare professional can help guide you through the hormonal changes of pregnancy with ease.
 
