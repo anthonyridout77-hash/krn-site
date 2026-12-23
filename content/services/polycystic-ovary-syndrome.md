@@ -161,11 +161,11 @@ Managing PMOS during pregnancy is possible with a balanced, nutrient-rich diet t
 
 - Lean proteins like chicken, fish, eggs, tofu and legumes
 
-- Healthy fats from avocado, olive oil, nuts and seeds to reduce inflammation and nourish your body
+- Healthy fats from avocado, olive oil, nuts and seeds
 
-- High-fibre foods including leafy greens, berries and whole grains to aid digestion and support healthy weight management
+- High-fibre foods including leafy greens, berries and whole grains to aid digestion
 
-- Omega-3 fatty acids from salmon, sardines, chia seeds or flaxseeds to help reduce inflammation and support overall health
+- Omega-3 fatty acids from salmon, sardines, chia seeds or flaxseeds
 
 - Hydration and supplements such as folic acid, as recommended by your healthcare provider, to support foetal growth and development
 
@@ -177,9 +177,9 @@ For personalised guidance, working with a fertility dietitian like Kat Ridout ca
 
 Some supplements are relevant for women with PMOS who are trying to conceive. Supplements are chosen individually; for the current evidence on inositol, see [Inositol and PMOS (formerly PCOS): what the 2026 evidence says](/blogs/inositol-pcos-what-the-2026-evidence-says/). Others often discussed include folic acid (recommended before and in early pregnancy), vitamin D, omega-3 fatty acids, magnesium, zinc, chromium and probiotics, which Kat reviews against the evidence before recommending.
 
-If you're in Queensland, it's particularly important to consult with a healthcare provider or dietitian, such as Katrina Ridout, who can guide you on the best supplements for your specific situation. Supplements should complement a balanced, nutrient-rich diet for optimal results when dealing with PMOS and fertility.
+Check any supplement with your GP or fertility specialist, especially if you take other medicines.
 
 ### How can I manage gestational diabetes during pregnancy if I have PMOS (PCOS)?
 
-To manage gestational diabetes during pregnancy with PMOS in Queensland, focus on a low-GI diet with whole grains, non-starchy vegetables, and lean proteins to regulate blood sugar. Eating smaller, frequent meals and including healthy fats like avocado and nuts will support balanced blood sugar levels. Regular exercise can improve insulin sensitivity but always check with your doctor before starting any new activities. Monitoring your blood sugar regularly and staying hydrated with water, avoiding sugary drinks, are essential. Supplements may be recommended by healthcare providers like Katrina Ridout to help manage PMOS during pregnancy. Work closely with your healthcare team, including a dietitian, to create a personalised plan for optimal blood sugar control and a healthy pregnancy.
+To manage gestational diabetes during pregnancy with PMOS, focus on a low-GI diet with whole grains, non-starchy vegetables, and lean proteins to regulate blood sugar. Eating smaller, frequent meals and including healthy fats like avocado and nuts will support balanced blood sugar levels. Regular exercise can improve insulin sensitivity but always check with your doctor before starting any new activities. Monitoring your blood sugar regularly and staying hydrated with water, avoiding sugary drinks, are essential. Work closely with your healthcare team, including a dietitian, to create a personalised plan for optimal blood sugar control and a healthy pregnancy.
 

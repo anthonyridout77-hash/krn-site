@@ -50,7 +50,7 @@ A structured plan from a fertility dietitian turns good intentions into daily ha
 
 ## Working with an Accredited Practising Dietitian
 
-Every individual’s journey to parenthood is unique, and personalised guidance from an Accredited Practising Dietitian like Katrina Ridout can make a substantial difference. “Through comprehensive assessments and personalised nutrition plans, I help clients optimise their fertility potential,” Katrina explains. “From managing health conditions to enhancing overall reproductive health, my goal is to support individuals and couples in achieving their dream of parenthood.”
+Every individual’s journey to parenthood is unique, and personalised guidance from an Accredited Practising Dietitian like Katrina Ridout can make a substantial difference. “Through comprehensive assessments and personalised nutrition plans, I help clients prepare for pregnancy,” Katrina explains. “From managing health conditions to enhancing overall reproductive health, my goal is to support individuals and couples in achieving their dream of parenthood.”
 
 Optimising preconception nutrition sets a solid foundation for a healthy pregnancy. By focusing on nutrient-rich foods, hormonal balance, managing weight, and addressing specific health conditions, you can go into pregnancy well nourished. No diet can promise a pregnancy, and Kat works alongside your GP or fertility specialist.
 

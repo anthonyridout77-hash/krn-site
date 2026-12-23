@@ -47,7 +47,7 @@ During pregnancy, the food and drinks you choose not only support your own healt
 - Folate (legumes, leafy greens, asparagus, eggs, beets, citrus)
 - Iron (poultry, fish, eggs, beans, leafy greens, nuts, seeds, wholegrains)
 - Iodine (bread made with iodised salt, dairy products, eggs, cooked fish), plus a daily 150 microgram supplement as the NHMRC recommends
-- Vitamin D (fatty fish, soy milk, orange juice, cheese, eggs)
+- Vitamin D (oily fish, eggs, fortified margarine and some milks; most comes from sunlight)
 
 #### Foods and drinks to limit or avoid during pregnancy:
 

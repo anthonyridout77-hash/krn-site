@@ -15,21 +15,17 @@ Struggling to conceive is common and extremely difficult to deal with. Many coup
 
 There are many aspects to nutrition and healthy eating during IVF treatment. For instance, you need to make sure that you eat a balanced diet that includes foods that are rich in vitamins, minerals, and fibre. Additionally, you must avoid certain foods, such as soda and alcohol. There are a few tips that will help you achieve this goal.
 
-If you are going through IVF treatment, it helps to know which foods carry the nutrients that come up most often. The foods usually emphasised during IVF treatment are rich in folic acid, antioxidants, and omega-3 fatty acids. These nutrients are important for fertility because they help create a healthy environment for the blastocyst and embryo. They also reduce the risk of neural tube defects.
+If you are going through IVF treatment, it helps to know which foods carry the nutrients that come up most often. The foods usually emphasised during IVF treatment are rich in folic acid, antioxidants, and omega-3 fatty acids. Folic acid matters most, because taking it before and in early pregnancy lowers the risk of neural tube defects.
 
 You should eat a variety of fresh fruits and vegetables. These are a good source of fibre, vitamins and minerals.
 
-### CoQ10 (Coenzyme Q10)
+### CoQ10 and other antioxidant supplements
 
-There is some evidence that coenzyme Q10 supplementation during IVF treatment may enhance pregnancy rates. This compound is needed by cells to produce energy and is naturally found in our bodies. However, in addition to its function as an antioxidant, it is also thought to be essential in promoting egg health and development.
+CoQ10 is sold widely to women having IVF. Some small trials look promising, but a 2020 Cochrane review of antioxidants for women with subfertility rated the evidence low to very low quality. Talk to your clinic before taking it.
 
-As you get older, your natural production of CoQ10 decreases. It is mainly found in the mitochondria, the organelles that create energy within our cells. The ovarian follicle is a prime example.
+### L-carnitine and sperm health
 
-### L-Carnitine
-
-Sperm health plays a role in successful conception. While we largely focus on women’s health, it’s just as important to ensure that there is healthy sperm to use in the IVF process. L-Carnitine is a molecule that has important functions in our body. It helps our cells burn fatty acids and convert them into energy. It also works to remove waste products from our cells. L-Carnitine is found in the heart, liver, and kidney. A low carnitine level is associated with low sperm concentration, sperm motility, and sperm quality.
-
-L-carnitine supplementation has been studied in men with infertility, with sperm quality and sperm count as the outcomes of interest. A 2010 study published in the National Journal of Andrology showed that taking two grams of L-carnitine daily for three months increased sperm count and improved sperm motility.
+L-carnitine is one of several supplements studied in men. A 2022 [Cochrane review](https://www.cochrane.org/evidence/CD007411_antioxidants-male-subfertility) advises couples that the overall evidence on antioxidant supplements for male fertility is inconclusive. Food comes first, and your GP or fertility specialist can advise on anything else.
 
 ![Glass of milk on a table](/images/wp/2026/07/krn-ivf-treatment-nutrition-body1.jpg)
 

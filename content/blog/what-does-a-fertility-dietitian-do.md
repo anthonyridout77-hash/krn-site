@@ -49,15 +49,15 @@ Nutrition before and during an IVF cycle can influence egg quality, embryo devel
 
 ### 6. Address underlying conditions affecting fertility
 
-Conditions like PMOS, endometriosis, thyroid disorders, and insulin resistance all have nutritional components that can be addressed to improve fertility outcomes. Nutritional treatment works alongside — not instead of — medical care.
+Conditions like PMOS, endometriosis, thyroid disorders, and insulin resistance all have a nutrition side that a dietitian can help with. Nutritional treatment works alongside — not instead of — medical care.
 
 ## When Should You See a Fertility Dietitian?
 
-The short answer: sooner than you think. Nutritional status in the 3–6 months before conception significantly impacts egg and sperm quality, implantation success, and early fetal development.
+The short answer: about three to six months before you hope to conceive is ideal, and later is still worthwhile.
 
 You should consider seeing a fertility dietitian if you:
 
-* Are trying to conceive naturally and want to optimise your chances
+* Are trying to conceive naturally and want to prepare well
 * Have been trying for 6+ months without success
 * Have been diagnosed with PMOS, endometriosis, unexplained infertility, or low AMH
 * Are about to start an IVF or FET cycle

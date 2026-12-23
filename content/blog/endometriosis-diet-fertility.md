@@ -40,10 +40,10 @@ No diet has been proven to treat endometriosis. A Mediterranean-style eating pat
 * **Oily fish** (salmon, sardines, mackerel, trout) — omega-3 fatty acids EPA and DHA have direct anti-inflammatory effects. Multiple studies link higher omega-3 intake with reduced endometriosis risk and lower symptom severity. Aim for 2–3 serves per week.
 * **Colourful vegetables** — especially dark leafy greens (spinach, kale, silverbeet), cruciferous vegetables (broccoli, Brussels sprouts, cabbage), and orange/red vegetables. These provide antioxidants, magnesium, and fibre for oestrogen clearance.
 * **Fruits** — berries (particularly rich in antioxidants), citrus, kiwifruit. Aim for 2 serves daily.
-* **Legumes** — lentils, chickpeas, black beans. High in fibre (critical for oestrogen excretion) and phytoestrogens (which weakly compete with oestrogen at receptor sites).
+* **Legumes** — lentils, chickpeas, black beans. High in fibre, with some iron and protein.
 * **Extra virgin olive oil** — a good everyday cooking fat.
-* **Turmeric and ginger** — curcumin (in turmeric) and gingerols have demonstrated anti-inflammatory and antioxidant effects in in-vitro and small clinical studies. Include regularly in cooking.
-* **Whole grains** — brown rice, quinoa, oats. Provide sustained energy and fibre to support gut health and oestrogen metabolism.
+* **Turmeric and ginger** — an easy way to add flavour. Use them in cooking if you enjoy them.
+* **Whole grains** — brown rice, quinoa, oats. A good source of fibre.
 
 If you are trying to conceive and want advice that fits your own situation, book a free 15-minute call with Kat Ridout, Accredited Practising Dietitian. Brisbane based, telehealth Australia-wide.
 
@@ -75,15 +75,15 @@ Some population studies link a high red meat intake with endometriosis, but they
 
 ### Trans fats
 
-Found in many ultra-processed foods, trans fatty acids promote systemic inflammation. One large prospective study found women with the highest trans fat intake had a 48% higher risk of endometriosis diagnosis. Avoid packaged biscuits, pastries, fried fast food, and margarine containing partially hydrogenated oils.
+Trans fats are found in some ultra-processed foods. One large observational study linked a high trans fat intake with endometriosis, which does not prove cause. Limit packaged biscuits, pastries, fried fast food, and margarine containing partially hydrogenated oils.
 
 ### Alcohol
 
-Alcohol impairs the liver’s ability to metabolise and clear oestrogen, and is pro-inflammatory. If you are planning a pregnancy, the NHMRC advises not drinking alcohol.
+If you are planning a pregnancy, the NHMRC advises not drinking alcohol.
 
 ### Refined carbohydrates and added sugar
 
-High glycaemic foods drive insulin spikes, which in turn stimulate ovarian oestrogen production. They also promote systemic inflammation via advanced glycation end products. Swap white bread, white rice, biscuits and soft drinks for whole grain alternatives.
+For general health, swap white bread, white rice, biscuits and soft drinks for whole grain alternatives.
 
 ## Key Supplements for Endometriosis
 

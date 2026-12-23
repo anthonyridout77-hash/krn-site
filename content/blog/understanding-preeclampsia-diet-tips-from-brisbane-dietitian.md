@@ -35,7 +35,7 @@ You do not need a low-salt diet to prevent preeclampsia. The [Australian and New
 
 #### Calcium
 
-The same guideline strongly recommends a calcium supplement in pregnancy for women who get less than 1 g of calcium a day from food. Dairy, calcium-fortified soy milk, tofu set with calcium and tinned fish with bones are good sources. Ask your dietitian, GP or midwife to check your intake before you start a supplement. Women at high risk are also offered low-dose aspirin, which must be prescribed and started early, so raise it at your first antenatal visit.
+The same guideline strongly recommends a calcium supplement in pregnancy for women who get less than 1 g of calcium a day from food. Dairy, calcium-fortified soy milk, tofu set with calcium and tinned fish with bones are good sources. Ask your dietitian, GP or midwife to check your intake before you start a supplement. Women at high risk are also offered low-dose aspirin, started early in pregnancy. Take it only on your doctor's advice, and ask about it at your first antenatal visit.
 
 #### Rich in Antioxidants and Fibre
 

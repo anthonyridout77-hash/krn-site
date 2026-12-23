@@ -36,7 +36,7 @@ For those looking to conceive, it is important to:
 - Include a source of protein with every meal
 - Stay well hydrated by drinking plenty of water
 - Avoid alcohol and limit caffeine
-- Take a daily prenatal multivitamin supplement
+- Take folic acid and iodine as advised
 - Manage any existing dietary or medical conditions with professional guidance
 ### Foods and drinks to limit during IVF
 To give your body the best support during IVF, try to limit or avoid:
@@ -175,11 +175,11 @@ Some fertility-supportive foods include:
 
 - Whole grains: fibre and steadier energy
 
-- Healthy fats: omega-3s from salmon, walnuts and flaxseeds support hormone regulation
+- Healthy fats: omega-3s from salmon, walnuts and flaxseeds
 
 - Lean proteins: beans, lentils, eggs and chicken provide building blocks for reproductive health
 
-- Antioxidant-rich fruits: berries and citrus help protect eggs and sperm from oxidative stress
+- Fruit: berries and citrus supply vitamin C and fibre
 
 Kat often recommends weaving these ingredients into simple, nourishing meals that fit your lifestyle. For personalised advice, it is best to consult with a fertility dietitian who can tailor recommendations to your unique needs.
 

@@ -37,7 +37,7 @@ Sperm are exceptionally vulnerable to oxidative stress. Unlike most cells, matur
 Key antioxidants for male fertility:
 
 * **Zinc** — Essential for testosterone production, sperm maturation, and DNA synthesis. Found in oysters, red meat, pumpkin seeds, and legumes.
-* **Selenium** — Required for a specific antioxidant enzyme (GPx5) that protects sperm during epididymal transit. Found in Brazil nuts (just 2 per day provides adequate selenium), fish, and eggs.
+* **Selenium** — Required for a specific antioxidant enzyme (GPx5) that protects sperm during epididymal transit. Found in Brazil nuts, fish, and eggs.
 * **Vitamin C** — Water-soluble antioxidant abundant in seminal fluid. Found in citrus, capsicum, broccoli, and kiwi.
 * **Vitamin E** — Fat-soluble antioxidant that protects sperm cell membranes. Often works synergistically with vitamin C. Found in nuts, seeds, and avocado.
 * **Lycopene** — The carotenoid that gives tomatoes their red colour. Best absorbed from cooked tomatoes with a fat source (e.g. tomato paste in olive oil).

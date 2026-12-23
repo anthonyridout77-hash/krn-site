@@ -76,7 +76,7 @@ While these factors can affect fertility, many women with endometriosis are stil
 
 ### Can I still get pregnant with Endometriosis?
 Yes! Many women with endometriosis are still able to conceive, and most do so without assistance. Endometriosis-related infertility does not affect everyone with the condition.
-For some women with Stage 1 or 2 endometriosis, fertility may improve after surgery to remove endometrial tissue, although the benefits are often temporary. Depending on the severity of the condition, treatments such as in vitro fertilisation (IVF) or surgery may be needed to support conception.
+For some women with Stage 1 or 2 endometriosis, surgery to remove endometriosis is one option a specialist may discuss. Depending on the severity of the condition, treatments such as in vitro fertilisation (IVF) or surgery may be needed to support conception.
 
 ### Endometriosis dietitian in Brisbane and by telehealth
 Katrina Ridout is an Accredited Practising Dietitian who is based in Brisbane and offers nutrition support for endometriosis in person in Milton, Brisbane, and by telehealth anywhere in Australia.

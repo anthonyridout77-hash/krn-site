@@ -5,5 +5,5 @@ export const GOOGLE_REVIEWS = {
   rating: '4.9',
   count: 48,
   checked: '2026-11-14',
-  url: 'https://g.page/r/CaPM342_gamiEBM/review',
+  url: 'https://g.page/r/CaPM342_gamiEBM',
 } as const;

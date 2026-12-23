@@ -41,6 +41,8 @@ export const GET: APIRoute = async ({ site }) => {
     '## Start here',
     line('Home', '/'),
     line('About Kat', '/about-kat/'),
+    line('All services', '/our-services/'),
+    line('I am pregnant, now what?', '/im-pregnant-now-what/'),
     line('Consultations (what each includes, Medicare)', '/consultations/'),
     line('Contact', '/contact-us/'),
     line('Refer your patients (GPs, obstetricians, fertility clinics)', '/refer-your-patients/'),
