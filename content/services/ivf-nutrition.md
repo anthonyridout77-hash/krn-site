@@ -3,7 +3,7 @@ title: "IVF Dietitian"
 seoTitle: "IVF Dietitian Brisbane and Telehealth Australia-wide"
 description: "IVF nutrition support with Kat Ridout, Accredited Practising Dietitian, alongside your fertility clinic. Milton, Brisbane, or telehealth Australia-wide."
 date: "2025-08-01"
-updated: "2026-12-23"
+updated: "2026-12-30"
 wpId: "383"
 wpUrl: "https://www.katridout.com.au/our-services/prenatal-nutrition-and-dietetics/ivf-nutrition/"
 parent: "366"
@@ -12,7 +12,9 @@ parent: "366"
 
 ## IVF Nutrition
 
-Katrina Ridout is an Accredited Practising Dietitian (APD) who works with women, men and couples before and during IVF, alongside their fertility clinic. She sees clients in person in Milton, Brisbane, and by telehealth Australia-wide.
+Katrina Ridout is an Accredited Practising Dietitian (APD) in Milton, Brisbane, who provides IVF nutrition support for women, men and couples before, during and between cycles, alongside their fertility clinic. She sees clients in person at Milton Village Medical and by telehealth anywhere in Australia.
+
+If you live outside Brisbane, see [how telehealth IVF nutrition support works across Australia](/blogs/telehealth-ivf-dietitian-australia/).
 
 ## Feel confident and supported as you prepare for IVF and fertility treatments with Kat Ridout by your side.
 
@@ -28,7 +30,7 @@ It is also normal to experience many different emotions during this stage. Feeli
 ### What to eat during IVF
 In the lead up to and during an IVF cycle, good nutrition plays a vital role for both men and women.
 Rather than making sudden or extreme changes, it is best to focus on nourishing, sustainable choices. For many couples, following a Mediterranean-style diet rich in whole foods, healthy fats and plant-based nutrients provides an excellent foundation. The exact nutrients needed will vary from person to person, which is why personalised advice is so valuable.
-Kat Ridout works with individuals and couples to create realistic, evidence-based nutrition plans that support both fertility and wellbeing throughout the IVF journey. Her goal is to help you feel confident, cared for and empowered every step of the way.
+Kat Ridout works with individuals and couples to create realistic, evidence-based nutrition plans that support both fertility and wellbeing throughout the IVF journey. Her goal is to help you feel confident, cared for and empowered every step of the way. There is more detail in [IVF Diet Plan: What to Eat Before, During, and After Your Cycle](/blogs/ivf-diet-plan/).
 For those looking to conceive, it is important to:
 
 - Include healthy fats such as avocado, nuts, seeds and olive oil
@@ -53,7 +55,7 @@ Katrina Ridout is an Accredited Practising Dietitian who works in fertility and 
 
 ### What to expect when working with an IVF & fertility nutritionist
 When you work with me, I’ll carefully assess your current diet and help you make realistic changes to ensure your body is getting the nutrients it needs through your IVF cycle. Beyond food choices, I’ll be there to offer encouragement, guidance and reassurance throughout the process, taking the time to understand your unique situation and goals.
-Together, we’ll create an IVF-friendly nutrition plan built around your cycle, your clinic's requirements and your week.
+Together, we’ll create an IVF-friendly nutrition plan built around your cycle, your clinic's requirements and your week. If you are still deciding, [how to choose an IVF dietitian in Brisbane](/blogs/how-to-choose-ivf-dietitian-brisbane/) lists what to ask before you book.
 
 ### IVF nutritionist in Brisbane
 With more than 20 years of experience, Kat Ridout works with women and couples before, during and between cycles, with a plan built around your history, your clinic's advice and your week.
@@ -72,6 +74,14 @@ Book a free 15-minute call with Kat and bring your concerns. She will listen, as
 - [Can a male fertility dietitian improve sperm health before conception?](/blogs/male-fertility-dietitian-sperm-health/)
 
 ## Frequently Asked Questions
+
+### Is there a dietitian for IVF nutrition I can see from anywhere in Australia?
+
+Yes. Katrina Ridout is an Accredited Practising Dietitian (APD) who provides IVF nutrition support by telehealth anywhere in Australia, and in person in Milton, Brisbane. She works alongside your fertility clinic, which leads your treatment. The first consultation is 75 minutes and your written plan follows within 2 business days.
+
+### What does an IVF dietitian do across a cycle?
+
+Kat's IVF pathway is timed to your cycle. It starts with a 75-minute full assessment before the cycle, then a plan check two weeks later, a review during stimulation, a consultation at transfer and the two-week wait, and a next-stage consultation at about week 12 for early pregnancy or a between-cycle plan. You can start with one consultation and decide from there. Your clinic manages the medical side throughout.
 
 ### When should I see a dietitian before IVF?
 
