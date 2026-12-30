@@ -3,7 +3,7 @@ title: "Choline in pregnancy: the nutrient almost nobody mentions, and what an A
 seoTitle: "Choline in Pregnancy: The Overlooked Nutrient"
 description: "Choline barely gets mentioned in pregnancy, yet the Australian data suggests about half of us fall short of the target. Here is the number, where the food comes from, and the one source to be careful with."
 date: "2026-10-24"
-updated: "2026-10-24"
+updated: "2026-12-30"
 categories:
   - "GDM & Pregnancy Complications"
 image: "/images/wp/2026/10/krn-choline-pregnancy-hero.jpg"
@@ -46,6 +46,7 @@ wpUrl: "https://www.katridout.com.au/blogs/choline-pregnancy-dietitian-brisbane/
 <li>Red meat and chicken, if you eat them</li>
 </ul>
 <p>You will notice there is nothing on that list from a health food shop. I guess the key thing is that this is a gap you close by adding, not by buying. If you are already eating eggs a few times a week, having dairy most days and getting legumes in once or twice, you are most of the way there. If eggs are not happening because you cannot face them, legumes and dairy do a lot of the same work.</p>
+<p>It is also worth reading the label on your prenatal supplement to see whether it lists choline and how much. The free <a href='/nutrition-tools/pregnancy-nutrient-calculator/'>pregnancy nutrient needs calculator</a> shows the choline target next to the others for your stage.</p>
 <p>And a note for anyone eating plant based: choline is one of the nutrients genuinely worth planning for rather than assuming, alongside the usual suspects. Soy foods, legumes, nuts and wheat germ are where it comes from. I have written separately about <a href='/blogs/vegan-pregnancy-nutrition-safe-plan/'>planning a vegan pregnancy properly</a>.</p>
 <h2 id='the-liver-problem'>The one source not to take at face value</h2>
 <p>Liver is on the NHMRC list of good choline sources, and it is. It is also the one I would not act on while you are pregnant.</p>
